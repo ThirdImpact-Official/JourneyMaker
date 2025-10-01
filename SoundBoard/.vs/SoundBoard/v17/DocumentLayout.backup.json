@@ -3,175 +3,88 @@
   "WorkspaceRootPath": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{72E701B5-88F5-4368-97EA-7C9A7D6B9387}|..\\SoundBoard.UI\\SoundBoard.UI.csproj|c:\\users\\quentin\\journeymaker\\soundboard.ui\\component\\soundplayer.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{F34C044C-494A-49EB-A753-B8AD8E3F1662}|..\\SoundBoard.UI.WPF\\SoundBoard.UI.WPF.csproj|c:\\users\\quentin\\journeymaker\\soundboard.ui.wpf\\service\\errormanagement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{72E701B5-88F5-4368-97EA-7C9A7D6B9387}|..\\SoundBoard.UI\\SoundBoard.UI.csproj|c:\\users\\quentin\\journeymaker\\soundboard.ui\\component\\soundplayer.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{F34C044C-494A-49EB-A753-B8AD8E3F1662}|..\\SoundBoard.UI.WPF\\SoundBoard.UI.WPF.csproj|c:\\users\\quentin\\journeymaker\\soundboard.ui.wpf\\service\\audiomanagement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{72E701B5-88F5-4368-97EA-7C9A7D6B9387}|..\\SoundBoard.UI\\SoundBoard.UI.csproj|c:\\users\\quentin\\journeymaker\\soundboard.ui\\component\\soundgrid.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{F34C044C-494A-49EB-A753-B8AD8E3F1662}|..\\SoundBoard.UI.WPF\\SoundBoard.UI.WPF.csproj|c:\\users\\quentin\\journeymaker\\soundboard.ui.wpf\\userscontrol\\sounditem.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{72E701B5-88F5-4368-97EA-7C9A7D6B9387}|..\\SoundBoard.UI\\SoundBoard.UI.csproj|c:\\users\\quentin\\journeymaker\\soundboard.ui\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{F34C044C-494A-49EB-A753-B8AD8E3F1662}|..\\SoundBoard.UI.WPF\\SoundBoard.UI.WPF.csproj|c:\\users\\quentin\\journeymaker\\soundboard.ui.wpf\\userscontrol\\sounditem.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{72E701B5-88F5-4368-97EA-7C9A7D6B9387}|..\\SoundBoard.UI\\SoundBoard.UI.csproj|c:\\users\\quentin\\journeymaker\\soundboard.ui\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{F34C044C-494A-49EB-A753-B8AD8E3F1662}|..\\SoundBoard.UI.WPF\\SoundBoard.UI.WPF.csproj|c:\\users\\quentin\\journeymaker\\soundboard.ui.wpf\\userscontrol\\soundgrid.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{72E701B5-88F5-4368-97EA-7C9A7D6B9387}|..\\SoundBoard.UI\\SoundBoard.UI.csproj|c:\\users\\quentin\\journeymaker\\soundboard.ui\\converters\\inverseboolconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{F34C044C-494A-49EB-A753-B8AD8E3F1662}|..\\SoundBoard.UI.WPF\\SoundBoard.UI.WPF.csproj|c:\\users\\quentin\\journeymaker\\soundboard.ui.wpf\\viewmodel\\soundviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{72E701B5-88F5-4368-97EA-7C9A7D6B9387}|..\\SoundBoard.UI\\SoundBoard.UI.csproj|c:\\users\\quentin\\journeymaker\\soundboard.ui\\component\\footer.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{F34C044C-494A-49EB-A753-B8AD8E3F1662}|..\\SoundBoard.UI.WPF\\SoundBoard.UI.WPF.csproj|c:\\users\\quentin\\journeymaker\\soundboard.ui.wpf\\views\\pages\\userboard.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{72E701B5-88F5-4368-97EA-7C9A7D6B9387}|..\\SoundBoard.UI\\SoundBoard.UI.csproj|c:\\users\\quentin\\journeymaker\\soundboard.ui\\globalxmlns.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{F34C044C-494A-49EB-A753-B8AD8E3F1662}|..\\SoundBoard.UI.WPF\\SoundBoard.UI.WPF.csproj|c:\\users\\quentin\\journeymaker\\soundboard.ui.wpf\\service\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{72E701B5-88F5-4368-97EA-7C9A7D6B9387}|..\\SoundBoard.UI\\SoundBoard.UI.csproj|c:\\users\\quentin\\journeymaker\\soundboard.ui\\layout\\mainlayout.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{F34C044C-494A-49EB-A753-B8AD8E3F1662}|..\\SoundBoard.UI.WPF\\SoundBoard.UI.WPF.csproj|c:\\users\\quentin\\journeymaker\\soundboard.ui.wpf\\views\\pages\\dashboardpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{72E701B5-88F5-4368-97EA-7C9A7D6B9387}|..\\SoundBoard.UI\\SoundBoard.UI.csproj|c:\\users\\quentin\\journeymaker\\soundboard.ui\\layout\\mainlayout.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{F34C044C-494A-49EB-A753-B8AD8E3F1662}|..\\SoundBoard.UI.WPF\\SoundBoard.UI.WPF.csproj|c:\\users\\quentin\\journeymaker\\soundboard.ui.wpf\\views\\pages\\userboard.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{72E701B5-88F5-4368-97EA-7C9A7D6B9387}|..\\SoundBoard.UI\\SoundBoard.UI.csproj|c:\\users\\quentin\\journeymaker\\soundboard.ui\\layout\\authlayout.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{F34C044C-494A-49EB-A753-B8AD8E3F1662}|..\\SoundBoard.UI.WPF\\SoundBoard.UI.WPF.csproj|c:\\users\\quentin\\journeymaker\\soundboard.ui.wpf\\userscontrol\\soundgrid.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{72E701B5-88F5-4368-97EA-7C9A7D6B9387}|..\\SoundBoard.UI\\SoundBoard.UI.csproj|c:\\users\\quentin\\journeymaker\\soundboard.ui\\models\\sounditem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{F34C044C-494A-49EB-A753-B8AD8E3F1662}|..\\SoundBoard.UI.WPF\\SoundBoard.UI.WPF.csproj|c:\\users\\quentin\\journeymaker\\soundboard.ui.wpf\\views\\pages\\dashboardpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{72E701B5-88F5-4368-97EA-7C9A7D6B9387}|..\\SoundBoard.UI\\SoundBoard.UI.csproj|c:\\users\\quentin\\journeymaker\\soundboard.ui\\page\\usersoundboard.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\quentin\\AppData\\Local\\SourceServer\\b1817e6ded7064a21281e382e063230bd8a198150abaca303040b5f7dab3b908\\src\\libraries\\System.Private.CoreLib\\src\\System\\Reflection\\MethodBaseInvoker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{72E701B5-88F5-4368-97EA-7C9A7D6B9387}|..\\SoundBoard.UI\\SoundBoard.UI.csproj|c:\\users\\quentin\\journeymaker\\soundboard.ui\\extensionmethodes\\serviceinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{F34C044C-494A-49EB-A753-B8AD8E3F1662}|..\\SoundBoard.UI.WPF\\SoundBoard.UI.WPF.csproj|c:\\users\\quentin\\journeymaker\\soundboard.ui.wpf\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{72E701B5-88F5-4368-97EA-7C9A7D6B9387}|..\\SoundBoard.UI\\SoundBoard.UI.csproj|c:\\users\\quentin\\journeymaker\\soundboard.ui\\component\\footer.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{F34C044C-494A-49EB-A753-B8AD8E3F1662}|..\\SoundBoard.UI.WPF\\SoundBoard.UI.WPF.csproj|c:\\users\\quentin\\journeymaker\\soundboard.ui.wpf\\soundboard.ui.wpf.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{72E701B5-88F5-4368-97EA-7C9A7D6B9387}|..\\SoundBoard.UI\\SoundBoard.UI.csproj|c:\\users\\quentin\\journeymaker\\soundboard.ui\\component\\soundlibrary.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{F34C044C-494A-49EB-A753-B8AD8E3F1662}|..\\SoundBoard.UI.WPF\\SoundBoard.UI.WPF.csproj|c:\\users\\quentin\\journeymaker\\soundboard.ui.wpf\\service\\pageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{72E701B5-88F5-4368-97EA-7C9A7D6B9387}|..\\SoundBoard.UI\\SoundBoard.UI.csproj|c:\\users\\quentin\\journeymaker\\soundboard.ui\\component\\sounditemui.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{F34C044C-494A-49EB-A753-B8AD8E3F1662}|..\\SoundBoard.UI.WPF\\SoundBoard.UI.WPF.csproj|c:\\users\\quentin\\journeymaker\\soundboard.ui.wpf\\service\\playsoundcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{72E701B5-88F5-4368-97EA-7C9A7D6B9387}|..\\SoundBoard.UI\\SoundBoard.UI.csproj|c:\\users\\quentin\\journeymaker\\soundboard.ui\\component\\sounditemui.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{F34C044C-494A-49EB-A753-B8AD8E3F1662}|..\\SoundBoard.UI.WPF\\SoundBoard.UI.WPF.csproj|c:\\users\\quentin\\journeymaker\\soundboard.ui.wpf\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{72E701B5-88F5-4368-97EA-7C9A7D6B9387}|..\\SoundBoard.UI\\SoundBoard.UI.csproj|c:\\users\\quentin\\journeymaker\\soundboard.ui\\service\\soundplayservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{F34C044C-494A-49EB-A753-B8AD8E3F1662}|..\\SoundBoard.UI.WPF\\SoundBoard.UI.WPF.csproj|c:\\users\\quentin\\journeymaker\\soundboard.ui.wpf\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{72E701B5-88F5-4368-97EA-7C9A7D6B9387}|..\\SoundBoard.UI\\SoundBoard.UI.csproj|c:\\users\\quentin\\journeymaker\\soundboard.ui\\service\\isoundplayservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{F34C044C-494A-49EB-A753-B8AD8E3F1662}|..\\SoundBoard.UI.WPF\\SoundBoard.UI.WPF.csproj|c:\\users\\quentin\\journeymaker\\soundboard.ui.wpf\\views\\navigationpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{72E701B5-88F5-4368-97EA-7C9A7D6B9387}|..\\SoundBoard.UI\\SoundBoard.UI.csproj|c:\\users\\quentin\\journeymaker\\soundboard.ui\\models\\serviceresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\quentin\\AppData\\Local\\Temp\\.vsdbgsrc\\5db00dcc32c2438d68438e1fcc211058187d505b791085c50320c78abe91b13b\\XamlReader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{72E701B5-88F5-4368-97EA-7C9A7D6B9387}|..\\SoundBoard.UI\\SoundBoard.UI.csproj|c:\\users\\quentin\\journeymaker\\soundboard.ui\\models\\playlistitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{F34C044C-494A-49EB-A753-B8AD8E3F1662}|..\\SoundBoard.UI.WPF\\SoundBoard.UI.WPF.csproj|c:\\users\\quentin\\journeymaker\\soundboard.ui.wpf\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{72E701B5-88F5-4368-97EA-7C9A7D6B9387}|..\\SoundBoard.UI\\SoundBoard.UI.csproj|c:\\users\\quentin\\journeymaker\\soundboard.ui\\globalusing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI.WPF\\obj\\Debug\\net8.0-windows\\MainWindow.g.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{72E701B5-88F5-4368-97EA-7C9A7D6B9387}|..\\SoundBoard.UI\\SoundBoard.UI.csproj|c:\\users\\quentin\\journeymaker\\soundboard.ui\\enum\\slidertype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{72E701B5-88F5-4368-97EA-7C9A7D6B9387}|..\\SoundBoard.UI\\SoundBoard.UI.csproj|c:\\users\\quentin\\journeymaker\\soundboard.ui\\component\\soundgrid.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{72E701B5-88F5-4368-97EA-7C9A7D6B9387}|..\\SoundBoard.UI\\SoundBoard.UI.csproj|c:\\users\\quentin\\journeymaker\\soundboard.ui\\component\\soundlibrary.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{72E701B5-88F5-4368-97EA-7C9A7D6B9387}|..\\SoundBoard.UI\\SoundBoard.UI.csproj|c:\\users\\quentin\\journeymaker\\soundboard.ui\\soundboard.ui.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{72E701B5-88F5-4368-97EA-7C9A7D6B9387}|..\\SoundBoard.UI\\SoundBoard.UI.csproj|c:\\users\\quentin\\journeymaker\\soundboard.ui\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{F34C044C-494A-49EB-A753-B8AD8E3F1662}|..\\SoundBoard.UI.WPF\\SoundBoard.UI.WPF.csproj|c:\\users\\quentin\\journeymaker\\soundboard.ui.wpf\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\quentin\\.nuget\\packages\\communitytoolkit.maui.core\\9.1.1\\ReadMe.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{72E701B5-88F5-4368-97EA-7C9A7D6B9387}|..\\SoundBoard.UI\\SoundBoard.UI.csproj|c:\\users\\quentin\\journeymaker\\soundboard.ui\\page\\pagesoundlibrary.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{72E701B5-88F5-4368-97EA-7C9A7D6B9387}|..\\SoundBoard.UI\\SoundBoard.UI.csproj|c:\\users\\quentin\\journeymaker\\soundboard.ui\\page\\pagesoundlibrary.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{72E701B5-88F5-4368-97EA-7C9A7D6B9387}|..\\SoundBoard.UI\\SoundBoard.UI.csproj|c:\\users\\quentin\\journeymaker\\soundboard.ui\\page\\playlist.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{72E701B5-88F5-4368-97EA-7C9A7D6B9387}|..\\SoundBoard.UI\\SoundBoard.UI.csproj|c:\\users\\quentin\\journeymaker\\soundboard.ui\\component\\soundsheet.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{72E701B5-88F5-4368-97EA-7C9A7D6B9387}|..\\SoundBoard.UI\\SoundBoard.UI.csproj|c:\\users\\quentin\\journeymaker\\soundboard.ui\\component\\soundsheet.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{72E701B5-88F5-4368-97EA-7C9A7D6B9387}|..\\SoundBoard.UI\\SoundBoard.UI.csproj|c:\\users\\quentin\\journeymaker\\soundboard.ui\\component\\musiclibrary.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{72E701B5-88F5-4368-97EA-7C9A7D6B9387}|..\\SoundBoard.UI\\SoundBoard.UI.csproj|c:\\users\\quentin\\journeymaker\\soundboard.ui\\component\\header.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{72E701B5-88F5-4368-97EA-7C9A7D6B9387}|..\\SoundBoard.UI\\SoundBoard.UI.csproj|c:\\users\\quentin\\journeymaker\\soundboard.ui\\eventapp\\sounditemeventargs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{72E701B5-88F5-4368-97EA-7C9A7D6B9387}|..\\SoundBoard.UI\\SoundBoard.UI.csproj|c:\\users\\quentin\\journeymaker\\soundboard.ui\\eventapp\\soundgrideventarg.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{72E701B5-88F5-4368-97EA-7C9A7D6B9387}|..\\SoundBoard.UI\\SoundBoard.UI.csproj|c:\\users\\quentin\\journeymaker\\soundboard.ui\\page\\pagemusiclibrary.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{72E701B5-88F5-4368-97EA-7C9A7D6B9387}|..\\SoundBoard.UI\\SoundBoard.UI.csproj|c:\\users\\quentin\\journeymaker\\soundboard.ui\\page\\pagemusiclibrary.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{72E701B5-88F5-4368-97EA-7C9A7D6B9387}|..\\SoundBoard.UI\\SoundBoard.UI.csproj|c:\\users\\quentin\\journeymaker\\soundboard.ui\\models\\paginationresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{72E701B5-88F5-4368-97EA-7C9A7D6B9387}|..\\SoundBoard.UI\\SoundBoard.UI.csproj|c:\\users\\quentin\\journeymaker\\soundboard.ui\\page\\playlist.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{72E701B5-88F5-4368-97EA-7C9A7D6B9387}|..\\SoundBoard.UI\\SoundBoard.UI.csproj|c:\\users\\quentin\\journeymaker\\soundboard.ui\\service\\httpclient\\httpclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{72E701B5-88F5-4368-97EA-7C9A7D6B9387}|..\\SoundBoard.UI\\SoundBoard.UI.csproj|c:\\users\\quentin\\journeymaker\\soundboard.ui\\service\\httpclient\\ihttpclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{72E701B5-88F5-4368-97EA-7C9A7D6B9387}|..\\SoundBoard.UI\\SoundBoard.UI.csproj|c:\\users\\quentin\\journeymaker\\soundboard.ui\\enum\\requesttype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{72E701B5-88F5-4368-97EA-7C9A7D6B9387}|..\\SoundBoard.UI\\SoundBoard.UI.csproj|c:\\users\\quentin\\journeymaker\\soundboard.ui\\enum\\errortype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{72E701B5-88F5-4368-97EA-7C9A7D6B9387}|..\\SoundBoard.UI\\SoundBoard.UI.csproj|c:\\users\\quentin\\journeymaker\\soundboard.ui\\viewmodel\\playlistviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{72E701B5-88F5-4368-97EA-7C9A7D6B9387}|..\\SoundBoard.UI\\SoundBoard.UI.csproj|c:\\users\\quentin\\journeymaker\\soundboard.ui\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{72E701B5-88F5-4368-97EA-7C9A7D6B9387}|..\\SoundBoard.UI\\SoundBoard.UI.csproj|c:\\users\\quentin\\journeymaker\\soundboard.ui\\component\\header.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{72E701B5-88F5-4368-97EA-7C9A7D6B9387}|..\\SoundBoard.UI\\SoundBoard.UI.csproj|c:\\users\\quentin\\journeymaker\\soundboard.ui\\layout\\authlayout.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\quentin\\AppData\\Local\\Temp\\VSGeneratedDocuments\\d9a90190-43e8-dce2-af2a-923ee91c0024\\Component_SoundGrid.xaml.sg.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\obj\\Debug\\net9.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{72E701B5-88F5-4368-97EA-7C9A7D6B9387}|..\\SoundBoard.UI\\SoundBoard.UI.csproj|c:\\users\\quentin\\journeymaker\\soundboard.ui\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{72E701B5-88F5-4368-97EA-7C9A7D6B9387}|..\\SoundBoard.UI\\SoundBoard.UI.csproj|c:\\users\\quentin\\journeymaker\\soundboard.ui\\component\\musiclibrary.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{72E701B5-88F5-4368-97EA-7C9A7D6B9387}|..\\SoundBoard.UI\\SoundBoard.UI.csproj|c:\\users\\quentin\\journeymaker\\soundboard.ui\\component\\navigationbar.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{72E701B5-88F5-4368-97EA-7C9A7D6B9387}|..\\SoundBoard.UI\\SoundBoard.UI.csproj|c:\\users\\quentin\\journeymaker\\soundboard.ui\\component\\playlist.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\quentin\\AppData\\Local\\Temp\\.vsdbgsrc\\36f370d5c86d8310f791c1bf8a785c2faecbc2a2\\MainPage.xaml.sg.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
@@ -187,16 +100,19 @@
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\quentin\\AppData\\Local\\Temp\\.vsdbgsrc\\182dd1509c680ebe776a55f29040741a1ad6ea55\\MainPage.xaml.sg.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\Component\\SoundSheet.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
-      "VerticalTabListWidth": 193,
+      "VerticalTabListWidth": 131,
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 44,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Bookmark",
@@ -204,59 +120,312 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ErrorManagement.cs",
+              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI.WPF\\Service\\ErrorManagement.cs",
+              "RelativeDocumentMoniker": "..\\SoundBoard.UI.WPF\\Service\\ErrorManagement.cs",
+              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI.WPF\\Service\\ErrorManagement.cs",
+              "RelativeToolTip": "..\\SoundBoard.UI.WPF\\Service\\ErrorManagement.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T09:12:50.327Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AudioManagement.cs",
+              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI.WPF\\Service\\AudioManagement.cs",
+              "RelativeDocumentMoniker": "..\\SoundBoard.UI.WPF\\Service\\AudioManagement.cs",
+              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI.WPF\\Service\\AudioManagement.cs",
+              "RelativeToolTip": "..\\SoundBoard.UI.WPF\\Service\\AudioManagement.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T09:11:58.252Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MethodBaseInvoker.cs",
+              "DocumentMoniker": "C:\\Users\\quentin\\AppData\\Local\\SourceServer\\b1817e6ded7064a21281e382e063230bd8a198150abaca303040b5f7dab3b908\\src\\libraries\\System.Private.CoreLib\\src\\System\\Reflection\\MethodBaseInvoker.cs",
+              "RelativeDocumentMoniker": "..\\..\\AppData\\Local\\SourceServer\\b1817e6ded7064a21281e382e063230bd8a198150abaca303040b5f7dab3b908\\src\\libraries\\System.Private.CoreLib\\src\\System\\Reflection\\MethodBaseInvoker.cs",
+              "ToolTip": "C:\\Users\\quentin\\AppData\\Local\\SourceServer\\b1817e6ded7064a21281e382e063230bd8a198150abaca303040b5f7dab3b908\\src\\libraries\\System.Private.CoreLib\\src\\System\\Reflection\\MethodBaseInvoker.cs [Lecture seule]",
+              "RelativeToolTip": "..\\..\\AppData\\Local\\SourceServer\\b1817e6ded7064a21281e382e063230bd8a198150abaca303040b5f7dab3b908\\src\\libraries\\System.Private.CoreLib\\src\\System\\Reflection\\MethodBaseInvoker.cs [Lecture seule]",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAAAAAAAAQAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T11:45:31.323Z",
+              "EditorCaption": " [Lecture seule]"
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 5,
-              "Title": "InverseBoolConverter.cs",
-              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\Converters\\InverseBoolConverter.cs",
-              "RelativeDocumentMoniker": "..\\SoundBoard.UI\\Converters\\InverseBoolConverter.cs",
-              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\Converters\\InverseBoolConverter.cs",
-              "RelativeToolTip": "..\\SoundBoard.UI\\Converters\\InverseBoolConverter.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAKAAAAAAAAAA==",
+              "Title": "SoundViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI.WPF\\ViewModel\\SoundViewModel.cs",
+              "RelativeDocumentMoniker": "..\\SoundBoard.UI.WPF\\ViewModel\\SoundViewModel.cs",
+              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI.WPF\\ViewModel\\SoundViewModel.cs",
+              "RelativeToolTip": "..\\SoundBoard.UI.WPF\\ViewModel\\SoundViewModel.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAqwA8AAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-26T13:18:37.4Z",
+              "WhenOpened": "2025-09-30T10:38:54.934Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "AuthLayout.xaml",
-              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\Layout\\AuthLayout.xaml",
-              "RelativeDocumentMoniker": "..\\SoundBoard.UI\\Layout\\AuthLayout.xaml",
-              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\Layout\\AuthLayout.xaml",
-              "RelativeToolTip": "..\\SoundBoard.UI\\Layout\\AuthLayout.xaml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 7,
+              "Title": "RelayCommand.cs",
+              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI.WPF\\Service\\RelayCommand.cs",
+              "RelativeDocumentMoniker": "..\\SoundBoard.UI.WPF\\Service\\RelayCommand.cs",
+              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI.WPF\\Service\\RelayCommand.cs",
+              "RelativeToolTip": "..\\SoundBoard.UI.WPF\\Service\\RelayCommand.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAwwCIAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T10:23:37.228Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SoundItem.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI.WPF\\UsersControl\\SoundItem.xaml.cs",
+              "RelativeDocumentMoniker": "..\\SoundBoard.UI.WPF\\UsersControl\\SoundItem.xaml.cs",
+              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI.WPF\\UsersControl\\SoundItem.xaml.cs",
+              "RelativeToolTip": "..\\SoundBoard.UI.WPF\\UsersControl\\SoundItem.xaml.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAA2wDIAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T10:17:19.366Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SoundItem.xaml",
+              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI.WPF\\UsersControl\\SoundItem.xaml",
+              "RelativeDocumentMoniker": "..\\SoundBoard.UI.WPF\\UsersControl\\SoundItem.xaml",
+              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI.WPF\\UsersControl\\SoundItem.xaml",
+              "RelativeToolTip": "..\\SoundBoard.UI.WPF\\UsersControl\\SoundItem.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-09-15T15:09:45.485Z",
+              "WhenOpened": "2025-09-30T10:15:24.962Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 23,
-              "Title": "SliderType.cs",
-              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\Enum\\SliderType.cs",
-              "RelativeDocumentMoniker": "..\\SoundBoard.UI\\Enum\\SliderType.cs",
-              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\Enum\\SliderType.cs",
-              "RelativeToolTip": "..\\SoundBoard.UI\\Enum\\SliderType.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAOAAAAAAAAAA==",
+              "DocumentIndex": 16,
+              "Title": "PlaySoundCommand.cs",
+              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI.WPF\\Service\\PlaySoundCommand.cs",
+              "RelativeDocumentMoniker": "..\\SoundBoard.UI.WPF\\Service\\PlaySoundCommand.cs",
+              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI.WPF\\Service\\PlaySoundCommand.cs",
+              "RelativeToolTip": "..\\SoundBoard.UI.WPF\\Service\\PlaySoundCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA8AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-11T08:30:03.948Z",
+              "WhenOpened": "2025-09-30T10:04:29.75Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 6,
-              "Title": "Footer.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\Component\\Footer.xaml.cs",
-              "RelativeDocumentMoniker": "..\\SoundBoard.UI\\Component\\Footer.xaml.cs",
-              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\Component\\Footer.xaml.cs",
-              "RelativeToolTip": "..\\SoundBoard.UI\\Component\\Footer.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAaAAAAAAAAAA==",
+              "Title": "Userboard.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI.WPF\\Views\\Pages\\Userboard.xaml.cs",
+              "RelativeDocumentMoniker": "..\\SoundBoard.UI.WPF\\Views\\Pages\\Userboard.xaml.cs",
+              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI.WPF\\Views\\Pages\\Userboard.xaml.cs",
+              "RelativeToolTip": "..\\SoundBoard.UI.WPF\\Views\\Pages\\Userboard.xaml.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAwwE8AAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-11T07:33:45.222Z",
+              "WhenOpened": "2025-09-30T09:21:13.934Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 28,
+              "DocumentIndex": 9,
+              "Title": "Userboard.xaml",
+              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI.WPF\\Views\\Pages\\Userboard.xaml",
+              "RelativeDocumentMoniker": "..\\SoundBoard.UI.WPF\\Views\\Pages\\Userboard.xaml",
+              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI.WPF\\Views\\Pages\\Userboard.xaml",
+              "RelativeToolTip": "..\\SoundBoard.UI.WPF\\Views\\Pages\\Userboard.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-30T09:18:14.781Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DashboardPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI.WPF\\Views\\Pages\\DashboardPage.xaml.cs",
+              "RelativeDocumentMoniker": "..\\SoundBoard.UI.WPF\\Views\\Pages\\DashboardPage.xaml.cs",
+              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI.WPF\\Views\\Pages\\DashboardPage.xaml.cs",
+              "RelativeToolTip": "..\\SoundBoard.UI.WPF\\Views\\Pages\\DashboardPage.xaml.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAtwB4AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T15:33:24.127Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "PageService.cs",
+              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI.WPF\\Service\\PageService.cs",
+              "RelativeDocumentMoniker": "..\\SoundBoard.UI.WPF\\Service\\PageService.cs",
+              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI.WPF\\Service\\PageService.cs",
+              "RelativeToolTip": "..\\SoundBoard.UI.WPF\\Service\\PageService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T15:16:06.582Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "NavigationPage.xaml",
+              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI.WPF\\Views\\NavigationPage.xaml",
+              "RelativeDocumentMoniker": "..\\SoundBoard.UI.WPF\\Views\\NavigationPage.xaml",
+              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI.WPF\\Views\\NavigationPage.xaml",
+              "RelativeToolTip": "..\\SoundBoard.UI.WPF\\Views\\NavigationPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-27T15:15:01.918Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "MainWindow.g.cs",
+              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI.WPF\\obj\\Debug\\net8.0-windows\\MainWindow.g.cs",
+              "RelativeDocumentMoniker": "..\\SoundBoard.UI.WPF\\obj\\Debug\\net8.0-windows\\MainWindow.g.cs",
+              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI.WPF\\obj\\Debug\\net8.0-windows\\MainWindow.g.cs",
+              "RelativeToolTip": "..\\SoundBoard.UI.WPF\\obj\\Debug\\net8.0-windows\\MainWindow.g.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAWwC0AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T14:19:18.3Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DashboardPage.xaml",
+              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI.WPF\\Views\\Pages\\DashboardPage.xaml",
+              "RelativeDocumentMoniker": "..\\SoundBoard.UI.WPF\\Views\\Pages\\DashboardPage.xaml",
+              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI.WPF\\Views\\Pages\\DashboardPage.xaml",
+              "RelativeToolTip": "..\\SoundBoard.UI.WPF\\Views\\Pages\\DashboardPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-27T14:00:48.521Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "XamlReader.cs",
+              "DocumentMoniker": "C:\\Users\\quentin\\AppData\\Local\\Temp\\.vsdbgsrc\\5db00dcc32c2438d68438e1fcc211058187d505b791085c50320c78abe91b13b\\XamlReader.cs",
+              "RelativeDocumentMoniker": "..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\5db00dcc32c2438d68438e1fcc211058187d505b791085c50320c78abe91b13b\\XamlReader.cs",
+              "ToolTip": "C:\\Users\\quentin\\AppData\\Local\\Temp\\.vsdbgsrc\\5db00dcc32c2438d68438e1fcc211058187d505b791085c50320c78abe91b13b\\XamlReader.cs",
+              "RelativeToolTip": "..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\5db00dcc32c2438d68438e1fcc211058187d505b791085c50320c78abe91b13b\\XamlReader.cs",
+              "ViewState": "AgIAAOoBAAAAAAAAAAAwwP4BAAACAAAAAQAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T17:36:02.259Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI.WPF\\App.xaml.cs",
+              "RelativeDocumentMoniker": "..\\SoundBoard.UI.WPF\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI.WPF\\App.xaml.cs",
+              "RelativeToolTip": "..\\SoundBoard.UI.WPF\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T16:03:06.99Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Soundgrid.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI.WPF\\UsersControl\\Soundgrid.xaml.cs",
+              "RelativeDocumentMoniker": "..\\SoundBoard.UI.WPF\\UsersControl\\Soundgrid.xaml.cs",
+              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI.WPF\\UsersControl\\Soundgrid.xaml.cs",
+              "RelativeToolTip": "..\\SoundBoard.UI.WPF\\UsersControl\\Soundgrid.xaml.cs",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAAAFwAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T16:02:27.101Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Soundgrid.xaml",
+              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI.WPF\\UsersControl\\Soundgrid.xaml",
+              "RelativeDocumentMoniker": "..\\SoundBoard.UI.WPF\\UsersControl\\Soundgrid.xaml",
+              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI.WPF\\UsersControl\\Soundgrid.xaml",
+              "RelativeToolTip": "..\\SoundBoard.UI.WPF\\UsersControl\\Soundgrid.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-26T15:52:33.755Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI.WPF\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "..\\SoundBoard.UI.WPF\\AssemblyInfo.cs",
+              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI.WPF\\AssemblyInfo.cs",
+              "RelativeToolTip": "..\\SoundBoard.UI.WPF\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T15:17:23.534Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI.WPF\\App.xaml",
+              "RelativeDocumentMoniker": "..\\SoundBoard.UI.WPF\\App.xaml",
+              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI.WPF\\App.xaml",
+              "RelativeToolTip": "..\\SoundBoard.UI.WPF\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-26T15:17:21.014Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "SoundBoard.UI.WPF.csproj",
+              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI.WPF\\SoundBoard.UI.WPF.csproj",
+              "RelativeDocumentMoniker": "..\\SoundBoard.UI.WPF\\SoundBoard.UI.WPF.csproj",
+              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI.WPF\\SoundBoard.UI.WPF.csproj",
+              "RelativeToolTip": "..\\SoundBoard.UI.WPF\\SoundBoard.UI.WPF.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-26T15:17:18.283Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI.WPF\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "..\\SoundBoard.UI.WPF\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI.WPF\\MainWindow.xaml",
+              "RelativeToolTip": "..\\SoundBoard.UI.WPF\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-26T15:16:31.405Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI.WPF\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "..\\SoundBoard.UI.WPF\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI.WPF\\MainWindow.xaml.cs",
+              "RelativeToolTip": "..\\SoundBoard.UI.WPF\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAwwBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T15:16:31.199Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
               "Title": "ReadMe.txt",
               "DocumentMoniker": "C:\\Users\\quentin\\.nuget\\packages\\communitytoolkit.maui.core\\9.1.1\\ReadMe.txt",
               "RelativeDocumentMoniker": "..\\..\\.nuget\\packages\\communitytoolkit.maui.core\\9.1.1\\ReadMe.txt",
@@ -269,280 +438,18 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 37,
-              "Title": "SoundGridEventArg.cs",
-              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\EventApp\\SoundGridEventArg.cs",
-              "RelativeDocumentMoniker": "..\\SoundBoard.UI\\EventApp\\SoundGridEventArg.cs",
-              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\EventApp\\SoundGridEventArg.cs",
-              "RelativeToolTip": "..\\SoundBoard.UI\\EventApp\\SoundGridEventArg.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAApAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-10T13:58:35.674Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 36,
-              "Title": "SoundItemEventArgs.cs",
-              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\EventApp\\SoundItemEventArgs.cs",
-              "RelativeDocumentMoniker": "..\\SoundBoard.UI\\EventApp\\SoundItemEventArgs.cs",
-              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\EventApp\\SoundItemEventArgs.cs",
-              "RelativeToolTip": "..\\SoundBoard.UI\\EventApp\\SoundItemEventArgs.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-10T13:16:51.876Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 44,
-              "Title": "RequestType.cs",
-              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\Enum\\RequestType.cs",
-              "RelativeDocumentMoniker": "..\\SoundBoard.UI\\Enum\\RequestType.cs",
-              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\Enum\\RequestType.cs",
-              "RelativeToolTip": "..\\SoundBoard.UI\\Enum\\RequestType.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAQAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-10T11:02:51.441Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 45,
-              "Title": "ErrorType.cs",
-              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\Enum\\ErrorType.cs",
-              "RelativeDocumentMoniker": "..\\SoundBoard.UI\\Enum\\ErrorType.cs",
-              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\Enum\\ErrorType.cs",
-              "RelativeToolTip": "..\\SoundBoard.UI\\Enum\\ErrorType.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-10T11:02:10.726Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 40,
-              "Title": "PaginationResponse.cs",
-              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\Models\\PaginationResponse.cs",
-              "RelativeDocumentMoniker": "..\\SoundBoard.UI\\Models\\PaginationResponse.cs",
-              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\Models\\PaginationResponse.cs",
-              "RelativeToolTip": "..\\SoundBoard.UI\\Models\\PaginationResponse.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-10T10:59:25.665Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "ServiceInjection.cs",
-              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\ExtensionMethodes\\ServiceInjection.cs",
-              "RelativeDocumentMoniker": "..\\SoundBoard.UI\\ExtensionMethodes\\ServiceInjection.cs",
-              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\ExtensionMethodes\\ServiceInjection.cs",
-              "RelativeToolTip": "..\\SoundBoard.UI\\ExtensionMethodes\\ServiceInjection.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAsAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-10T10:49:40.184Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 43,
-              "Title": "IHttpClient.cs",
-              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\Service\\HttpClient\\IHttpClient.cs",
-              "RelativeDocumentMoniker": "..\\SoundBoard.UI\\Service\\HttpClient\\IHttpClient.cs",
-              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\Service\\HttpClient\\IHttpClient.cs",
-              "RelativeToolTip": "..\\SoundBoard.UI\\Service\\HttpClient\\IHttpClient.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAqwAgAAAAVAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-10T10:48:10.89Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 42,
-              "Title": "HttpClient.cs",
-              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\Service\\HttpClient\\HttpClient.cs",
-              "RelativeDocumentMoniker": "..\\SoundBoard.UI\\Service\\HttpClient\\HttpClient.cs",
-              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\Service\\HttpClient\\HttpClient.cs",
-              "RelativeToolTip": "..\\SoundBoard.UI\\Service\\HttpClient\\HttpClient.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAALsAAAAkAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-10T10:47:41.733Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "GlobalXmlns.cs",
-              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\GlobalXmlns.cs",
-              "RelativeDocumentMoniker": "..\\SoundBoard.UI\\GlobalXmlns.cs",
-              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\GlobalXmlns.cs",
-              "RelativeToolTip": "..\\SoundBoard.UI\\GlobalXmlns.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAABpAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-10T10:47:16.017Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 46,
-              "Title": "PlaylistViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\ViewModel\\PlaylistViewModel.cs",
-              "RelativeDocumentMoniker": "..\\SoundBoard.UI\\ViewModel\\PlaylistViewModel.cs",
-              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\ViewModel\\PlaylistViewModel.cs",
-              "RelativeToolTip": "..\\SoundBoard.UI\\ViewModel\\PlaylistViewModel.cs",
-              "ViewState": "AgIAAAIAAAAAAAAAAAAnwAkAAAAEAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-10T10:41:17.084Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 41,
-              "Title": "Playlist.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\Page\\Playlist.xaml.cs",
-              "RelativeDocumentMoniker": "..\\SoundBoard.UI\\Page\\Playlist.xaml.cs",
-              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\Page\\Playlist.xaml.cs",
-              "RelativeToolTip": "..\\SoundBoard.UI\\Page\\Playlist.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAoAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-10T10:05:14.859Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 21,
-              "Title": "PlaylistItem.cs",
-              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\Models\\PlaylistItem.cs",
-              "RelativeDocumentMoniker": "..\\SoundBoard.UI\\Models\\PlaylistItem.cs",
-              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\Models\\PlaylistItem.cs",
-              "RelativeToolTip": "..\\SoundBoard.UI\\Models\\PlaylistItem.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAwBgAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-10T10:04:34.553Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 31,
-              "Title": "Playlist.xaml",
-              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\Page\\Playlist.xaml",
-              "RelativeDocumentMoniker": "..\\SoundBoard.UI\\Page\\Playlist.xaml",
-              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\Page\\Playlist.xaml",
-              "RelativeToolTip": "..\\SoundBoard.UI\\Page\\Playlist.xaml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAOAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-09-10T09:51:53.605Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "Footer.xaml",
-              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\Component\\Footer.xaml",
-              "RelativeDocumentMoniker": "..\\SoundBoard.UI\\Component\\Footer.xaml",
-              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\Component\\Footer.xaml",
-              "RelativeToolTip": "..\\SoundBoard.UI\\Component\\Footer.xaml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-09-10T08:35:18.211Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 35,
-              "Title": "Header.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\Component\\Header.xaml.cs",
-              "RelativeDocumentMoniker": "..\\SoundBoard.UI\\Component\\Header.xaml.cs",
-              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\Component\\Header.xaml.cs",
-              "RelativeToolTip": "..\\SoundBoard.UI\\Component\\Header.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-10T08:28:12.59Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 48,
-              "Title": "Header.xaml",
-              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\Component\\Header.xaml",
-              "RelativeDocumentMoniker": "..\\SoundBoard.UI\\Component\\Header.xaml",
-              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\Component\\Header.xaml",
-              "RelativeToolTip": "..\\SoundBoard.UI\\Component\\Header.xaml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-09-10T08:24:52.342Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "MauiProgram.cs",
-              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\MauiProgram.cs",
-              "RelativeDocumentMoniker": "..\\SoundBoard.UI\\MauiProgram.cs",
-              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\MauiProgram.cs",
-              "RelativeToolTip": "..\\SoundBoard.UI\\MauiProgram.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAMAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-10T08:13:31.56Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 32,
+              "DocumentIndex": 33,
               "Title": "SoundSheet.xaml.cs",
               "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\Component\\SoundSheet.xaml.cs",
               "RelativeDocumentMoniker": "..\\SoundBoard.UI\\Component\\SoundSheet.xaml.cs",
               "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\Component\\SoundSheet.xaml.cs",
               "RelativeToolTip": "..\\SoundBoard.UI\\Component\\SoundSheet.xaml.cs",
-              "ViewState": "AgIAAI8AAAAAAAAAAAA7wKEAAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-08T12:21:17.773Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-08T12:21:17.773Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 33,
-              "Title": "SoundSheet.xaml",
-              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\Component\\SoundSheet.xaml",
-              "RelativeDocumentMoniker": "..\\SoundBoard.UI\\Component\\SoundSheet.xaml",
-              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\Component\\SoundSheet.xaml",
-              "RelativeToolTip": "..\\SoundBoard.UI\\Component\\SoundSheet.xaml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-09-08T12:20:37.354Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 24,
-              "Title": "SoundGrid.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\Component\\SoundGrid.xaml.cs",
-              "RelativeDocumentMoniker": "..\\SoundBoard.UI\\Component\\SoundGrid.xaml.cs",
-              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\Component\\SoundGrid.xaml.cs",
-              "RelativeToolTip": "..\\SoundBoard.UI\\Component\\SoundGrid.xaml.cs",
-              "ViewState": "AgIAAFwAAAAAAAAAAAAYwHAAAAA2AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-08T11:06:52.887Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "SoundGrid.xaml",
-              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\Component\\SoundGrid.xaml",
-              "RelativeDocumentMoniker": "..\\SoundBoard.UI\\Component\\SoundGrid.xaml",
-              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\Component\\SoundGrid.xaml",
-              "RelativeToolTip": "..\\SoundBoard.UI\\Component\\SoundGrid.xaml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-09-08T11:06:50.168Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 51,
+              "DocumentIndex": 26,
               "Title": "Component_SoundGrid.xaml.sg.cs",
               "DocumentMoniker": "C:\\Users\\quentin\\AppData\\Local\\Temp\\VSGeneratedDocuments\\d9a90190-43e8-dce2-af2a-923ee91c0024\\Component_SoundGrid.xaml.sg.cs",
               "RelativeDocumentMoniker": "..\\..\\AppData\\Local\\Temp\\VSGeneratedDocuments\\d9a90190-43e8-dce2-af2a-923ee91c0024\\Component_SoundGrid.xaml.sg.cs",
@@ -553,46 +460,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 29,
-              "Title": "PageSoundLibrary.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\Page\\PageSoundLibrary.xaml.cs",
-              "RelativeDocumentMoniker": "..\\SoundBoard.UI\\Page\\PageSoundLibrary.xaml.cs",
-              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\Page\\PageSoundLibrary.xaml.cs",
-              "RelativeToolTip": "..\\SoundBoard.UI\\Page\\PageSoundLibrary.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAuAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-08T10:55:29.529Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 25,
-              "Title": "SoundLibrary.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\Component\\SoundLibrary.xaml.cs",
-              "RelativeDocumentMoniker": "..\\SoundBoard.UI\\Component\\SoundLibrary.xaml.cs",
-              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\Component\\SoundLibrary.xaml.cs",
-              "RelativeToolTip": "..\\SoundBoard.UI\\Component\\SoundLibrary.xaml.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAA4wC8AAAAoAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-08T10:43:09.637Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 38,
-              "Title": "PageMusicLibrary.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\Page\\PageMusicLibrary.xaml.cs",
-              "RelativeDocumentMoniker": "..\\SoundBoard.UI\\Page\\PageMusicLibrary.xaml.cs",
-              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\Page\\PageMusicLibrary.xaml.cs",
-              "RelativeToolTip": "..\\SoundBoard.UI\\Page\\PageMusicLibrary.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAACAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-08T10:38:14.697Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 57,
+              "DocumentIndex": 28,
               "Title": "MainPage.xaml.sg.cs",
               "DocumentMoniker": "C:\\Users\\quentin\\AppData\\Local\\Temp\\.vsdbgsrc\\36f370d5c86d8310f791c1bf8a785c2faecbc2a2\\MainPage.xaml.sg.cs",
               "RelativeDocumentMoniker": "..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\36f370d5c86d8310f791c1bf8a785c2faecbc2a2\\MainPage.xaml.sg.cs",
@@ -603,59 +471,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 50,
-              "Title": "AuthLayout.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\Layout\\AuthLayout.xaml.cs",
-              "RelativeDocumentMoniker": "..\\SoundBoard.UI\\Layout\\AuthLayout.xaml.cs",
-              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\Layout\\AuthLayout.xaml.cs",
-              "RelativeToolTip": "..\\SoundBoard.UI\\Layout\\AuthLayout.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAA0AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-08T09:56:14.995Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "MainLayout.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\Layout\\MainLayout.xaml.cs",
-              "RelativeDocumentMoniker": "..\\SoundBoard.UI\\Layout\\MainLayout.xaml.cs",
-              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\Layout\\MainLayout.xaml.cs",
-              "RelativeToolTip": "..\\SoundBoard.UI\\Layout\\MainLayout.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-08T09:55:49.036Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "MainLayout.xaml",
-              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\Layout\\MainLayout.xaml",
-              "RelativeDocumentMoniker": "..\\SoundBoard.UI\\Layout\\MainLayout.xaml",
-              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\Layout\\MainLayout.xaml",
-              "RelativeToolTip": "..\\SoundBoard.UI\\Layout\\MainLayout.xaml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAcAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-09-08T09:39:49.494Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "UserSoundBoard.xaml",
-              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\Page\\UserSoundBoard.xaml",
-              "RelativeDocumentMoniker": "..\\SoundBoard.UI\\Page\\UserSoundBoard.xaml",
-              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\Page\\UserSoundBoard.xaml",
-              "RelativeToolTip": "..\\SoundBoard.UI\\Page\\UserSoundBoard.xaml",
-              "ViewState": "AgIAAAUAAAAAAAAAAAAiwBkAAAARAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-09-07T19:41:01.645Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 58,
+              "DocumentIndex": 29,
               "Title": "AppShell.xaml.sg.cs",
               "DocumentMoniker": "C:\\Users\\quentin\\AppData\\Local\\Temp\\.vsdbgsrc\\b6cf8a3331a71e309651516e960a34a5eb394be1\\AppShell.xaml.sg.cs",
               "RelativeDocumentMoniker": "..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\b6cf8a3331a71e309651516e960a34a5eb394be1\\AppShell.xaml.sg.cs",
@@ -666,202 +482,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "App.xaml",
-              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\App.xaml",
-              "RelativeDocumentMoniker": "..\\SoundBoard.UI\\App.xaml",
-              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\App.xaml",
-              "RelativeToolTip": "..\\SoundBoard.UI\\App.xaml",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAcAAAAbAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-09-07T18:47:52.259Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 47,
-              "Title": "AppShell.xaml",
-              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\AppShell.xaml",
-              "RelativeDocumentMoniker": "..\\SoundBoard.UI\\AppShell.xaml",
-              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\AppShell.xaml",
-              "RelativeToolTip": "..\\SoundBoard.UI\\AppShell.xaml",
-              "ViewState": "AgIAAAAAAAAAAAAAAIBJwBMAAAA8AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-09-07T18:47:29.175Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 55,
-              "Title": "NavigationBar.xaml",
-              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\Component\\NavigationBar.xaml",
-              "RelativeDocumentMoniker": "..\\SoundBoard.UI\\Component\\NavigationBar.xaml",
-              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\Component\\NavigationBar.xaml",
-              "RelativeToolTip": "..\\SoundBoard.UI\\Component\\NavigationBar.xaml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAOAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-09-07T18:33:24.686Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 56,
-              "Title": "Playlist.xaml",
-              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\Component\\Playlist.xaml",
-              "RelativeDocumentMoniker": "..\\SoundBoard.UI\\Component\\Playlist.xaml",
-              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\Component\\Playlist.xaml",
-              "RelativeToolTip": "..\\SoundBoard.UI\\Component\\Playlist.xaml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAOAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-09-07T18:31:51.424Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 39,
-              "Title": "PageMusicLibrary.xaml",
-              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\Page\\PageMusicLibrary.xaml",
-              "RelativeDocumentMoniker": "..\\SoundBoard.UI\\Page\\PageMusicLibrary.xaml",
-              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\Page\\PageMusicLibrary.xaml",
-              "RelativeToolTip": "..\\SoundBoard.UI\\Page\\PageMusicLibrary.xaml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA4AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-09-07T18:31:24.292Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 30,
-              "Title": "PageSoundLibrary.xaml",
-              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\Page\\PageSoundLibrary.xaml",
-              "RelativeDocumentMoniker": "..\\SoundBoard.UI\\Page\\PageSoundLibrary.xaml",
-              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\Page\\PageSoundLibrary.xaml",
-              "RelativeToolTip": "..\\SoundBoard.UI\\Page\\PageSoundLibrary.xaml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAqAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-09-07T18:31:07.04Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "SoundPlayer.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\Component\\SoundPlayer.xaml.cs",
-              "RelativeDocumentMoniker": "..\\SoundBoard.UI\\Component\\SoundPlayer.xaml.cs",
-              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\Component\\SoundPlayer.xaml.cs",
-              "RelativeToolTip": "..\\SoundBoard.UI\\Component\\SoundPlayer.xaml.cs",
-              "ViewState": "AgIAAAIAAAAAAAAAAAAswBMAAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-07T16:51:53.63Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "SoundPlayer.xaml",
-              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\Component\\SoundPlayer.xaml",
-              "RelativeDocumentMoniker": "..\\SoundBoard.UI\\Component\\SoundPlayer.xaml",
-              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\Component\\SoundPlayer.xaml",
-              "RelativeToolTip": "..\\SoundBoard.UI\\Component\\SoundPlayer.xaml",
-              "ViewState": "AgIAAFkAAAAAAAAAAAAUwHgAAABLAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-09-07T16:51:48.685Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "SoundPlayService.cs",
-              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\Service\\SoundPlayService.cs",
-              "RelativeDocumentMoniker": "..\\SoundBoard.UI\\Service\\SoundPlayService.cs",
-              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\Service\\SoundPlayService.cs",
-              "RelativeToolTip": "..\\SoundBoard.UI\\Service\\SoundPlayService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAQAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-07T16:50:18.709Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 19,
-              "Title": "ISoundPlayService.cs",
-              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\Service\\ISoundPlayService.cs",
-              "RelativeDocumentMoniker": "..\\SoundBoard.UI\\Service\\ISoundPlayService.cs",
-              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\Service\\ISoundPlayService.cs",
-              "RelativeToolTip": "..\\SoundBoard.UI\\Service\\ISoundPlayService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAkAAAAVAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-07T16:49:20.324Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "SoundItemUI.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\Component\\SoundItemUI.xaml.cs",
-              "RelativeDocumentMoniker": "..\\SoundBoard.UI\\Component\\SoundItemUI.xaml.cs",
-              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\Component\\SoundItemUI.xaml.cs",
-              "RelativeToolTip": "..\\SoundBoard.UI\\Component\\SoundItemUI.xaml.cs",
-              "ViewState": "AgIAAAsAAAAAAAAAAAAIwA8AAAAqAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-07T13:33:32.214Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "SoundItemUI.xaml",
-              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\Component\\SoundItemUI.xaml",
-              "RelativeDocumentMoniker": "..\\SoundBoard.UI\\Component\\SoundItemUI.xaml",
-              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\Component\\SoundItemUI.xaml",
-              "RelativeToolTip": "..\\SoundBoard.UI\\Component\\SoundItemUI.xaml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAOAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-09-07T13:33:26.032Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 34,
-              "Title": "MusicLibrary.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\Component\\MusicLibrary.xaml.cs",
-              "RelativeDocumentMoniker": "..\\SoundBoard.UI\\Component\\MusicLibrary.xaml.cs",
-              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\Component\\MusicLibrary.xaml.cs",
-              "RelativeToolTip": "..\\SoundBoard.UI\\Component\\MusicLibrary.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-07T12:58:58.442Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 54,
-              "Title": "MusicLibrary.xaml",
-              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\Component\\MusicLibrary.xaml",
-              "RelativeDocumentMoniker": "..\\SoundBoard.UI\\Component\\MusicLibrary.xaml",
-              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\Component\\MusicLibrary.xaml",
-              "RelativeToolTip": "..\\SoundBoard.UI\\Component\\MusicLibrary.xaml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-09-07T12:58:40.506Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "SoundItem.cs",
-              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\Models\\SoundItem.cs",
-              "RelativeDocumentMoniker": "..\\SoundBoard.UI\\Models\\SoundItem.cs",
-              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\Models\\SoundItem.cs",
-              "RelativeToolTip": "..\\SoundBoard.UI\\Models\\SoundItem.cs",
-              "ViewState": "AgIAAC0AAAAAAAAAAAAWwD4AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-07T12:38:59.303Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 60,
+              "DocumentIndex": 31,
               "Title": "MainPage.xaml.sg.cs",
               "DocumentMoniker": "C:\\Users\\quentin\\AppData\\Local\\Temp\\.vsdbgsrc\\a3182d17dadf913165ac3ab1a4e63abb947a49e1\\MainPage.xaml.sg.cs",
               "RelativeDocumentMoniker": "..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\a3182d17dadf913165ac3ab1a4e63abb947a49e1\\MainPage.xaml.sg.cs",
@@ -872,7 +493,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 59,
+              "DocumentIndex": 30,
               "Title": "Component_SoundItem.xaml.sg.cs",
               "DocumentMoniker": "C:\\Users\\quentin\\AppData\\Local\\Temp\\.vsdbgsrc\\711e71a80917f17a4ea316178abe374ed8088c0a\\Component_SoundItem.xaml.sg.cs",
               "RelativeDocumentMoniker": "..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\711e71a80917f17a4ea316178abe374ed8088c0a\\Component_SoundItem.xaml.sg.cs",
@@ -883,59 +504,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "SoundLibrary.xaml",
-              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\Component\\SoundLibrary.xaml",
-              "RelativeDocumentMoniker": "..\\SoundBoard.UI\\Component\\SoundLibrary.xaml",
-              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\Component\\SoundLibrary.xaml",
-              "RelativeToolTip": "..\\SoundBoard.UI\\Component\\SoundLibrary.xaml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAeAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-09-07T12:04:19.693Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 20,
-              "Title": "ServiceResponse.cs",
-              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\Models\\ServiceResponse.cs",
-              "RelativeDocumentMoniker": "..\\SoundBoard.UI\\Models\\ServiceResponse.cs",
-              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\Models\\ServiceResponse.cs",
-              "RelativeToolTip": "..\\SoundBoard.UI\\Models\\ServiceResponse.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA0AAAAsAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-07T11:47:27.648Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 22,
-              "Title": "GlobalUsing.cs",
-              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\GlobalUsing.cs",
-              "RelativeDocumentMoniker": "..\\SoundBoard.UI\\GlobalUsing.cs",
-              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\GlobalUsing.cs",
-              "RelativeToolTip": "..\\SoundBoard.UI\\GlobalUsing.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAZAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-07T11:43:37.073Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 26,
-              "Title": "SoundBoard.UI.csproj",
-              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\SoundBoard.UI.csproj",
-              "RelativeDocumentMoniker": "..\\SoundBoard.UI\\SoundBoard.UI.csproj",
-              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\SoundBoard.UI.csproj",
-              "RelativeToolTip": "..\\SoundBoard.UI\\SoundBoard.UI.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIEAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-09-07T11:34:50.011Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 49,
+              "DocumentIndex": 25,
               "Title": "Microsoft.Common.CurrentVersion.targets",
               "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
               "RelativeDocumentMoniker": "..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
@@ -949,19 +518,6 @@
             {
               "$type": "Document",
               "DocumentIndex": 27,
-              "Title": "MainPage.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\MainPage.xaml.cs",
-              "RelativeDocumentMoniker": "..\\SoundBoard.UI\\MainPage.xaml.cs",
-              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\MainPage.xaml.cs",
-              "RelativeToolTip": "..\\SoundBoard.UI\\MainPage.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFEAAAAQAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-07T11:10:33.643Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 52,
               "Title": "App.g.i.cs",
               "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\obj\\Debug\\net9.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs",
               "RelativeDocumentMoniker": "..\\SoundBoard.UI\\obj\\Debug\\net9.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs",
@@ -974,7 +530,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 61,
+              "DocumentIndex": 32,
               "Title": "MainPage.xaml.sg.cs",
               "DocumentMoniker": "C:\\Users\\quentin\\AppData\\Local\\Temp\\.vsdbgsrc\\182dd1509c680ebe776a55f29040741a1ad6ea55\\MainPage.xaml.sg.cs",
               "RelativeDocumentMoniker": "..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\182dd1509c680ebe776a55f29040741a1ad6ea55\\MainPage.xaml.sg.cs",
@@ -982,19 +538,6 @@
               "RelativeToolTip": "..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\182dd1509c680ebe776a55f29040741a1ad6ea55\\MainPage.xaml.sg.cs",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-09-07T11:06:23.409Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 53,
-              "Title": "MainPage.xaml",
-              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\MainPage.xaml",
-              "RelativeDocumentMoniker": "..\\SoundBoard.UI\\MainPage.xaml",
-              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI\\MainPage.xaml",
-              "RelativeToolTip": "..\\SoundBoard.UI\\MainPage.xaml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA4AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-09-07T11:02:49.368Z",
-              "EditorCaption": ""
             }
           ]
         },

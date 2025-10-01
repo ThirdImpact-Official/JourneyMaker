@@ -20,6 +20,9 @@
             </Grid.RowDefinitions>
             <ScrollView Grid.Column="0">
                 <Component:SoundLibrary Grid.Column="0"/>
+                <TabbedPaged>
+                    
+                </TabbedPaged>
             </ScrollView>
 
             <ScrollView Grid.Column="1">

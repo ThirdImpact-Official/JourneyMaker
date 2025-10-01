@@ -4,6 +4,7 @@ using Plugin.Maui.Audio;
 using SoundBoard.UI.ExtensionMethodes;
 using UraniumUI;
 using UraniumUI.Dialogs;
+using CommunityToolkit.Maui;
 
 namespace SoundBoard.UI
 {
@@ -12,31 +13,23 @@ namespace SoundBoard.UI
         public static MauiApp CreateMauiApp()
         {
             var builder = MauiApp.CreateBuilder();
-            builder
-                .UseMauiApp<App>()
-                .ConfigureFonts(fonts =>
-                {
-                    fonts.AddFont("OpenSans-Regular.ttf", "OpenSansRegular");
-                    fonts.AddFont("OpenSans-Semibold.ttf", "OpenSansSemibold");
-                    fonts.AddFontAwesomeIconFonts();
-                });
-
+            builder.UseMauiApp<App>().ConfigureFonts(fonts =>
+            {
+                fonts.AddFont("OpenSans-Regular.ttf", "OpenSansRegular");
+                fonts.AddFont("OpenSans-Semibold.ttf", "OpenSansSemibold");
+                fonts.AddFontAwesomeIconFonts();
+            }).UseMauiCommunityToolkit();
+            
             //uraniumui injection
-            builder.UseUraniumUI()
-                .UseUraniumUIMaterial();
-
+            builder.UseUraniumUI().UseUraniumUIMaterial();
             //custom dependencyInjection
-          
             builder.Services.AddService();
             builder.Services.AddCommunityToolkitDialogs();
             //addcustom 
-
             builder.AddAudio();
-
 #if DEBUG
             builder.Logging.AddDebug();
 #endif
-
             return builder.Build();
         }
     }

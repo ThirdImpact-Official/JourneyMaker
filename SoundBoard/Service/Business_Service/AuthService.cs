@@ -2,7 +2,9 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
+using Microsoft.AspNetCore.Http.HttpResults;
 using Microsoft.AspNetCore.Identity;
+using Microsoft.AspNetCore.Mvc;
 using SoundBoard.Dto.Auth;
 using SoundBoard.Models.Datatype;
 
@@ -111,12 +113,14 @@ namespace SoundBoard.Service.Business_Service
         {
             try
             {
-
+                return BussinessManager.Success<AuthResponse>(new AuthResponse());
             }
             catch (System.Exception ex)
             { 
-                return BussinessManager.Failure<AuthResponse>(Errortype.Bad,ex.Message);
+                return  BussinessManager.Failure<AuthResponse>(Errortype.Bad,ex.Message);
             }
         }
+
+
     }
 }

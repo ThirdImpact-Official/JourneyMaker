@@ -1,0 +1,9 @@
+c:\Users\quentin\JourneyMaker\SoundBoard\obj\Debug\net8.0\SoundBoard.csproj.AssemblyReference.cache
+c:\Users\quentin\JourneyMaker\SoundBoard\obj\Debug\net8.0\rpswa.dswa.cache.json
+c:\Users\quentin\JourneyMaker\SoundBoard\obj\Debug\net8.0\SoundBoard.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\quentin\JourneyMaker\SoundBoard\obj\Debug\net8.0\SoundBoard.AssemblyInfoInputs.cache
+c:\Users\quentin\JourneyMaker\SoundBoard\obj\Debug\net8.0\SoundBoard.AssemblyInfo.cs
+c:\Users\quentin\JourneyMaker\SoundBoard\obj\Debug\net8.0\SoundBoard.csproj.CoreCompileInputs.cache
+c:\Users\quentin\JourneyMaker\SoundBoard\obj\Debug\net8.0\SoundBoard.MvcApplicationPartsAssemblyInfo.cs
+c:\Users\quentin\JourneyMaker\SoundBoard\obj\Debug\net8.0\SoundBoard.MvcApplicationPartsAssemblyInfo.cache
+c:\Users\quentin\JourneyMaker\SoundBoard\obj\Debug\net8.0\SoundBoard.sourcelink.json

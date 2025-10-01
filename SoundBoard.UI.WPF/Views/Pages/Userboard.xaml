@@ -1,0 +1,76 @@
+﻿<Page
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:SoundBoard.UI.WPF.Views.Pages"
+      xmlns:component="clr-namespace:SoundBoard.UI.WPF.UsersControl"
+      xmlns:ui="http://schemas.lepo.co/wpfui/2022/xaml" xmlns:UsersControl="clr-namespace:SoundBoard.UI.WPF.UsersControl" xmlns:viewmodel="clr-namespace:SoundBoard.UI.WPF.ViewModel" d:DataContext="{d:DesignInstance Type=viewmodel:SoundViewModel}" x:Class="SoundBoard.UI.WPF.Views.Pages.Userboard"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="Userboard" WindowHeight="600" WindowWidth="800" WindowTitle="user soundboard">
+    <Grid RenderTransformOrigin="0.497,0.594">
+        <Grid.RowDefinitions >
+            <RowDefinition Height="*" MinHeight="24"  />
+            <RowDefinition Height="*" MinHeight="0" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="*" />
+            <ColumnDefinition Width="*" />
+        </Grid.ColumnDefinitions>
+       
+            <StackPanel Grid.Column="0" 
+                           Orientation="Horizontal"
+                           VerticalAlignment="Center">
+                <TextBlock Text="{Binding SoundCollection.Count, StringFormat=' - {0} sounds loaded'}"
+                               FontSize="16"
+                               Foreground="White"
+                               VerticalAlignment="Center"
+                               Margin="10,0,0,0"/>
+                <TextBlock Text="🎵 Sound Board" 
+                               FontSize="24" 
+                               FontWeight="Bold"
+                               Foreground="White"
+                               />
+            </StackPanel>
+        <StackPanel Grid.Column="2" Grid.Row="0" 
+                           Orientation="Horizontal">
+            <Button Content="➕ Add Sounds" 
+                            Command="{Binding AddSoundCommand}"
+                            Background="#27AE60"
+                            Foreground="White"
+                            Padding="15,8"
+                            Margin="5,0"
+                            BorderThickness="0"
+                            Cursor="Hand"
+                            FontWeight="Bold"/>
+
+            <Button Content="🗑️ Clear All" 
+                            Command="{Binding ClearAllCommand}"
+                            Background="#E74C3C"
+                            Foreground="White"
+                            Padding="15,8"
+                            Margin="5,0"
+                            BorderThickness="0"
+                            Cursor="Hand"
+                            FontWeight="Bold"/>
+        </StackPanel>
+        <!-- Title -->
+
+        <!-- Action Buttons -->
+        <Grid Grid.Row="1" Grid.ColumnSpan="2">
+            <!-- Drop Zone Hint -->
+            <TextBlock Text="📁 Drag and drop audio files here or click 'Add Sounds'"
+                       FontSize="18"
+                       Foreground="#555555"
+                       HorizontalAlignment="Center"
+                       VerticalAlignment="Center"
+                      />
+
+            <!-- SoundGrid Control -->
+            <component:Soundgrid />
+        </Grid>
+    </Grid>
+</Page>
