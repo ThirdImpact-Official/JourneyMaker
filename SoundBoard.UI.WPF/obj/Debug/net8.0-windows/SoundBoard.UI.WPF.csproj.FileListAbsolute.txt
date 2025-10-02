@@ -58,3 +58,5 @@ C:\Users\quentin\JourneyMaker\SoundBoard.UI.WPF\obj\Debug\net8.0-windows\UsersCo
 C:\Users\quentin\JourneyMaker\SoundBoard.UI.WPF\obj\Debug\net8.0-windows\UsersControl\ModalBox.g.cs
 C:\Users\quentin\JourneyMaker\SoundBoard.UI.WPF\obj\Debug\net8.0-windows\UsersControl\ModalBox.baml
 C:\Users\quentin\JourneyMaker\SoundBoard.UI.WPF\bin\Debug\net8.0-windows\Newtonsoft.Json.dll
+C:\Users\quentin\JourneyMaker\SoundBoard.UI.WPF\obj\Debug\net8.0-windows\Views\Pages\SettingPage.g.cs
+C:\Users\quentin\JourneyMaker\SoundBoard.UI.WPF\obj\Debug\net8.0-windows\Views\Pages\SettingPage.baml

@@ -20,11 +20,11 @@
             <ColumnDefinition Width="*" />
             <ColumnDefinition Width="*" />
         </Grid.ColumnDefinitions>
-       
-            <StackPanel Grid.Column="0" 
+
+        <StackPanel Grid.Column="0" 
                            Orientation="Horizontal"
                            VerticalAlignment="Center">
-                <TextBlock Text="{Binding SoundCollection.Count, StringFormat=' - {0} sounds loaded'}"
+            <TextBlock Text="{Binding SoundCollection.Count, StringFormat=' - {0} sounds loaded'}"
                                FontSize="16"
                                Foreground="White"
                                VerticalAlignment="Center"
@@ -65,11 +65,11 @@
             <TextBlock Text="📁 Drag and drop audio files here or click 'Add Sounds'"
                        FontSize="18"
                        Foreground="#555555"
-                       HorizontalAlignment="Center"
-                       VerticalAlignment="Center"
+                       HorizontalAlignment="Left"
+                       VerticalAlignment="Top" Margin="15,-54,0,0"
                       />
 
-           
+
         </Grid>
     </Grid>
 </Page>

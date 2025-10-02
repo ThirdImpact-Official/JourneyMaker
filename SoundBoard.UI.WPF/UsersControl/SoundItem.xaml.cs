@@ -1,4 +1,5 @@
-﻿using SoundBoard.UI.WPF.ViewModel;
+﻿using SoundBoard.UI.WPF.Service;
+using SoundBoard.UI.WPF.ViewModel;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -83,7 +84,11 @@ namespace SoundBoard.UI.WPF.UsersControl
             this.cardTitle.Content = SoundViewModel.Title; 
             this.DataContext = this;
         }
-
+        /// <summary>
+        /// implement the event link to the play button
+        /// </summary>
+        /// <param name="sender"></param>
+        /// <param name="e"></param>
         private void CardAction_Click(object sender, RoutedEventArgs e)
         {
             try
@@ -102,10 +107,14 @@ namespace SoundBoard.UI.WPF.UsersControl
                 
             }
             catch (Exception ex) {
-                System.Windows.MessageBox.Show("an error has occured "+ ex.Message);
+              ErrorManagement.ErrorBox(ex);
             }
         }
-
+        /// <summary>
+        /// implement the event link to the stop event
+        /// </summary>
+        /// <param name="sender"></param>
+        /// <param name="e"></param>
         private void StopButton_Click(object sender, RoutedEventArgs e)
         {
             try
@@ -117,10 +126,13 @@ namespace SoundBoard.UI.WPF.UsersControl
                 SoundViewModel.RewindSound();
             }
             catch (Exception ex) {
-                System.Windows.MessageBox.Show("an error has occured " + ex.Message);
+                ErrorManagement.ErrorBox(ex);
             }
         }
-
+        /// <summary>
+        /// allow th property management
+        /// </summary>
+        /// <param name="propertyName"></param>
         protected virtual void OnPropertyChanged(string propertyName)
         {
             PropertyChanged?.Invoke(this, new PropertyChangedEventArgs(propertyName));
