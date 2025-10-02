@@ -34,7 +34,9 @@ namespace SoundBoard.UI.WPF.UsersControl
         public string _cardname;
 
         public event PropertyChangedEventHandler? PropertyChanged;
-
+        /// <summary>
+        /// 
+        /// </summary>
         public string Cardname {
             get => this._cardname; 
             
@@ -44,22 +46,29 @@ namespace SoundBoard.UI.WPF.UsersControl
                 OnPropertyChanged(nameof(Cardname));
             }
         }
+        /// <summary>
+        /// View Model
+        /// </summary>
         public SoundViewModel SoundViewModel
         {
             get => (SoundViewModel)GetValue(SoundViewModelProperty);
             set{ SetValue(SoundViewModelProperty, value);
-                Cardname = System.IO.Path.GetFileName(value.audioFile.FileName);
+                if (value?.audioFile?.FileName != null)
+                    Cardname = System.IO.Path.GetFileName(value.audioFile.FileName);
+                else
+                    Cardname = "Empty";
+
             }
         }
 
         public SoundItem(SoundViewModel itemviewModel)
         {
-
             InitializeComponent();
-            SoundViewModel = new SoundViewModel("C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI.WPF\\music\\574679_Stefan-KC---Clouds-In-The-.mp3");
-            this.cardTitle.Content = SoundViewModel.Title;
+            SoundViewModel = itemviewModel; // utiliser l'objet passé
+            Cardname = System.IO.Path.GetFileName(SoundViewModel.audioFile.FileName);
             this.DataContext = this;
         }
+
         public SoundItem()
         {
             InitializeComponent();

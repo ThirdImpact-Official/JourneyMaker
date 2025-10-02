@@ -16,18 +16,31 @@
         </Grid.RowDefinitions>
         
         <!-- Title Bar -->
-        <ui:TitleBar Grid.Row="0" Title="Dashboard" ShowMaximize="True" ShowMinimize="True"/>
+        <ui:TitleBar 
+            Grid.Row="0" 
+            Title="Dashboard" 
+            ShowMaximize="True" 
+            ShowMinimize="True"/>
         <ui:NavigationView Grid.Row="1" x:Name="Root">
             <ui:NavigationView.Header>
-                <ui:BreadcrumbBar Margin="42,32,0,0" FontSize="28" FontWeight="DemiBold" />
+                <ui:BreadcrumbBar 
+                    Margin="42,32,0,0" 
+                    FontSize="28" 
+                    FontWeight="DemiBold" />
             </ui:NavigationView.Header>
             <ui:NavigationView.MenuItems>
-                <ui:NavigationViewItem Content="Dashboard"  TargetPageType="{x:Type pages:DashboardPage}" >
+                <ui:NavigationViewItem 
+                    Content="Dashboard"  
+                    TargetPageType="{x:Type pages:DashboardPage}" 
+                    CacheMode="BitmapCache" >
                     <ui:NavigationViewItem.Icon>
                         <ui:SymbolIcon Symbol="Home24" />
                     </ui:NavigationViewItem.Icon>
                 </ui:NavigationViewItem>
-                <ui:NavigationViewItem Content="UserBoard"  TargetPageType="{x:Type pages:Userboard}" >
+                <ui:NavigationViewItem 
+                    Content="UserBoard"  
+                    TargetPageType="{x:Type pages:Userboard}" 
+                    CacheMode="BitmapCache" >
                     <ui:NavigationViewItem.Icon>
                         <ui:SymbolIcon Symbol="Home24" />
                     </ui:NavigationViewItem.Icon>

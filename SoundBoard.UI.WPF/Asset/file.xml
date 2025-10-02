@@ -1,0 +1,45 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <Grids>
+    <GridId>feedec94-03d5-47b0-bd2d-20bdf5d4f7ed</GridId>
+    <GridName>naming</GridName>
+    <MaxRow>4</MaxRow>
+    <MaxCol>4</MaxCol>
+    <TabIndex>0</TabIndex>
+  </Grids>
+  <Sounds>
+    <GridId>feedec94-03d5-47b0-bd2d-20bdf5d4f7ed</GridId>
+    <Row>0</Row>
+    <Col>0</Col>
+    <Name>Accept  -  Amamos La vida.mp3</Name>
+    <soundsUri>C:\Users\quentin\Music\Accept  -  Amamos La vida.mp3</soundsUri>
+  </Sounds>
+  <Sounds>
+    <GridId>feedec94-03d5-47b0-bd2d-20bdf5d4f7ed</GridId>
+    <Row>0</Row>
+    <Col>1</Col>
+    <Name>Age of Days - I Did It For Love [New Music] [Official Song Video].mp3</Name>
+    <soundsUri>C:\Users\quentin\Music\Age of Days - I Did It For Love [New Music] [Official Song Video].mp3</soundsUri>
+  </Sounds>
+  <Sounds>
+    <GridId>feedec94-03d5-47b0-bd2d-20bdf5d4f7ed</GridId>
+    <Row>0</Row>
+    <Col>2</Col>
+    <Name>A Sound of Thunder - Udoroth Animated Music Video.mp3</Name>
+    <soundsUri>C:\Users\quentin\Music\A Sound of Thunder - Udoroth Animated Music Video.mp3</soundsUri>
+  </Sounds>
+  <Sounds>
+    <GridId>feedec94-03d5-47b0-bd2d-20bdf5d4f7ed</GridId>
+    <Row>0</Row>
+    <Col>3</Col>
+    <Name>riverside_synth-zero_raw-audio_synth-zero's_studio_0001.wav</Name>
+    <soundsUri>C:\Users\quentin\Downloads\riverside_synth-zero_raw-audio_synth-zero's_studio_0001.wav</soundsUri>
+  </Sounds>
+  <Sounds>
+    <GridId>feedec94-03d5-47b0-bd2d-20bdf5d4f7ed</GridId>
+    <Row>1</Row>
+    <Col>0</Col>
+    <Name>dan sample PAssion-optimisé-v2.wav</Name>
+    <soundsUri>C:\Users\quentin\Downloads\dan sample PAssion-optimisé-v2.wav</soundsUri>
+  </Sounds>
+</NewDataSet>

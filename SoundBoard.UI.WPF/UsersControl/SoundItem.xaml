@@ -6,7 +6,7 @@
              xmlns:local="clr-namespace:SoundBoard.UI.WPF.UsersControl"
              xmlns:ui="http://schemas.lepo.co/wpfui/2022/xaml" x:Class="SoundBoard.UI.WPF.UsersControl.SoundItem"
              mc:Ignorable="d" 
-             d:DesignHeight="200" d:DesignWidth="200">
+             d:DesignHeight="200" d:DesignWidth="200" MaxHeight="200" MaxWidth="200">
     <Grid>
 
         <Border CornerRadius="15">
@@ -16,20 +16,31 @@
                     <GradientStop Color="#FF5D2B2B" Offset="1"/>
                 </LinearGradientBrush>
             </Border.Background>
-            <Grid>
+            <Grid >
                 <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
                     <RowDefinition Height="Auto"/>
                     <RowDefinition Height="Auto"/>
                 </Grid.RowDefinitions>
                 <Grid.ColumnDefinitions>
                     <ColumnDefinition Width="Auto" />
                 </Grid.ColumnDefinitions>
-                <ui:Card Name="cardTitle" Content="Card" Margin="0,0,-240,0">
-                    
-                </ui:Card>
-                <StackPanel Grid.Row="1" Orientation="Horizontal" >
-                    <ui:CardAction x:Name="StopButton" Content="Stop" Height="110" Width="80" FontSize="36" Click="StopButton_Click" />
-                    <ui:CardAction x:Name="PlayButton" Content="Play" Height="106" Width="80" FontSize="36" Click="CardAction_Click" VerticalAlignment="Top"/>
+                <ui:Card Name="cardTitle" Content="Card" Margin="0,0,45,0" Background="#0DFFFFFF"/>
+                <ui:Button Height="53" Margin="160,0,0,0" Width="40">
+                    <ui:Button.Background>
+                        <LinearGradientBrush EndPoint="0.5,1" StartPoint="0.5,0">
+                            <GradientStop Color="Black"/>
+                            <GradientStop Color="#FF0E0C0C" Offset="1"/>
+                        </LinearGradientBrush>
+                    </ui:Button.Background> ...
+                </ui:Button>
+                <StackPanel Grid.Row="1" Orientation="Horizontal" Margin="0,0,0,-5" >
+                    <ui:CardAction x:Name="StopButton" Content="Stop" Height="72" Width="85" FontSize="36" Click="StopButton_Click" HorizontalAlignment="Center" VerticalAlignment="Top" />
+                    <ui:CardAction x:Name="PlayButton" Content="Play" Height="72" Width="115" FontSize="36" Click="CardAction_Click" VerticalAlignment="Top"/>
+                </StackPanel>
+                <StackPanel Grid.Row="2" Orientation="Horizontal" Margin="0,6,0,0">
+                    <ui:CardAction Content="Pause" Height="72" Width="85" FontSize="36" Click="StopButton_Click" VerticalAlignment="Top" />
+                    <ui:CardAction Content="Volume" Height="72" Width="116" FontSize="36" Click="CardAction_Click"/>
                 </StackPanel>
             </Grid>
         </Border>

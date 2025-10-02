@@ -18,6 +18,7 @@ using System.Windows.Media.Imaging;
 using System.Windows.Navigation;
 using System.Windows.Shapes;
 using MessageBox = System.Windows.MessageBox;
+using SoundBoard.UI.WPF.UsersControl;
 
 namespace SoundBoard.UI.WPF.Views.Pages
 {
@@ -29,17 +30,18 @@ namespace SoundBoard.UI.WPF.Views.Pages
         public ObservableCollection<SoundViewModel> Sounds { get; set; }
         public ICommand AddSoundCommand { get; }
         public ICommand RemoveCommand { get; }
+        public PageGrid pageGrid { get; }
         public Userboard()
         {
             DataContext = this;
             this.AllowDrop = true;
-            this.Drop += Userboard_Drop;
-            this.Unloaded += Userboard_Unloaded;
+           
 
             InitializeComponent();
 
             Sounds = new ObservableCollection<SoundViewModel>();
-
+            pageGrid = new PageGrid();
+            gridUserboard.Children.Add(pageGrid);
             AddSoundCommand = new RelayCommand(
                 AddSound
                 );

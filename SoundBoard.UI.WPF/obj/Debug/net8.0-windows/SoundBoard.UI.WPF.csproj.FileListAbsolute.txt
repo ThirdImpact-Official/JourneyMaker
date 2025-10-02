@@ -53,3 +53,8 @@ C:\Users\quentin\JourneyMaker\SoundBoard.UI.WPF\bin\Debug\net8.0-windows\NAudio.
 C:\Users\quentin\JourneyMaker\SoundBoard.UI.WPF\bin\Debug\net8.0-windows\WPFUtils.dll
 C:\Users\quentin\JourneyMaker\SoundBoard.UI.WPF\obj\Debug\net8.0-windows\UsersControl\SoundItem.baml
 C:\Users\quentin\JourneyMaker\SoundBoard.UI.WPF\bin\Debug\net8.0-windows\FontAwesome.Sharp.dll
+C:\Users\quentin\JourneyMaker\SoundBoard.UI.WPF\obj\Debug\net8.0-windows\UsersControl\PageGrid.g.cs
+C:\Users\quentin\JourneyMaker\SoundBoard.UI.WPF\obj\Debug\net8.0-windows\UsersControl\PageGrid.baml
+C:\Users\quentin\JourneyMaker\SoundBoard.UI.WPF\obj\Debug\net8.0-windows\UsersControl\ModalBox.g.cs
+C:\Users\quentin\JourneyMaker\SoundBoard.UI.WPF\obj\Debug\net8.0-windows\UsersControl\ModalBox.baml
+C:\Users\quentin\JourneyMaker\SoundBoard.UI.WPF\bin\Debug\net8.0-windows\Newtonsoft.Json.dll

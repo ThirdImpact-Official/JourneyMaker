@@ -75,6 +75,10 @@
               "target": "Package",
               "version": "[2.2.1, )"
             },
+            "Newtonsoft.Json": {
+              "target": "Package",
+              "version": "[13.0.4, )"
+            },
             "WPF-UI": {
               "target": "Package",
               "version": "[4.0.3, )"

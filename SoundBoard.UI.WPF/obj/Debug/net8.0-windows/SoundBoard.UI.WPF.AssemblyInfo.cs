@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SoundBoard.UI.WPF")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d82785543aaddad851c204f1157fbf9fdd811794")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+42c18f76ab97ab8435cc0b9b7b7a30646eb435da")]
 [assembly: System.Reflection.AssemblyProductAttribute("SoundBoard.UI.WPF")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SoundBoard.UI.WPF")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
