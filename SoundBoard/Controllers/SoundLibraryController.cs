@@ -6,10 +6,10 @@ namespace SoundBoard.Controllers
 {
     [Route("api/[controller]")]
     [ApiController]
-    public class SoundLibraryController : GenericController<Models.SoundEffectLibrary,GetSoundFileDto,AddSoundFileDto,UpdateSoundFileDto>
+    public class SoundLibraryController : GenericController<Models.SoundEffectLibrary,GetSoundEffectDto,AddSoundEffectDto,UpdateSoundEffectDto>
     {
         private readonly ISoundFileService _service;
-        public SoundLibraryController(ISoundFileService service) : base((IBusinessService<SoundEffectLibrary, GetSoundFileDto, AddSoundFileDto, UpdateSoundFileDto>)service)
+        public SoundLibraryController(ISoundFileService service) : base((IBusinessService<SoundEffectLibrary, GetSoundEffectDto, AddSoundEffectDto, UpdateSoundEffectDto>)service)
         {
             _service = service;
         }

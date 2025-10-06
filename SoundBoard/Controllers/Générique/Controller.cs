@@ -1,4 +1,5 @@
 ﻿using Microsoft.AspNetCore.Mvc;
+using SoundBoard.BussinessObject.DataType;
 using SoundBoard.Repository.Interface;
 
 namespace SoundBoard.Controllers
@@ -28,17 +29,17 @@ namespace SoundBoard.Controllers
         /// <param name="pageSize"></param>
         /// <returns></returns>
         [HttpGet("{pageNumber}/{pageSize}")]
-        public async Task<ActionResult<Pagination<TGetDto>>> GetPage(int pageNumber, int pageSize)
+        public async Task<ActionResult<PaginationResponse<TGetDto>>> GetPage(int pageNumber, int pageSize)
         {
             try
             {
-                Pagination<TGetDto> response = await _bService.GetPageAsync(
+                PaginationResponse<TGetDto> response = await _bService.GetPageAsync(
                     pageNumber,
                     pageSize,
                     null
                 );
 
-                return HttpManager.HandleRequest(response as Pagination<TGetDto>);
+                return HttpManager.HandleRequest(response as PaginationResponse<TGetDto>);
             }
             catch (System.Exception exception)
             {

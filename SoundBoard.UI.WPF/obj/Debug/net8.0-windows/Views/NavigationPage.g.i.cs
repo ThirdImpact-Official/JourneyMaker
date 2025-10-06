@@ -66,7 +66,7 @@ namespace SoundBoard.UI.WPF.Views {
                 return;
             }
             _contentLoaded = true;
-            System.Uri resourceLocater = new System.Uri("/SoundBoard.UI.WPF;V1.0.0.0;component/views/navigationpage.xaml", System.UriKind.Relative);
+            System.Uri resourceLocater = new System.Uri("/SoundBoard.UI.WPF;component/views/navigationpage.xaml", System.UriKind.Relative);
             
             #line 1 "..\..\..\..\Views\NavigationPage.xaml"
             System.Windows.Application.LoadComponent(this, resourceLocater);

@@ -13,6 +13,6 @@ namespace SoundBoard.BussinessObject.Dto.SessionGame
         public int Id { get; set; }
         public string Name { get; set; } = string.Empty;
         public int UserId { get; set; }
-        public List<GetMusicCycleSummary>? Cycles { get; set; }
+        public List<GetMusicCycleSummaryDto>? Cycles { get; set; }
     }
 }

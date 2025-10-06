@@ -2,6 +2,7 @@
 using System.Linq;
 using System.Linq.Expressions;
 using System.Threading.Tasks;
+using SoundBoard.BussinessObject.DataType;
 using SoundBoard.Models;
 
 namespace SoundBoard.Service.Interface
@@ -16,7 +17,7 @@ namespace SoundBoard.Service.Interface
         /// Get all Entities 
         /// </summary>
         /// <returns></returns>
-        Task<ServiceResponse<List<TGetDto>>> GetAllAsync();
+        Task<ServiceResponseList<TGetDto>> GetAllAsync();
         /// <summary>
         /// Get all Entities by page 
         /// </summary>
@@ -24,7 +25,7 @@ namespace SoundBoard.Service.Interface
         /// <param name="pageSize"></param>
         /// <param name="predicate"></param>
         /// <returns></returns>
-        Task<Pagination<TGetDto>> GetPageAsync(
+        Task<PaginationResponse<TGetDto>> GetPageAsync(
             int pageNumber,
             int pageSize,
             Expression<Func<TEntity, bool>>? predicate = null

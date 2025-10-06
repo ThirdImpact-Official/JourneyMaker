@@ -7,7 +7,7 @@ using System.Threading.Tasks;
 
 namespace SoundBoard.BussinessObject.Dto.PlaylistItem
 {
-    internal class AddPlaylistItem: TAddDto
+    public class AddPlaylistItemDto: TAddDto
     {
         public int PlaylistId { get; set; }
         public int? MusicId { get; set; }

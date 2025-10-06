@@ -6,6 +6,9 @@ using System.Threading.Tasks;
 using AutoMapper;
 using Azure;
 using Microsoft.EntityFrameworkCore;
+using SoundBoard.BussinessObject.DataType;
+
+using SoundBoard.Data.Extensions;
 using SoundBoard.Repository.Interface;
 
 namespace SoundBoard.Service
@@ -31,9 +34,9 @@ namespace SoundBoard.Service
         /// <returns></returns>
         protected abstract IRepository<TEntity> GetRepository();
 
-        public virtual async Task<ServiceResponse<List<TGetDto>>> GetAllAsync()
+        public virtual async Task<ServiceResponseList<TGetDto>> GetAllAsync()
         {
-            ServiceResponse<List<TGetDto>> response = new ServiceResponse<List<TGetDto>>();
+            ServiceResponseList<TGetDto> response = new ServiceResponseList<TGetDto>();
             try
             {
                 var entities = await GetRepository().GetQueryable().ToListAsync();
@@ -157,43 +160,24 @@ namespace SoundBoard.Service
         /// <param name="pageSize"></param>
         /// <param name="predicate"></param>
         /// <returns></returns>
-        public async Task<Pagination<TGetDto>> GetPageAsync(
+        public async Task<PaginationResponse<TGetDto>> GetPageAsync(
             int pageNumber,
             int pageSize,
             Expression<Func<TEntity, bool>>? predicate = null
         )
         {
-            Pagination<TGetDto> response = new Pagination<TGetDto>();
+            PaginationResponse<TGetDto> response = new PaginationResponse<TGetDto>();
             try
             {
-                //verification
-                pageNumber = Math.Max(1, pageNumber);
-                pageSize = Math.Max(1, pageSize);
-
-                //my query
                 IQueryable<TEntity> query = GetRepository().GetQueryable();
+                Expression<Func<TEntity, bool>>? predicateMeth = null;
+
                 if (predicate != null)
                 {
-                    query = query.Where(predicate);
+                    predicateMeth = predicate;
                 }
-
-                //pageCount
-                int pageCount = await query.CountAsync();
-
-                int totalPage = (int)Math.Ceiling((double)pageCount / pageSize);
-
-                List<TEntity> getEnttities = await query
-                    .Skip((pageNumber - 1) * pageSize)
-                    .Take(pageSize)
-                    .ToListAsync();
-
-                //operation
-                response.Data = _mapper.Map<List<TGetDto>>(getEnttities);
-                response.Message = "�l�ments r�cup�r�s avec succ�s";
-                response.Success = true;
-                response.PageNumber = pageNumber;
-                response.PageSize = pageSize;
-                response.TotalPage = totalPage;
+                
+                return await query.ToPaginatedListAsync<TEntity,TGetDto>( pageNumber, pageSize,predicateMeth,_mapper);
             }
             catch (Exception ex)
             {

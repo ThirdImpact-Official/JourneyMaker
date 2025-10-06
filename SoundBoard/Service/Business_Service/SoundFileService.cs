@@ -8,7 +8,7 @@ using SoundBoard.Dto.SoundFile;
 namespace SoundBoard.Service.Business_Service
 {
     public class SoundFileService
-        : BusinessService<SoundEffect, GetSoundFileDto, AddSoundFileDto, UpdateSoundFileDto>,
+        : BusinessService<SoundEffect, GetSoundEffectDto, AddSoundEffectDto, UpdateSoundEffectDto>,
             ISoundFileService
     {
         private readonly IUnitOfWork unitOfWork;

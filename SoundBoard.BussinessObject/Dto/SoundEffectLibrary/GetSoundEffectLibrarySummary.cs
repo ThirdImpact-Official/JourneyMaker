@@ -7,7 +7,7 @@ using System.Threading.Tasks;
 
 namespace SoundBoard.BussinessObject.Dto.SoundEffectLibrary
 {
-    public class GetSoundEffectLibrarySummary:TGetDto
+    public class GetSoundEffectLibrarySummaryDto:TGetDto
     {
         public int Id { get; set; }
         public string Name { get; set; } = string.Empty;

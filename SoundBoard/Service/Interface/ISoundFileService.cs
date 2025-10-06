@@ -7,5 +7,5 @@ using SoundBoard.Dto.SoundFile;
 namespace SoundBoard.Service.Interface
 {
     public interface ISoundFileService
-        : IBusinessService<SoundEffect, GetSoundFileDto, AddSoundFileDto, UpdateSoundFileDto> { }
+        : IBusinessService<SoundEffect, GetSoundEffectDto, AddSoundEffectDto, UpdateSoundEffectDto> { }
 }

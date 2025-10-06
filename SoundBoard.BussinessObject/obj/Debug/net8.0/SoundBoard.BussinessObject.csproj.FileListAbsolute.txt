@@ -1,0 +1,12 @@
+C:\Users\quentin\JourneyMaker\SoundBoard.BussinessObject\bin\Debug\net8.0\SoundBoard.BussinessObject.deps.json
+C:\Users\quentin\JourneyMaker\SoundBoard.BussinessObject\bin\Debug\net8.0\SoundBoard.BussinessObject.dll
+C:\Users\quentin\JourneyMaker\SoundBoard.BussinessObject\bin\Debug\net8.0\SoundBoard.BussinessObject.pdb
+C:\Users\quentin\JourneyMaker\SoundBoard.BussinessObject\obj\Debug\net8.0\SoundBoard.BussinessObject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\quentin\JourneyMaker\SoundBoard.BussinessObject\obj\Debug\net8.0\SoundBoard.BussinessObject.AssemblyInfoInputs.cache
+C:\Users\quentin\JourneyMaker\SoundBoard.BussinessObject\obj\Debug\net8.0\SoundBoard.BussinessObject.AssemblyInfo.cs
+C:\Users\quentin\JourneyMaker\SoundBoard.BussinessObject\obj\Debug\net8.0\SoundBoard.BussinessObject.csproj.CoreCompileInputs.cache
+C:\Users\quentin\JourneyMaker\SoundBoard.BussinessObject\obj\Debug\net8.0\SoundBoard.BussinessObject.sourcelink.json
+C:\Users\quentin\JourneyMaker\SoundBoard.BussinessObject\obj\Debug\net8.0\SoundBoard.BussinessObject.dll
+C:\Users\quentin\JourneyMaker\SoundBoard.BussinessObject\obj\Debug\net8.0\refint\SoundBoard.BussinessObject.dll
+C:\Users\quentin\JourneyMaker\SoundBoard.BussinessObject\obj\Debug\net8.0\SoundBoard.BussinessObject.pdb
+C:\Users\quentin\JourneyMaker\SoundBoard.BussinessObject\obj\Debug\net8.0\ref\SoundBoard.BussinessObject.dll

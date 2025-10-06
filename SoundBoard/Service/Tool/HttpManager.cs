@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
 using Microsoft.AspNetCore.Mvc;
+using SoundBoard.BussinessObject.DataType;
 
 namespace SoundBoard.Service.Tool
 {
@@ -42,21 +43,21 @@ namespace SoundBoard.Service.Tool
         /// <typeparam name="T"></typeparam>
         /// <param name="Exception"></param>
         /// <returns></returns>
-        public static Task<ActionResult<Pagination<T>>> BadPageError<T>(Exception Exception)
+        public static Task<ActionResult<PaginationResponse<T>>> BadPageError<T>(Exception Exception)
             where T : class
         {
             try
             {
-                Pagination<T> response = new Pagination<T>();
+                PaginationResponse<T> response = new PaginationResponse<T>();
                 response.Success = false;
                 response.Message = Exception.Message;
-                return Task.FromResult<ActionResult<Pagination<T>>>(
+                return Task.FromResult<ActionResult<PaginationResponse<T>>>(
                     new BadRequestObjectResult(response)
                 );
             }
             catch (Exception)
             {
-                return Task.FromResult<ActionResult<Pagination<T>>>(
+                return Task.FromResult<ActionResult<PaginationResponse<T>>>(
                     new BadRequestObjectResult(
                         new ServiceResponse<T> { Success = false, Message = "Bad request" }
                     )
@@ -72,7 +73,7 @@ namespace SoundBoard.Service.Tool
         /// <returns>The action result.</returns>
         public static ActionResult<ServiceResponse<T>> HandleRequest<T>(
             ServiceResponse<T> serviceResponse
-        )
+        ) where T : class
         {
             return serviceResponse.Error switch
             {
@@ -90,14 +91,16 @@ namespace SoundBoard.Service.Tool
         /// <typeparam name="T"></typeparam>
         /// <param name="serviceResponse">The service response.</param>
         /// <returns>The action result.</returns>
-        public static ActionResult<Pagination<T>> HandleRequest<T>(Pagination<T> serviceResponse)
+        public static ActionResult<PaginationResponse<T>> HandleRequest<T>(
+            PaginationResponse<T> serviceResponse) 
+            where T : class
         {
             return serviceResponse.Errortype switch
             {
-                Errortype.Good => new OkObjectResult(serviceResponse),
-                Errortype.Bad => new BadRequestObjectResult(serviceResponse),
-                Errortype.Null => new NotFoundObjectResult(serviceResponse),
-                Errortype.Other => new BadRequestObjectResult(serviceResponse),
+                ErrorType.Good => new OkObjectResult(serviceResponse),
+                ErrorType.Bad => new BadRequestObjectResult(serviceResponse),
+                ErrorType.Null => new NotFoundObjectResult(serviceResponse),
+                ErrorType.Other => new BadRequestObjectResult(serviceResponse),
                 _ => new BadRequestObjectResult(serviceResponse),
             };
         }

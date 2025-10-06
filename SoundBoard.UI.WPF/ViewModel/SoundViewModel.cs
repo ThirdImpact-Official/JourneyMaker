@@ -121,13 +121,13 @@ namespace SoundBoard.UI.WPF.ViewModel
             Tags = new ObservableCollection<string>();
 
             EditCommand = new RelayCommand(
-                execute: _ => EditSound(),
-                predicate: _ => Id > 0
+                execute: (param) => EditSound(),
+                canExecute: (param) => Id > 0
             );
 
             DeleteCommand = new RelayCommand(
                 execute: _ => DeleteSound(),
-                predicate: _ => Id > 0
+                canExecute: _ => Id > 0
             );
         }
 
