@@ -1,0 +1,9 @@
+﻿global using SoundBoard.Dto.Auth;
+global using SoundBoard.Dto.MusicCycles;
+global using SoundBoard.Dto.MusicFile;
+global using SoundBoard.Dto.MusicItem;
+global using SoundBoard.Dto.MusicTag;
+global using SoundBoard.Dto.Palylist;
+global using SoundBoard.Dto.SoundFile;
+global using SoundBoard.Dto.Tag;
+global using SoundBoard.Dto.User;

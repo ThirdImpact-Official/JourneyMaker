@@ -33,7 +33,7 @@ namespace SoundBoard.UI.WPF.UsersControl
         new PropertyMetadata(null));
 
         public string _cardname;
-
+        public SoundManager SoundManager { get; set; }
         public event PropertyChangedEventHandler? PropertyChanged;
         /// <summary>
         /// 
@@ -54,10 +54,9 @@ namespace SoundBoard.UI.WPF.UsersControl
         {
             get => (SoundViewModel)GetValue(SoundViewModelProperty);
             set{ SetValue(SoundViewModelProperty, value);
-                if (value?.audioFile?.FileName != null)
-                    Cardname = System.IO.Path.GetFileName(value.audioFile.FileName);
-                else
-                    Cardname = "Empty";
+              
+                    Cardname = System.IO.Path.GetFileName(value.FileName);
+                
 
             }
         }
@@ -66,7 +65,8 @@ namespace SoundBoard.UI.WPF.UsersControl
         {
             InitializeComponent();
             SoundViewModel = itemviewModel; // utiliser l'objet passé
-            Cardname = System.IO.Path.GetFileName(SoundViewModel.audioFile.FileName);
+            Cardname = System.IO.Path.GetFileName(SoundViewModel.FileName);
+            SoundManager = new SoundManager();
             this.DataContext = this;
         }
 
@@ -81,7 +81,7 @@ namespace SoundBoard.UI.WPF.UsersControl
         {
           
             _contentLoaded = contentLoaded;
-            this.cardTitle.Content = SoundViewModel.Title; 
+            this.cardTitle.Content = SoundViewModel.Name; 
             this.DataContext = this;
         }
         /// <summary>
@@ -93,15 +93,16 @@ namespace SoundBoard.UI.WPF.UsersControl
         {
             try
             {
-                if (SoundViewModel.SoundUri != null)
+                if (SoundViewModel.FileName != null)
                 {
-                    this.cardTitle.Content =  SoundViewModel.Title;
-                    SoundViewModel.PlaySound();
+                    this.cardTitle.Content =  SoundViewModel.Name;
+                    SoundManager.PlaySound(SoundViewModel);
 
                 }
                 else
                 {
-                   SoundViewModel.StopSound();
+                    SoundManager.PauseSound();
+             
                 }
               
                 
@@ -121,9 +122,8 @@ namespace SoundBoard.UI.WPF.UsersControl
             {
 
           
-                this.cardTitle.Content = SoundViewModel.Title;
-                SoundViewModel.StopSound();
-                SoundViewModel.RewindSound();
+                this.cardTitle.Content = SoundViewModel.Name;
+                SoundManager.StopSound();
             }
             catch (Exception ex) {
                 ErrorManagement.ErrorBox(ex);

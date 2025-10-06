@@ -18,6 +18,7 @@ namespace SoundBoard.UI.WPF.Models
         OutOfBound=3,
         ArgumentBad=4,
         Forbbiden=5,
-        HttpError=6
+        HttpError=6,
+        Good=7
     }
 }

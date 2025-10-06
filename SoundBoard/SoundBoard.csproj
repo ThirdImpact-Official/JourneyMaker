@@ -1,4 +1,4 @@
-<Project Sdk="Microsoft.NET.Sdk.Web">
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
 
   <PropertyGroup>
     <TargetFramework>net8.0</TargetFramework>
@@ -30,6 +30,10 @@
   <ItemGroup>
     <Folder Include="DT0\" />
     <Folder Include="Service\Business Service\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\SoundBoard.BussinessObject\SoundBoard.BussinessObject.csproj" />
   </ItemGroup>
 
 </Project>

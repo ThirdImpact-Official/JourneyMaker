@@ -1,148 +1,159 @@
 ﻿using Microsoft.Xaml.Behaviors.Media;
+using NAudio.Wave;
+using NAudio.Wave.SampleProviders;
 using SoundBoard.UI.WPF.Service;
 using SoundBoard.UI.WPF.UsersControl;
 using System;
 using System.Collections.Generic;
+using System.Collections.ObjectModel;
+using System.ComponentModel;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Input;
-using NAudio.Wave;
-using NAudio.Wave.SampleProviders;
-using System.ComponentModel;
 
 namespace SoundBoard.UI.WPF.ViewModel
 {
     public class SoundViewModel : INotifyPropertyChanged
     {
-        public WaveOutEvent? outputDevice;
-        public AudioFileReader audioFile;
-
+        private int id;
+        private string name = string.Empty;
+        private string fileName = string.Empty;
+        private int startTime;
+        private int? endTime;
+        private int soundEffectLibraryId;
 
         public event PropertyChangedEventHandler PropertyChanged;
 
-        public ICommand? PlaySoundCommand { get; }
-        public ICommand StopCommand { get; }
-        
-        public ICommand RewindCommand { get; }
-
-        public ICommand VolumeCommand { get;  }
-        public bool isPlaying;
-
-        public bool isInitialized;
-        public string Title;
-        public int maxVolumes;
-        
-        public string SoundUri { get; }
-
-        public bool IsPlaying
+        // Propriétés du modèle API
+        public int Id
         {
-            get => this.isPlaying;
-            private set
+            get => id;
+            set
             {
-                if (isPlaying != value)
+                if (id != value)
                 {
-                    isPlaying = value;
-                    OnPropertyChanged(nameof(IsPlaying));
+                    id = value;
+                    OnPropertyChanged(nameof(Id));
                 }
             }
         }
 
+        public string Name
+        {
+            get => name;
+            set
+            {
+                if (name != value)
+                {
+                    name = value;
+                    OnPropertyChanged(nameof(Name));
+                }
+            }
+        }
+
+        public string FileName
+        {
+            get => fileName;
+            set
+            {
+                if (fileName != value)
+                {
+                    fileName = value;
+                    OnPropertyChanged(nameof(FileName));
+                }
+            }
+        }
+
+        public int StartTime
+        {
+            get => startTime;
+            set
+            {
+                if (startTime != value)
+                {
+                    startTime = value;
+                    OnPropertyChanged(nameof(StartTime));
+                }
+            }
+        }
+
+        public int? EndTime
+        {
+            get => endTime;
+            set
+            {
+                if (endTime != value)
+                {
+                    endTime = value;
+                    OnPropertyChanged(nameof(EndTime));
+                }
+            }
+        }
+
+        public int SoundEffectLibraryId
+        {
+            get => soundEffectLibraryId;
+            set
+            {
+                if (soundEffectLibraryId != value)
+                {
+                    soundEffectLibraryId = value;
+                    OnPropertyChanged(nameof(SoundEffectLibraryId));
+                }
+            }
+        }
+
+        public ObservableCollection<string> Tags { get; set; }
+
+        // Propriété calculée pour la durée
+        public int? Duration => EndTime.HasValue ? EndTime.Value - StartTime : null;
+
+        // Commandes
+        public ICommand EditCommand { get; }
+        public ICommand DeleteCommand { get; }
 
         /// <summary>
         /// Constructor
         /// </summary>
-        public SoundViewModel(string soundUri)
+        public SoundViewModel()
         {
+            Tags = new ObservableCollection<string>();
 
-            if (string.IsNullOrEmpty(soundUri))
-            {
-                throw new ArgumentNullException(nameof(soundUri));
-            }
+            EditCommand = new RelayCommand(
+                execute: _ => EditSound(),
+                predicate: _ => Id > 0
+            );
 
-            SoundUri = soundUri;
-            outputDevice = new WaveOutEvent();
-            audioFile = new AudioFileReader(SoundUri);
-            Title = System.IO.Path.GetFileName(soundUri);
-            outputDevice.Init(audioFile);
-
-            PlaySoundCommand = new RelayCommand(
-                execute: _=> PlaySound() ,
-                predicate: (param) => !string.IsNullOrEmpty(param as string)
-                );
-
-            StopCommand = new RelayCommand(
-                execute: _ => StopSound(),
-                predicate: _ => IsPlaying
-                );
-
-            RewindCommand = new RelayCommand(
-                execute:_ => RewindSound() ,
-                predicate: _ => isInitialized
-                );
-
-           
-            isInitialized = true;
+            DeleteCommand = new RelayCommand(
+                execute: _ => DeleteSound(),
+                predicate: _ => Id > 0
+            );
         }
 
-        ~SoundViewModel()
+        /// <summary>
+        /// Constructor avec initialisation
+        /// </summary>
+        public SoundViewModel(int id, string name, string fileName, int startTime, int? endTime, int soundEffectLibraryId) : this()
         {
+            Id = id;
+            Name = name;
+            FileName = fileName;
+            StartTime = startTime;
+            EndTime = endTime;
+            SoundEffectLibraryId = soundEffectLibraryId;
         }
 
-        public void PlaySound()
+        private void EditSound()
         {
-            try
-            {
-                if (!isInitialized)
-                {
-                    outputDevice = new WaveOutEvent();
-                    audioFile = new AudioFileReader(SoundUri);
-                    outputDevice.Init(audioFile);
-                }
-                if (audioFile.Length > 0) {
-                    RewindSound();
-                }
-                IsPlaying = true;
-                outputDevice?.Play();
-                
-            }
-            catch (Exception ex)
-            {
-                System.Diagnostics.Debug.WriteLine("Error Playing Sound " + ex.ToString());
-            }
-           
+            // TODO: Implémenter la logique d'édition
         }
-        public void StopSound()
-        {
-            outputDevice?.Stop();
-            IsPlaying = false;
-        }
-        public void RewindSound()
-        {
-            audioFile.Position = 0;
-        }
-        public void VolumesDown()
-        {
-            outputDevice.Volume--;
-        }
-        public void VolumesUP()
-        {
-            outputDevice.Volume++;
-        }
-        public void Dispose()
-        {
-            outputDevice?.Dispose();
-        }
-        private void OnPlaybackStopped(object sender, StoppedEventArgs e)
-        {
-            IsPlaying = false;
 
-            // Rewind to start when playback finishes
-            if (audioFile != null && audioFile.Position >= audioFile.Length)
-            {
-                audioFile.Position = 0;
-            }
+        private void DeleteSound()
+        {
+            // TODO: Implémenter la logique de suppression
         }
+
         protected virtual void OnPropertyChanged(string propertyName)
         {
             PropertyChanged?.Invoke(this, new PropertyChangedEventArgs(propertyName));

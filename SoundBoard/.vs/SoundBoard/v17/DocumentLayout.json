@@ -3,6 +3,203 @@
   "WorkspaceRootPath": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{73DE19E3-7473-4C31-B980-4F6E58DBAE69}|SoundBoard.csproj|c:\\users\\quentin\\journeymaker\\soundboard\\data\\extension\\paginationextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73DE19E3-7473-4C31-B980-4F6E58DBAE69}|SoundBoard.csproj|solutionrelative:data\\extension\\paginationextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{189BF792-9AED-4A6B-AF76-1DB302D7D40D}|..\\SoundBoard.BussinessObject\\SoundBoard.BussinessObject.csproj|c:\\users\\quentin\\journeymaker\\soundboard.bussinessobject\\datatype\\paginationresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{189BF792-9AED-4A6B-AF76-1DB302D7D40D}|..\\SoundBoard.BussinessObject\\SoundBoard.BussinessObject.csproj|c:\\users\\quentin\\journeymaker\\soundboard.bussinessobject\\datatype\\serviceresponselist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{189BF792-9AED-4A6B-AF76-1DB302D7D40D}|..\\SoundBoard.BussinessObject\\SoundBoard.BussinessObject.csproj|c:\\users\\quentin\\journeymaker\\soundboard.bussinessobject\\dto\\tgetdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{189BF792-9AED-4A6B-AF76-1DB302D7D40D}|..\\SoundBoard.BussinessObject\\SoundBoard.BussinessObject.csproj|c:\\users\\quentin\\journeymaker\\soundboard.bussinessobject\\dto\\tupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{189BF792-9AED-4A6B-AF76-1DB302D7D40D}|..\\SoundBoard.BussinessObject\\SoundBoard.BussinessObject.csproj|c:\\users\\quentin\\journeymaker\\soundboard.bussinessobject\\globalusing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73DE19E3-7473-4C31-B980-4F6E58DBAE69}|SoundBoard.csproj|c:\\users\\quentin\\journeymaker\\soundboard\\data\\datacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73DE19E3-7473-4C31-B980-4F6E58DBAE69}|SoundBoard.csproj|solutionrelative:data\\datacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{189BF792-9AED-4A6B-AF76-1DB302D7D40D}|..\\SoundBoard.BussinessObject\\SoundBoard.BussinessObject.csproj|c:\\users\\quentin\\journeymaker\\soundboard.bussinessobject\\dto\\musicitem\\updatemusiccycleitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{189BF792-9AED-4A6B-AF76-1DB302D7D40D}|..\\SoundBoard.BussinessObject\\SoundBoard.BussinessObject.csproj|c:\\users\\quentin\\journeymaker\\soundboard.bussinessobject\\dto\\musicitem\\getmusiccycleitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{189BF792-9AED-4A6B-AF76-1DB302D7D40D}|..\\SoundBoard.BussinessObject\\SoundBoard.BussinessObject.csproj|c:\\users\\quentin\\journeymaker\\soundboard.bussinessobject\\dto\\musicitem\\addmusiccyclesitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{189BF792-9AED-4A6B-AF76-1DB302D7D40D}|..\\SoundBoard.BussinessObject\\SoundBoard.BussinessObject.csproj|c:\\users\\quentin\\journeymaker\\soundboard.bussinessobject\\datatype\\errortype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F34C044C-494A-49EB-A753-B8AD8E3F1662}|..\\SoundBoard.UI.WPF\\SoundBoard.UI.WPF.csproj|c:\\users\\quentin\\journeymaker\\soundboard.ui.wpf\\models\\eerror.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73DE19E3-7473-4C31-B980-4F6E58DBAE69}|SoundBoard.csproj|c:\\users\\quentin\\journeymaker\\soundboard\\models\\datatype\\serviceresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73DE19E3-7473-4C31-B980-4F6E58DBAE69}|SoundBoard.csproj|solutionrelative:models\\datatype\\serviceresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{189BF792-9AED-4A6B-AF76-1DB302D7D40D}|..\\SoundBoard.BussinessObject\\SoundBoard.BussinessObject.csproj|c:\\users\\quentin\\journeymaker\\soundboard.bussinessobject\\dto\\musictag\\addmusictagdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{189BF792-9AED-4A6B-AF76-1DB302D7D40D}|..\\SoundBoard.BussinessObject\\SoundBoard.BussinessObject.csproj|c:\\users\\quentin\\journeymaker\\soundboard.bussinessobject\\dto\\musictag\\updatemusictagdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{189BF792-9AED-4A6B-AF76-1DB302D7D40D}|..\\SoundBoard.BussinessObject\\SoundBoard.BussinessObject.csproj|c:\\users\\quentin\\journeymaker\\soundboard.bussinessobject\\dto\\musictag\\getmusictagdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{189BF792-9AED-4A6B-AF76-1DB302D7D40D}|..\\SoundBoard.BussinessObject\\SoundBoard.BussinessObject.csproj|c:\\users\\quentin\\journeymaker\\soundboard.bussinessobject\\dto\\usertag\\updateusertagdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{189BF792-9AED-4A6B-AF76-1DB302D7D40D}|..\\SoundBoard.BussinessObject\\SoundBoard.BussinessObject.csproj|c:\\users\\quentin\\journeymaker\\soundboard.bussinessobject\\dto\\usertag\\getusertagdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{189BF792-9AED-4A6B-AF76-1DB302D7D40D}|..\\SoundBoard.BussinessObject\\SoundBoard.BussinessObject.csproj|c:\\users\\quentin\\journeymaker\\soundboard.bussinessobject\\dto\\usertag\\addusertagdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{189BF792-9AED-4A6B-AF76-1DB302D7D40D}|..\\SoundBoard.BussinessObject\\SoundBoard.BussinessObject.csproj|c:\\users\\quentin\\journeymaker\\soundboard.bussinessobject\\dto\\soundeffecttag\\removetagfromsoundeffectdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{189BF792-9AED-4A6B-AF76-1DB302D7D40D}|..\\SoundBoard.BussinessObject\\SoundBoard.BussinessObject.csproj|c:\\users\\quentin\\journeymaker\\soundboard.bussinessobject\\dto\\soundeffecttag\\getsoudeffecttagdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{189BF792-9AED-4A6B-AF76-1DB302D7D40D}|..\\SoundBoard.BussinessObject\\SoundBoard.BussinessObject.csproj|c:\\users\\quentin\\journeymaker\\soundboard.bussinessobject\\dto\\soundeffecttag\\addtagtosoundeffectdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73DE19E3-7473-4C31-B980-4F6E58DBAE69}|SoundBoard.csproj|c:\\users\\quentin\\journeymaker\\soundboard\\models\\music\\musiccycles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73DE19E3-7473-4C31-B980-4F6E58DBAE69}|SoundBoard.csproj|solutionrelative:models\\music\\musiccycles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73DE19E3-7473-4C31-B980-4F6E58DBAE69}|SoundBoard.csproj|c:\\users\\quentin\\journeymaker\\soundboard\\models\\music\\musiccycleitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73DE19E3-7473-4C31-B980-4F6E58DBAE69}|SoundBoard.csproj|solutionrelative:models\\music\\musiccycleitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{189BF792-9AED-4A6B-AF76-1DB302D7D40D}|..\\SoundBoard.BussinessObject\\SoundBoard.BussinessObject.csproj|c:\\users\\quentin\\journeymaker\\soundboard.bussinessobject\\dto\\soundeffectlibrary\\getsoundeffectlibrarydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F34C044C-494A-49EB-A753-B8AD8E3F1662}|..\\SoundBoard.UI.WPF\\SoundBoard.UI.WPF.csproj|c:\\users\\quentin\\journeymaker\\soundboard.ui.wpf\\viewmodel\\soundviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{189BF792-9AED-4A6B-AF76-1DB302D7D40D}|..\\SoundBoard.BussinessObject\\SoundBoard.BussinessObject.csproj|c:\\users\\quentin\\journeymaker\\soundboard.bussinessobject\\dto\\soundeffectlibrary\\updatesoundeffectlibrary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{189BF792-9AED-4A6B-AF76-1DB302D7D40D}|..\\SoundBoard.BussinessObject\\SoundBoard.BussinessObject.csproj|c:\\users\\quentin\\journeymaker\\soundboard.bussinessobject\\dto\\soundeffectlibrary\\getsoundeffectlibrarysummary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{189BF792-9AED-4A6B-AF76-1DB302D7D40D}|..\\SoundBoard.BussinessObject\\SoundBoard.BussinessObject.csproj|c:\\users\\quentin\\journeymaker\\soundboard.bussinessobject\\dto\\soundfile\\updatesoundfiledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{189BF792-9AED-4A6B-AF76-1DB302D7D40D}|..\\SoundBoard.BussinessObject\\SoundBoard.BussinessObject.csproj|c:\\users\\quentin\\journeymaker\\soundboard.bussinessobject\\dto\\soundfile\\getsoundfiledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{189BF792-9AED-4A6B-AF76-1DB302D7D40D}|..\\SoundBoard.BussinessObject\\SoundBoard.BussinessObject.csproj|c:\\users\\quentin\\journeymaker\\soundboard.bussinessobject\\dto\\soundfile\\addsoundfiledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{189BF792-9AED-4A6B-AF76-1DB302D7D40D}|..\\SoundBoard.BussinessObject\\SoundBoard.BussinessObject.csproj|c:\\users\\quentin\\journeymaker\\soundboard.bussinessobject\\dto\\soundeffectlibrary\\addsoundeffectlibrarydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F34C044C-494A-49EB-A753-B8AD8E3F1662}|..\\SoundBoard.UI.WPF\\SoundBoard.UI.WPF.csproj|c:\\users\\quentin\\journeymaker\\soundboard.ui.wpf\\userscontrol\\sounditem.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{189BF792-9AED-4A6B-AF76-1DB302D7D40D}|..\\SoundBoard.BussinessObject\\SoundBoard.BussinessObject.csproj|c:\\users\\quentin\\journeymaker\\soundboard.bussinessobject\\dto\\palylist\\getplaylistdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F34C044C-494A-49EB-A753-B8AD8E3F1662}|..\\SoundBoard.UI.WPF\\SoundBoard.UI.WPF.csproj|c:\\users\\quentin\\journeymaker\\soundboard.ui.wpf\\service\\soundmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{189BF792-9AED-4A6B-AF76-1DB302D7D40D}|..\\SoundBoard.BussinessObject\\SoundBoard.BussinessObject.csproj|c:\\users\\quentin\\journeymaker\\soundboard.bussinessobject\\dto\\sessiongame\\getsessiongamedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{189BF792-9AED-4A6B-AF76-1DB302D7D40D}|..\\SoundBoard.BussinessObject\\SoundBoard.BussinessObject.csproj|c:\\users\\quentin\\journeymaker\\soundboard.bussinessobject\\dto\\musiccycles\\getmusiccycledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{189BF792-9AED-4A6B-AF76-1DB302D7D40D}|..\\SoundBoard.BussinessObject\\SoundBoard.BussinessObject.csproj|c:\\users\\quentin\\journeymaker\\soundboard.bussinessobject\\dto\\sessiongame\\updatesessiongamedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{189BF792-9AED-4A6B-AF76-1DB302D7D40D}|..\\SoundBoard.BussinessObject\\SoundBoard.BussinessObject.csproj|c:\\users\\quentin\\journeymaker\\soundboard.bussinessobject\\dto\\playlistitem\\getplaylistitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{189BF792-9AED-4A6B-AF76-1DB302D7D40D}|..\\SoundBoard.BussinessObject\\SoundBoard.BussinessObject.csproj|c:\\users\\quentin\\journeymaker\\soundboard.bussinessobject\\dto\\playlistitem\\updateplaylistitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{189BF792-9AED-4A6B-AF76-1DB302D7D40D}|..\\SoundBoard.BussinessObject\\SoundBoard.BussinessObject.csproj|c:\\users\\quentin\\journeymaker\\soundboard.bussinessobject\\dto\\playlistitem\\addplaylistitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{189BF792-9AED-4A6B-AF76-1DB302D7D40D}|..\\SoundBoard.BussinessObject\\SoundBoard.BussinessObject.csproj|c:\\users\\quentin\\journeymaker\\soundboard.bussinessobject\\dto\\palylist\\addplaylistdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{189BF792-9AED-4A6B-AF76-1DB302D7D40D}|..\\SoundBoard.BussinessObject\\SoundBoard.BussinessObject.csproj|c:\\users\\quentin\\journeymaker\\soundboard.bussinessobject\\dto\\musicfile\\updatemusicfiledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{189BF792-9AED-4A6B-AF76-1DB302D7D40D}|..\\SoundBoard.BussinessObject\\SoundBoard.BussinessObject.csproj|c:\\users\\quentin\\journeymaker\\soundboard.bussinessobject\\dto\\musicfile\\getmusicfiledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{189BF792-9AED-4A6B-AF76-1DB302D7D40D}|..\\SoundBoard.BussinessObject\\SoundBoard.BussinessObject.csproj|c:\\users\\quentin\\journeymaker\\soundboard.bussinessobject\\dto\\musicfile\\addmusicfiledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{189BF792-9AED-4A6B-AF76-1DB302D7D40D}|..\\SoundBoard.BussinessObject\\SoundBoard.BussinessObject.csproj|c:\\users\\quentin\\journeymaker\\soundboard.bussinessobject\\dto\\musiccycletransition\\getmusiccycletransitiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{189BF792-9AED-4A6B-AF76-1DB302D7D40D}|..\\SoundBoard.BussinessObject\\SoundBoard.BussinessObject.csproj|c:\\users\\quentin\\journeymaker\\soundboard.bussinessobject\\dto\\musiccycles\\getmusiccyclesummary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{189BF792-9AED-4A6B-AF76-1DB302D7D40D}|..\\SoundBoard.BussinessObject\\SoundBoard.BussinessObject.csproj|c:\\users\\quentin\\journeymaker\\soundboard.bussinessobject\\dto\\musiccycles\\updatemusiccyclesdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{189BF792-9AED-4A6B-AF76-1DB302D7D40D}|..\\SoundBoard.BussinessObject\\SoundBoard.BussinessObject.csproj|c:\\users\\quentin\\journeymaker\\soundboard.bussinessobject\\dto\\musiccycles\\addmusiccyclesdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{189BF792-9AED-4A6B-AF76-1DB302D7D40D}|..\\SoundBoard.BussinessObject\\SoundBoard.BussinessObject.csproj|c:\\users\\quentin\\journeymaker\\soundboard.bussinessobject\\dto\\musiccycletransition\\addmusiccycletransitiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{189BF792-9AED-4A6B-AF76-1DB302D7D40D}|..\\SoundBoard.BussinessObject\\SoundBoard.BussinessObject.csproj|c:\\users\\quentin\\journeymaker\\soundboard.bussinessobject\\dto\\sessiongame\\addsessiongamedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{189BF792-9AED-4A6B-AF76-1DB302D7D40D}|..\\SoundBoard.BussinessObject\\SoundBoard.BussinessObject.csproj|c:\\users\\quentin\\journeymaker\\soundboard.bussinessobject\\dto\\musiccycletransition\\updatemusiccycletransitiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{189BF792-9AED-4A6B-AF76-1DB302D7D40D}|..\\SoundBoard.BussinessObject\\SoundBoard.BussinessObject.csproj|c:\\users\\quentin\\journeymaker\\soundboard.bussinessobject\\dto\\palylist\\updateplaylistdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73DE19E3-7473-4C31-B980-4F6E58DBAE69}|SoundBoard.csproj|c:\\users\\quentin\\journeymaker\\soundboard\\models\\playlist\\playlistitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73DE19E3-7473-4C31-B980-4F6E58DBAE69}|SoundBoard.csproj|solutionrelative:models\\playlist\\playlistitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73DE19E3-7473-4C31-B980-4F6E58DBAE69}|SoundBoard.csproj|c:\\users\\quentin\\journeymaker\\soundboard\\models\\playlist\\playlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73DE19E3-7473-4C31-B980-4F6E58DBAE69}|SoundBoard.csproj|solutionrelative:models\\playlist\\playlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73DE19E3-7473-4C31-B980-4F6E58DBAE69}|SoundBoard.csproj|c:\\users\\quentin\\journeymaker\\soundboard\\models\\soundeffect\\soundeffectlibrary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73DE19E3-7473-4C31-B980-4F6E58DBAE69}|SoundBoard.csproj|solutionrelative:models\\soundeffect\\soundeffectlibrary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F34C044C-494A-49EB-A753-B8AD8E3F1662}|..\\SoundBoard.UI.WPF\\SoundBoard.UI.WPF.csproj|c:\\users\\quentin\\journeymaker\\soundboard.ui.wpf\\service\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73DE19E3-7473-4C31-B980-4F6E58DBAE69}|SoundBoard.csproj|c:\\users\\quentin\\journeymaker\\soundboard\\controllers\\musicfilecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73DE19E3-7473-4C31-B980-4F6E58DBAE69}|SoundBoard.csproj|solutionrelative:controllers\\musicfilecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{189BF792-9AED-4A6B-AF76-1DB302D7D40D}|..\\SoundBoard.BussinessObject\\SoundBoard.BussinessObject.csproj|c:\\users\\quentin\\journeymaker\\soundboard.bussinessobject\\dto\\auth\\loginrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73DE19E3-7473-4C31-B980-4F6E58DBAE69}|SoundBoard.csproj|c:\\users\\quentin\\journeymaker\\soundboard\\service\\business_service\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73DE19E3-7473-4C31-B980-4F6E58DBAE69}|SoundBoard.csproj|solutionrelative:service\\business_service\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{189BF792-9AED-4A6B-AF76-1DB302D7D40D}|..\\SoundBoard.BussinessObject\\SoundBoard.BussinessObject.csproj|c:\\users\\quentin\\journeymaker\\soundboard.bussinessobject\\soundboard.bussinessobject.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73DE19E3-7473-4C31-B980-4F6E58DBAE69}|SoundBoard.csproj|c:\\users\\quentin\\journeymaker\\soundboard\\soundboard.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{73DE19E3-7473-4C31-B980-4F6E58DBAE69}|SoundBoard.csproj|solutionrelative:soundboard.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{F34C044C-494A-49EB-A753-B8AD8E3F1662}|..\\SoundBoard.UI.WPF\\SoundBoard.UI.WPF.csproj|c:\\users\\quentin\\journeymaker\\soundboard.ui.wpf\\views\\pages\\userboard.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
@@ -22,9 +219,6 @@
     },
     {
       "AbsoluteMoniker": "D:0:0:{F34C044C-494A-49EB-A753-B8AD8E3F1662}|..\\SoundBoard.UI.WPF\\SoundBoard.UI.WPF.csproj|c:\\users\\quentin\\journeymaker\\soundboard.ui.wpf\\asset\\file.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F34C044C-494A-49EB-A753-B8AD8E3F1662}|..\\SoundBoard.UI.WPF\\SoundBoard.UI.WPF.csproj|c:\\users\\quentin\\journeymaker\\soundboard.ui.wpf\\userscontrol\\sounditem.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{F34C044C-494A-49EB-A753-B8AD8E3F1662}|..\\SoundBoard.UI.WPF\\SoundBoard.UI.WPF.csproj|c:\\users\\quentin\\journeymaker\\soundboard.ui.wpf\\userscontrol\\sounditem.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
@@ -49,15 +243,808 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 0,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PaginationExtension.cs",
+              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard\\Data\\Extension\\PaginationExtension.cs",
+              "RelativeDocumentMoniker": "Data\\Extension\\PaginationExtension.cs",
+              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard\\Data\\Extension\\PaginationExtension.cs",
+              "RelativeToolTip": "Data\\Extension\\PaginationExtension.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAiwF0AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T11:19:42.941Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TGetDto.cs",
+              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\Dto\\TGetDto.cs",
+              "RelativeDocumentMoniker": "..\\SoundBoard.BussinessObject\\Dto\\TGetDto.cs",
+              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\Dto\\TGetDto.cs",
+              "RelativeToolTip": "..\\SoundBoard.BussinessObject\\Dto\\TGetDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T11:14:09.071Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TUpdateDto.cs",
+              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\Dto\\TUpdateDto.cs",
+              "RelativeDocumentMoniker": "..\\SoundBoard.BussinessObject\\Dto\\TUpdateDto.cs",
+              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\Dto\\TUpdateDto.cs",
+              "RelativeToolTip": "..\\SoundBoard.BussinessObject\\Dto\\TUpdateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T11:14:08.386Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DataContext.cs",
+              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard\\Data\\DataContext.cs",
+              "RelativeDocumentMoniker": "Data\\DataContext.cs",
+              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard\\Data\\DataContext.cs",
+              "RelativeToolTip": "Data\\DataContext.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA1wBMAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T11:11:06.617Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "EError.cs",
+              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI.WPF\\Models\\EError.cs",
+              "RelativeDocumentMoniker": "..\\SoundBoard.UI.WPF\\Models\\EError.cs",
+              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI.WPF\\Models\\EError.cs",
+              "RelativeToolTip": "..\\SoundBoard.UI.WPF\\Models\\EError.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T10:58:57.941Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ErrorType.cs",
+              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\DataType\\ErrorType.cs",
+              "RelativeDocumentMoniker": "..\\SoundBoard.BussinessObject\\DataType\\ErrorType.cs",
+              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\DataType\\ErrorType.cs",
+              "RelativeToolTip": "..\\SoundBoard.BussinessObject\\DataType\\ErrorType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T10:58:12.024Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ServiceResponse.cs",
+              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard\\Models\\Datatype\\ServiceResponse.cs",
+              "RelativeDocumentMoniker": "Models\\Datatype\\ServiceResponse.cs",
+              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard\\Models\\Datatype\\ServiceResponse.cs",
+              "RelativeToolTip": "Models\\Datatype\\ServiceResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T10:56:37.111Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ServiceResponseList.cs",
+              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\DataType\\ServiceResponseList.cs",
+              "RelativeDocumentMoniker": "..\\SoundBoard.BussinessObject\\DataType\\ServiceResponseList.cs",
+              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\DataType\\ServiceResponseList.cs",
+              "RelativeToolTip": "..\\SoundBoard.BussinessObject\\DataType\\ServiceResponseList.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA8AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T10:52:29.073Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PaginationResponse.cs",
+              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\DataType\\PaginationResponse.cs",
+              "RelativeDocumentMoniker": "..\\SoundBoard.BussinessObject\\DataType\\PaginationResponse.cs",
+              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\DataType\\PaginationResponse.cs",
+              "RelativeToolTip": "..\\SoundBoard.BussinessObject\\DataType\\PaginationResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T10:50:18.174Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "GetMusicTagDto.cs",
+              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\Dto\\MusicTag\\GetMusicTagDto.cs",
+              "RelativeDocumentMoniker": "..\\SoundBoard.BussinessObject\\Dto\\MusicTag\\GetMusicTagDto.cs",
+              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\Dto\\MusicTag\\GetMusicTagDto.cs",
+              "RelativeToolTip": "..\\SoundBoard.BussinessObject\\Dto\\MusicTag\\GetMusicTagDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T10:49:21.626Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "UpdateUserTagDto.cs",
+              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\Dto\\UserTag\\UpdateUserTagDto.cs",
+              "RelativeDocumentMoniker": "..\\SoundBoard.BussinessObject\\Dto\\UserTag\\UpdateUserTagDto.cs",
+              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\Dto\\UserTag\\UpdateUserTagDto.cs",
+              "RelativeToolTip": "..\\SoundBoard.BussinessObject\\Dto\\UserTag\\UpdateUserTagDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T10:49:02.177Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "GetUserTagDto.cs",
+              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\Dto\\UserTag\\GetUserTagDto.cs",
+              "RelativeDocumentMoniker": "..\\SoundBoard.BussinessObject\\Dto\\UserTag\\GetUserTagDto.cs",
+              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\Dto\\UserTag\\GetUserTagDto.cs",
+              "RelativeToolTip": "..\\SoundBoard.BussinessObject\\Dto\\UserTag\\GetUserTagDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T10:48:52.699Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AddUserTagDto.cs",
+              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\Dto\\UserTag\\AddUserTagDto.cs",
+              "RelativeDocumentMoniker": "..\\SoundBoard.BussinessObject\\Dto\\UserTag\\AddUserTagDto.cs",
+              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\Dto\\UserTag\\AddUserTagDto.cs",
+              "RelativeToolTip": "..\\SoundBoard.BussinessObject\\Dto\\UserTag\\AddUserTagDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T10:48:42.582Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "RemoveTagFromSoundEffectDto.cs",
+              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\Dto\\SoundEffectTag\\RemoveTagFromSoundEffectDto.cs",
+              "RelativeDocumentMoniker": "..\\SoundBoard.BussinessObject\\Dto\\SoundEffectTag\\RemoveTagFromSoundEffectDto.cs",
+              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\Dto\\SoundEffectTag\\RemoveTagFromSoundEffectDto.cs",
+              "RelativeToolTip": "..\\SoundBoard.BussinessObject\\Dto\\SoundEffectTag\\RemoveTagFromSoundEffectDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T10:48:03.058Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "AddTagToSoundEffectDto.cs",
+              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\Dto\\SoundEffectTag\\AddTagToSoundEffectDto.cs",
+              "RelativeDocumentMoniker": "..\\SoundBoard.BussinessObject\\Dto\\SoundEffectTag\\AddTagToSoundEffectDto.cs",
+              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\Dto\\SoundEffectTag\\AddTagToSoundEffectDto.cs",
+              "RelativeToolTip": "..\\SoundBoard.BussinessObject\\Dto\\SoundEffectTag\\AddTagToSoundEffectDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T10:47:41.247Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "GetSoudEffectTagDto.cs",
+              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\Dto\\SoundEffectTag\\GetSoudEffectTagDto.cs",
+              "RelativeDocumentMoniker": "..\\SoundBoard.BussinessObject\\Dto\\SoundEffectTag\\GetSoudEffectTagDto.cs",
+              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\Dto\\SoundEffectTag\\GetSoudEffectTagDto.cs",
+              "RelativeToolTip": "..\\SoundBoard.BussinessObject\\Dto\\SoundEffectTag\\GetSoudEffectTagDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T10:47:15.482Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "MusicCycles.cs",
+              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard\\Models\\Music\\MusicCycles.cs",
+              "RelativeDocumentMoniker": "Models\\Music\\MusicCycles.cs",
+              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard\\Models\\Music\\MusicCycles.cs",
+              "RelativeToolTip": "Models\\Music\\MusicCycles.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T10:40:22.57Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "MusicCycleItem.cs",
+              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard\\Models\\Music\\MusicCycleItem.cs",
+              "RelativeDocumentMoniker": "Models\\Music\\MusicCycleItem.cs",
+              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard\\Models\\Music\\MusicCycleItem.cs",
+              "RelativeToolTip": "Models\\Music\\MusicCycleItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T10:40:21.657Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "UpdateMusicTagDto.cs",
+              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\Dto\\MusicTag\\UpdateMusicTagDto.cs",
+              "RelativeDocumentMoniker": "..\\SoundBoard.BussinessObject\\Dto\\MusicTag\\UpdateMusicTagDto.cs",
+              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\Dto\\MusicTag\\UpdateMusicTagDto.cs",
+              "RelativeToolTip": "..\\SoundBoard.BussinessObject\\Dto\\MusicTag\\UpdateMusicTagDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T10:01:58.591Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AddMusicTagDto.cs",
+              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\Dto\\MusicTag\\AddMusicTagDto.cs",
+              "RelativeDocumentMoniker": "..\\SoundBoard.BussinessObject\\Dto\\MusicTag\\AddMusicTagDto.cs",
+              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\Dto\\MusicTag\\AddMusicTagDto.cs",
+              "RelativeToolTip": "..\\SoundBoard.BussinessObject\\Dto\\MusicTag\\AddMusicTagDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T10:01:57.385Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "GetMusicCycleSummary.cs",
+              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\Dto\\MusicCycles\\GetMusicCycleSummary.cs",
+              "RelativeDocumentMoniker": "..\\SoundBoard.BussinessObject\\Dto\\MusicCycles\\GetMusicCycleSummary.cs",
+              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\Dto\\MusicCycles\\GetMusicCycleSummary.cs",
+              "RelativeToolTip": "..\\SoundBoard.BussinessObject\\Dto\\MusicCycles\\GetMusicCycleSummary.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T09:58:12.477Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "AddSessionGameDto.cs",
+              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\Dto\\SessionGame\\AddSessionGameDto.cs",
+              "RelativeDocumentMoniker": "..\\SoundBoard.BussinessObject\\Dto\\SessionGame\\AddSessionGameDto.cs",
+              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\Dto\\SessionGame\\AddSessionGameDto.cs",
+              "RelativeToolTip": "..\\SoundBoard.BussinessObject\\Dto\\SessionGame\\AddSessionGameDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T09:53:59.867Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "UpdateSessionGameDto.cs",
+              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\Dto\\SessionGame\\UpdateSessionGameDto.cs",
+              "RelativeDocumentMoniker": "..\\SoundBoard.BussinessObject\\Dto\\SessionGame\\UpdateSessionGameDto.cs",
+              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\Dto\\SessionGame\\UpdateSessionGameDto.cs",
+              "RelativeToolTip": "..\\SoundBoard.BussinessObject\\Dto\\SessionGame\\UpdateSessionGameDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T09:53:45.961Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "GetSessionGameDto.cs",
+              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\Dto\\SessionGame\\GetSessionGameDto.cs",
+              "RelativeDocumentMoniker": "..\\SoundBoard.BussinessObject\\Dto\\SessionGame\\GetSessionGameDto.cs",
+              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\Dto\\SessionGame\\GetSessionGameDto.cs",
+              "RelativeToolTip": "..\\SoundBoard.BussinessObject\\Dto\\SessionGame\\GetSessionGameDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA8AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T09:53:33.558Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "UpdateMusicCycleTransitionDto.cs",
+              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\Dto\\MusicCycleTransition\\UpdateMusicCycleTransitionDto.cs",
+              "RelativeDocumentMoniker": "..\\SoundBoard.BussinessObject\\Dto\\MusicCycleTransition\\UpdateMusicCycleTransitionDto.cs",
+              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\Dto\\MusicCycleTransition\\UpdateMusicCycleTransitionDto.cs",
+              "RelativeToolTip": "..\\SoundBoard.BussinessObject\\Dto\\MusicCycleTransition\\UpdateMusicCycleTransitionDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T09:49:55.555Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "AddMusicCycleTransitionDto.cs",
+              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\Dto\\MusicCycleTransition\\AddMusicCycleTransitionDto.cs",
+              "RelativeDocumentMoniker": "..\\SoundBoard.BussinessObject\\Dto\\MusicCycleTransition\\AddMusicCycleTransitionDto.cs",
+              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\Dto\\MusicCycleTransition\\AddMusicCycleTransitionDto.cs",
+              "RelativeToolTip": "..\\SoundBoard.BussinessObject\\Dto\\MusicCycleTransition\\AddMusicCycleTransitionDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T09:48:54.561Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "GetMusicCycleTransitionDto.cs",
+              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\Dto\\MusicCycleTransition\\GetMusicCycleTransitionDto.cs",
+              "RelativeDocumentMoniker": "..\\SoundBoard.BussinessObject\\Dto\\MusicCycleTransition\\GetMusicCycleTransitionDto.cs",
+              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\Dto\\MusicCycleTransition\\GetMusicCycleTransitionDto.cs",
+              "RelativeToolTip": "..\\SoundBoard.BussinessObject\\Dto\\MusicCycleTransition\\GetMusicCycleTransitionDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T09:47:56.618Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UpdateMusicCycleItemDto.cs",
+              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\Dto\\MusicItem\\UpdateMusicCycleItemDto.cs",
+              "RelativeDocumentMoniker": "..\\SoundBoard.BussinessObject\\Dto\\MusicItem\\UpdateMusicCycleItemDto.cs",
+              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\Dto\\MusicItem\\UpdateMusicCycleItemDto.cs",
+              "RelativeToolTip": "..\\SoundBoard.BussinessObject\\Dto\\MusicItem\\UpdateMusicCycleItemDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T09:45:58.441Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GetMusicCycleItemDto.cs",
+              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\Dto\\MusicItem\\GetMusicCycleItemDto.cs",
+              "RelativeDocumentMoniker": "..\\SoundBoard.BussinessObject\\Dto\\MusicItem\\GetMusicCycleItemDto.cs",
+              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\Dto\\MusicItem\\GetMusicCycleItemDto.cs",
+              "RelativeToolTip": "..\\SoundBoard.BussinessObject\\Dto\\MusicItem\\GetMusicCycleItemDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T09:45:51.343Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AddMusicCyclesItemDto.cs",
+              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\Dto\\MusicItem\\AddMusicCyclesItemDto.cs",
+              "RelativeDocumentMoniker": "..\\SoundBoard.BussinessObject\\Dto\\MusicItem\\AddMusicCyclesItemDto.cs",
+              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\Dto\\MusicItem\\AddMusicCyclesItemDto.cs",
+              "RelativeToolTip": "..\\SoundBoard.BussinessObject\\Dto\\MusicItem\\AddMusicCyclesItemDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T09:45:38.234Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "UpdateMusicCyclesDto.cs",
+              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\Dto\\MusicCycles\\UpdateMusicCyclesDto.cs",
+              "RelativeDocumentMoniker": "..\\SoundBoard.BussinessObject\\Dto\\MusicCycles\\UpdateMusicCyclesDto.cs",
+              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\Dto\\MusicCycles\\UpdateMusicCyclesDto.cs",
+              "RelativeToolTip": "..\\SoundBoard.BussinessObject\\Dto\\MusicCycles\\UpdateMusicCyclesDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T09:44:59.133Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "GetMusicCycleDto.cs",
+              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\Dto\\MusicCycles\\GetMusicCycleDto.cs",
+              "RelativeDocumentMoniker": "..\\SoundBoard.BussinessObject\\Dto\\MusicCycles\\GetMusicCycleDto.cs",
+              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\Dto\\MusicCycles\\GetMusicCycleDto.cs",
+              "RelativeToolTip": "..\\SoundBoard.BussinessObject\\Dto\\MusicCycles\\GetMusicCycleDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA8AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T09:44:36.423Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "UpdateMusicFileDto.cs",
+              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\Dto\\MusicFile\\UpdateMusicFileDto.cs",
+              "RelativeDocumentMoniker": "..\\SoundBoard.BussinessObject\\Dto\\MusicFile\\UpdateMusicFileDto.cs",
+              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\Dto\\MusicFile\\UpdateMusicFileDto.cs",
+              "RelativeToolTip": "..\\SoundBoard.BussinessObject\\Dto\\MusicFile\\UpdateMusicFileDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T09:44:09.941Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "AddMusicFileDto.cs",
+              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\Dto\\MusicFile\\AddMusicFileDto.cs",
+              "RelativeDocumentMoniker": "..\\SoundBoard.BussinessObject\\Dto\\MusicFile\\AddMusicFileDto.cs",
+              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\Dto\\MusicFile\\AddMusicFileDto.cs",
+              "RelativeToolTip": "..\\SoundBoard.BussinessObject\\Dto\\MusicFile\\AddMusicFileDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T09:43:59.112Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "GetMusicFileDto.cs",
+              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\Dto\\MusicFile\\GetMusicFileDto.cs",
+              "RelativeDocumentMoniker": "..\\SoundBoard.BussinessObject\\Dto\\MusicFile\\GetMusicFileDto.cs",
+              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\Dto\\MusicFile\\GetMusicFileDto.cs",
+              "RelativeToolTip": "..\\SoundBoard.BussinessObject\\Dto\\MusicFile\\GetMusicFileDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T09:43:54.911Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "AddMusicCyclesDto.cs",
+              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\Dto\\MusicCycles\\AddMusicCyclesDto.cs",
+              "RelativeDocumentMoniker": "..\\SoundBoard.BussinessObject\\Dto\\MusicCycles\\AddMusicCyclesDto.cs",
+              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\Dto\\MusicCycles\\AddMusicCyclesDto.cs",
+              "RelativeToolTip": "..\\SoundBoard.BussinessObject\\Dto\\MusicCycles\\AddMusicCyclesDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T09:40:54.555Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "UpdatePlaylistItemDto.cs",
+              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\Dto\\PlaylistItem\\UpdatePlaylistItemDto.cs",
+              "RelativeDocumentMoniker": "..\\SoundBoard.BussinessObject\\Dto\\PlaylistItem\\UpdatePlaylistItemDto.cs",
+              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\Dto\\PlaylistItem\\UpdatePlaylistItemDto.cs",
+              "RelativeToolTip": "..\\SoundBoard.BussinessObject\\Dto\\PlaylistItem\\UpdatePlaylistItemDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T09:39:30.038Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "AddPlaylistItem.cs",
+              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\Dto\\PlaylistItem\\AddPlaylistItem.cs",
+              "RelativeDocumentMoniker": "..\\SoundBoard.BussinessObject\\Dto\\PlaylistItem\\AddPlaylistItem.cs",
+              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\Dto\\PlaylistItem\\AddPlaylistItem.cs",
+              "RelativeToolTip": "..\\SoundBoard.BussinessObject\\Dto\\PlaylistItem\\AddPlaylistItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T09:38:50.792Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "GetPlaylistItemDto.cs",
+              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\Dto\\PlaylistItem\\GetPlaylistItemDto.cs",
+              "RelativeDocumentMoniker": "..\\SoundBoard.BussinessObject\\Dto\\PlaylistItem\\GetPlaylistItemDto.cs",
+              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\Dto\\PlaylistItem\\GetPlaylistItemDto.cs",
+              "RelativeToolTip": "..\\SoundBoard.BussinessObject\\Dto\\PlaylistItem\\GetPlaylistItemDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T09:38:15.167Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "UpdatePlaylistDto.cs",
+              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\Dto\\Palylist\\UpdatePlaylistDto.cs",
+              "RelativeDocumentMoniker": "..\\SoundBoard.BussinessObject\\Dto\\Palylist\\UpdatePlaylistDto.cs",
+              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\Dto\\Palylist\\UpdatePlaylistDto.cs",
+              "RelativeToolTip": "..\\SoundBoard.BussinessObject\\Dto\\Palylist\\UpdatePlaylistDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T09:37:30.925Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "GetPlaylistDto.cs",
+              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\Dto\\Palylist\\GetPlaylistDto.cs",
+              "RelativeDocumentMoniker": "..\\SoundBoard.BussinessObject\\Dto\\Palylist\\GetPlaylistDto.cs",
+              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\Dto\\Palylist\\GetPlaylistDto.cs",
+              "RelativeToolTip": "..\\SoundBoard.BussinessObject\\Dto\\Palylist\\GetPlaylistDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA0AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T09:37:16.904Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "PlaylistItem.cs",
+              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard\\Models\\Playlist\\PlaylistItem.cs",
+              "RelativeDocumentMoniker": "Models\\Playlist\\PlaylistItem.cs",
+              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard\\Models\\Playlist\\PlaylistItem.cs",
+              "RelativeToolTip": "Models\\Playlist\\PlaylistItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T09:36:28.049Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "Playlist.cs",
+              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard\\Models\\Playlist\\Playlist.cs",
+              "RelativeDocumentMoniker": "Models\\Playlist\\Playlist.cs",
+              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard\\Models\\Playlist\\Playlist.cs",
+              "RelativeToolTip": "Models\\Playlist\\Playlist.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T09:36:12.651Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "AddPlaylistDto.cs",
+              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\Dto\\Palylist\\AddPlaylistDto.cs",
+              "RelativeDocumentMoniker": "..\\SoundBoard.BussinessObject\\Dto\\Palylist\\AddPlaylistDto.cs",
+              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\Dto\\Palylist\\AddPlaylistDto.cs",
+              "RelativeToolTip": "..\\SoundBoard.BussinessObject\\Dto\\Palylist\\AddPlaylistDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T09:36:07.658Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "GetSoundEffectLibrarySummary.cs",
+              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\Dto\\SoundEffectLibrary\\GetSoundEffectLibrarySummary.cs",
+              "RelativeDocumentMoniker": "..\\SoundBoard.BussinessObject\\Dto\\SoundEffectLibrary\\GetSoundEffectLibrarySummary.cs",
+              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\Dto\\SoundEffectLibrary\\GetSoundEffectLibrarySummary.cs",
+              "RelativeToolTip": "..\\SoundBoard.BussinessObject\\Dto\\SoundEffectLibrary\\GetSoundEffectLibrarySummary.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T09:35:43.644Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "UpdateSoundEffectLibrary.cs",
+              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\Dto\\SoundEffectLibrary\\UpdateSoundEffectLibrary.cs",
+              "RelativeDocumentMoniker": "..\\SoundBoard.BussinessObject\\Dto\\SoundEffectLibrary\\UpdateSoundEffectLibrary.cs",
+              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\Dto\\SoundEffectLibrary\\UpdateSoundEffectLibrary.cs",
+              "RelativeToolTip": "..\\SoundBoard.BussinessObject\\Dto\\SoundEffectLibrary\\UpdateSoundEffectLibrary.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T09:34:15.932Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "AddSoundEffectLibraryDto.cs",
+              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\Dto\\SoundEffectLibrary\\AddSoundEffectLibraryDto.cs",
+              "RelativeDocumentMoniker": "..\\SoundBoard.BussinessObject\\Dto\\SoundEffectLibrary\\AddSoundEffectLibraryDto.cs",
+              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\Dto\\SoundEffectLibrary\\AddSoundEffectLibraryDto.cs",
+              "RelativeToolTip": "..\\SoundBoard.BussinessObject\\Dto\\SoundEffectLibrary\\AddSoundEffectLibraryDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T09:33:43.188Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "GetSoundEffectLibraryDto.cs",
+              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\Dto\\SoundEffectLibrary\\GetSoundEffectLibraryDto.cs",
+              "RelativeDocumentMoniker": "..\\SoundBoard.BussinessObject\\Dto\\SoundEffectLibrary\\GetSoundEffectLibraryDto.cs",
+              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\Dto\\SoundEffectLibrary\\GetSoundEffectLibraryDto.cs",
+              "RelativeToolTip": "..\\SoundBoard.BussinessObject\\Dto\\SoundEffectLibrary\\GetSoundEffectLibraryDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA4AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T09:33:16.138Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "SoundEffectLibrary.cs",
+              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard\\Models\\SoundEffect\\SoundEffectLibrary.cs",
+              "RelativeDocumentMoniker": "Models\\SoundEffect\\SoundEffectLibrary.cs",
+              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard\\Models\\SoundEffect\\SoundEffectLibrary.cs",
+              "RelativeToolTip": "Models\\SoundEffect\\SoundEffectLibrary.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T09:31:02.262Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "UpdateSoundFileDto.cs",
+              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\Dto\\SoundFile\\UpdateSoundFileDto.cs",
+              "RelativeDocumentMoniker": "..\\SoundBoard.BussinessObject\\Dto\\SoundFile\\UpdateSoundFileDto.cs",
+              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\Dto\\SoundFile\\UpdateSoundFileDto.cs",
+              "RelativeToolTip": "..\\SoundBoard.BussinessObject\\Dto\\SoundFile\\UpdateSoundFileDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T09:30:25.174Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "AddSoundFileDto.cs",
+              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\Dto\\SoundFile\\AddSoundFileDto.cs",
+              "RelativeDocumentMoniker": "..\\SoundBoard.BussinessObject\\Dto\\SoundFile\\AddSoundFileDto.cs",
+              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\Dto\\SoundFile\\AddSoundFileDto.cs",
+              "RelativeToolTip": "..\\SoundBoard.BussinessObject\\Dto\\SoundFile\\AddSoundFileDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T09:29:43.208Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "SoundViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI.WPF\\ViewModel\\SoundViewModel.cs",
+              "RelativeDocumentMoniker": "..\\SoundBoard.UI.WPF\\ViewModel\\SoundViewModel.cs",
+              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI.WPF\\ViewModel\\SoundViewModel.cs",
+              "RelativeToolTip": "..\\SoundBoard.UI.WPF\\ViewModel\\SoundViewModel.cs",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAwwIEAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T09:22:57.317Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "GetSoundFileDto.cs",
+              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\Dto\\SoundFile\\GetSoundFileDto.cs",
+              "RelativeDocumentMoniker": "..\\SoundBoard.BussinessObject\\Dto\\SoundFile\\GetSoundFileDto.cs",
+              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\Dto\\SoundFile\\GetSoundFileDto.cs",
+              "RelativeToolTip": "..\\SoundBoard.BussinessObject\\Dto\\SoundFile\\GetSoundFileDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T09:20:28.712Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "RelayCommand.cs",
+              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI.WPF\\Service\\RelayCommand.cs",
+              "RelativeDocumentMoniker": "..\\SoundBoard.UI.WPF\\Service\\RelayCommand.cs",
+              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI.WPF\\Service\\RelayCommand.cs",
+              "RelativeToolTip": "..\\SoundBoard.UI.WPF\\Service\\RelayCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T08:37:32.078Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "SoundManager.cs",
+              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI.WPF\\Service\\SoundManager.cs",
+              "RelativeDocumentMoniker": "..\\SoundBoard.UI.WPF\\Service\\SoundManager.cs",
+              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI.WPF\\Service\\SoundManager.cs",
+              "RelativeToolTip": "..\\SoundBoard.UI.WPF\\Service\\SoundManager.cs",
+              "ViewState": "AgIAAJoAAAAAAAAAAAAmwLEAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T07:37:46.526Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "MusicFileController.cs",
+              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard\\Controllers\\MusicFileController.cs",
+              "RelativeDocumentMoniker": "Controllers\\MusicFileController.cs",
+              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard\\Controllers\\MusicFileController.cs",
+              "RelativeToolTip": "Controllers\\MusicFileController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T07:34:46.456Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "LoginRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\Dto\\Auth\\LoginRequestDto.cs",
+              "RelativeDocumentMoniker": "..\\SoundBoard.BussinessObject\\Dto\\Auth\\LoginRequestDto.cs",
+              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\Dto\\Auth\\LoginRequestDto.cs",
+              "RelativeToolTip": "..\\SoundBoard.BussinessObject\\Dto\\Auth\\LoginRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T07:32:53.409Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard\\Service\\Business_Service\\AuthService.cs",
+              "RelativeDocumentMoniker": "Service\\Business_Service\\AuthService.cs",
+              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard\\Service\\Business_Service\\AuthService.cs",
+              "RelativeToolTip": "Service\\Business_Service\\AuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T07:32:38.726Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "SoundBoard.BussinessObject",
+              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\SoundBoard.BussinessObject.csproj",
+              "RelativeDocumentMoniker": "..\\SoundBoard.BussinessObject\\SoundBoard.BussinessObject.csproj",
+              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\SoundBoard.BussinessObject.csproj",
+              "RelativeToolTip": "..\\SoundBoard.BussinessObject\\SoundBoard.BussinessObject.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-06T07:30:50.509Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "SoundBoard",
+              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard\\SoundBoard.csproj",
+              "RelativeDocumentMoniker": "SoundBoard.csproj",
+              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard\\SoundBoard.csproj",
+              "RelativeToolTip": "SoundBoard.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-06T07:29:10.929Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Bookmark",
               "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 5,
+              "Title": "GlobalUsing.cs",
+              "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\GlobalUsing.cs",
+              "RelativeDocumentMoniker": "..\\SoundBoard.BussinessObject\\GlobalUsing.cs",
+              "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.BussinessObject\\GlobalUsing.cs",
+              "RelativeToolTip": "..\\SoundBoard.BussinessObject\\GlobalUsing.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T07:27:55.869Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
               "Title": "Userboard.xaml",
               "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI.WPF\\Views\\Pages\\Userboard.xaml",
               "RelativeDocumentMoniker": "..\\SoundBoard.UI.WPF\\Views\\Pages\\Userboard.xaml",
@@ -69,19 +1056,18 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 63,
               "Title": "DashboardPage.xaml",
               "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI.WPF\\Views\\Pages\\DashboardPage.xaml",
               "RelativeDocumentMoniker": "..\\SoundBoard.UI.WPF\\Views\\Pages\\DashboardPage.xaml",
               "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI.WPF\\Views\\Pages\\DashboardPage.xaml",
               "RelativeToolTip": "..\\SoundBoard.UI.WPF\\Views\\Pages\\DashboardPage.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-10-02T13:37:55.34Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-02T13:37:55.34Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 65,
               "Title": "SettingPage.xaml.cs",
               "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI.WPF\\Views\\Pages\\SettingPage.xaml.cs",
               "RelativeDocumentMoniker": "..\\SoundBoard.UI.WPF\\Views\\Pages\\SettingPage.xaml.cs",
@@ -89,48 +1075,46 @@
               "RelativeToolTip": "..\\SoundBoard.UI.WPF\\Views\\Pages\\SettingPage.xaml.cs",
               "ViewState": "AgIAAAsAAAAAAAAAAAAswBsAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-02T13:35:47.708Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-02T13:35:47.708Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 66,
               "Title": "MainWindow.xaml",
               "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI.WPF\\MainWindow.xaml",
               "RelativeDocumentMoniker": "..\\SoundBoard.UI.WPF\\MainWindow.xaml",
               "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI.WPF\\MainWindow.xaml",
               "RelativeToolTip": "..\\SoundBoard.UI.WPF\\MainWindow.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-10-02T13:35:10.718Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-02T13:35:10.718Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 64,
               "Title": "SettingPage.xaml",
               "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI.WPF\\Views\\Pages\\SettingPage.xaml",
               "RelativeDocumentMoniker": "..\\SoundBoard.UI.WPF\\Views\\Pages\\SettingPage.xaml",
               "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI.WPF\\Views\\Pages\\SettingPage.xaml",
               "RelativeToolTip": "..\\SoundBoard.UI.WPF\\Views\\Pages\\SettingPage.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-10-02T13:25:15.355Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-02T13:25:15.355Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 32,
               "Title": "SoundItem.xaml.cs",
               "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI.WPF\\UsersControl\\SoundItem.xaml.cs",
               "RelativeDocumentMoniker": "..\\SoundBoard.UI.WPF\\UsersControl\\SoundItem.xaml.cs",
               "ToolTip": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI.WPF\\UsersControl\\SoundItem.xaml.cs",
               "RelativeToolTip": "..\\SoundBoard.UI.WPF\\UsersControl\\SoundItem.xaml.cs",
-              "ViewState": "AgIAAD8AAAAAAAAAAAAQwFUAAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAcwH0AAAApAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-02T11:13:14.325Z"
+              "WhenOpened": "2025-10-02T11:13:14.325Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 69,
               "Title": "SoundItem.xaml",
               "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI.WPF\\UsersControl\\SoundItem.xaml",
               "RelativeDocumentMoniker": "..\\SoundBoard.UI.WPF\\UsersControl\\SoundItem.xaml",
@@ -141,7 +1125,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 70,
               "Title": "Soundgrid.xaml.cs",
               "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI.WPF\\UsersControl\\Soundgrid.xaml.cs",
               "RelativeDocumentMoniker": "..\\SoundBoard.UI.WPF\\UsersControl\\Soundgrid.xaml.cs",
@@ -153,7 +1137,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 72,
               "Title": "ErrorManagement.cs",
               "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI.WPF\\Service\\ErrorManagement.cs",
               "RelativeDocumentMoniker": "..\\SoundBoard.UI.WPF\\Service\\ErrorManagement.cs",
@@ -165,7 +1149,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 71,
               "Title": "Soundgrid.xaml",
               "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI.WPF\\UsersControl\\Soundgrid.xaml",
               "RelativeDocumentMoniker": "..\\SoundBoard.UI.WPF\\UsersControl\\Soundgrid.xaml",
@@ -176,7 +1160,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 73,
               "Title": "PageGrid.xaml",
               "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI.WPF\\UsersControl\\PageGrid.xaml",
               "RelativeDocumentMoniker": "..\\SoundBoard.UI.WPF\\UsersControl\\PageGrid.xaml",
@@ -187,7 +1171,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 68,
               "Title": "file.xml",
               "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI.WPF\\Asset\\file.xml",
               "RelativeDocumentMoniker": "..\\SoundBoard.UI.WPF\\Asset\\file.xml",
@@ -199,7 +1183,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 67,
               "Title": "PageGrid.xaml.cs",
               "DocumentMoniker": "C:\\Users\\quentin\\JourneyMaker\\SoundBoard.UI.WPF\\UsersControl\\PageGrid.xaml.cs",
               "RelativeDocumentMoniker": "..\\SoundBoard.UI.WPF\\UsersControl\\PageGrid.xaml.cs",

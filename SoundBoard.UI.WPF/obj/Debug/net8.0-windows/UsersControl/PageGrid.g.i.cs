@@ -62,7 +62,7 @@ namespace SoundBoard.UI.WPF.UsersControl {
                 return;
             }
             _contentLoaded = true;
-            System.Uri resourceLocater = new System.Uri("/SoundBoard.UI.WPF;component/userscontrol/pagegrid.xaml", System.UriKind.Relative);
+            System.Uri resourceLocater = new System.Uri("/SoundBoard.UI.WPF;V1.0.0.0;component/userscontrol/pagegrid.xaml", System.UriKind.Relative);
             
             #line 1 "..\..\..\..\UsersControl\PageGrid.xaml"
             System.Windows.Application.LoadComponent(this, resourceLocater);

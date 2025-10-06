@@ -29,6 +29,10 @@
   </ItemGroup>
 
   <ItemGroup>
+    <ProjectReference Include="..\SoundBoard.BussinessObject\SoundBoard.BussinessObject.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
     <None Update="Asset\file.xml">
       <Generator>MSBuild:Compile</Generator>
     </None>
