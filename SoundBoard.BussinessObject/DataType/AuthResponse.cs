@@ -1,18 +1,16 @@
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Threading.Tasks;
+using SoundBoard.BussinessObject.DataType;
+using SoundBoard.Dto;
 
-namespace SoundBoard.Models.Datatype
+
+namespace SoundBoard.Models.Datatype;
+
+public class AuthResponse: TGetDto
 {
-    public class AuthResponse
-    {
-        // token 
-        public string Token { get; set; } = string.Empty;
-        //refresh token
-        public string Refresh { get; set; }= string.Empty;
-        public bool Success { get; set; }
-        public string Message { get; set; } = string.Empty;
-        public ErrorType Errortype { get; set; }
-    }
+    // token 
+    public string Token { get; set; } = string.Empty;
+    //refresh token
+    public string Refresh { get; set; }= string.Empty;
+    public bool Success { get; set; }
+    public string Message { get; set; } = string.Empty;
+    public ErrorType Errortype { get; set; }
 }

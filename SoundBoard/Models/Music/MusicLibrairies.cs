@@ -15,7 +15,7 @@ namespace SoundBoard.Models
         public string Name { get; set; } = string.Empty;
 
         //appartient a un utilisateur
-        public int UserId { get; set; }
+        public string UserId { get; set; } = string.Empty;
         public User? User { get; set; } = null;
 
         //posséde une liste de musics

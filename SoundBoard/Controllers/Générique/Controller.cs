@@ -52,7 +52,7 @@ namespace SoundBoard.Controllers
         /// </summary>
         /// <param name="Id"></param>
         /// <returns></returns>
-        [HttpGet("{id}")]
+        [HttpGet("{Id}")]
         public async Task<ActionResult<ServiceResponse<TGetDto>>> GetById(int Id)
         {
             try

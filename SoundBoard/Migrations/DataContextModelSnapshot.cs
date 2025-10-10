@@ -4,6 +4,7 @@ using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Infrastructure;
 using Microsoft.EntityFrameworkCore.Metadata;
 using Microsoft.EntityFrameworkCore.Storage.ValueConversion;
+using SoundBoard.Data;
 
 #nullable disable
 
@@ -21,7 +22,242 @@ namespace SoundBoard.Migrations
 
             SqlServerModelBuilderExtensions.UseIdentityColumns(modelBuilder);
 
-            modelBuilder.Entity("Musicfile", b =>
+            modelBuilder.Entity("Microsoft.AspNetCore.Identity.IdentityRole", b =>
+                {
+                    b.Property<string>("Id")
+                        .HasColumnType("nvarchar(450)");
+
+                    b.Property<string>("ConcurrencyStamp")
+                        .IsConcurrencyToken()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("Name")
+                        .HasMaxLength(256)
+                        .HasColumnType("nvarchar(256)");
+
+                    b.Property<string>("NormalizedName")
+                        .HasMaxLength(256)
+                        .HasColumnType("nvarchar(256)");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("NormalizedName")
+                        .IsUnique()
+                        .HasDatabaseName("RoleNameIndex")
+                        .HasFilter("[NormalizedName] IS NOT NULL");
+
+                    b.ToTable("AspNetRoles", (string)null);
+                });
+
+            modelBuilder.Entity("Microsoft.AspNetCore.Identity.IdentityRoleClaim<string>", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<string>("ClaimType")
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("ClaimValue")
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("RoleId")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(450)");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("RoleId");
+
+                    b.ToTable("AspNetRoleClaims", (string)null);
+                });
+
+            modelBuilder.Entity("Microsoft.AspNetCore.Identity.IdentityUserClaim<string>", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<string>("ClaimType")
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("ClaimValue")
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("UserId")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(450)");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("UserId");
+
+                    b.ToTable("AspNetUserClaims", (string)null);
+                });
+
+            modelBuilder.Entity("Microsoft.AspNetCore.Identity.IdentityUserLogin<string>", b =>
+                {
+                    b.Property<string>("LoginProvider")
+                        .HasColumnType("nvarchar(450)");
+
+                    b.Property<string>("ProviderKey")
+                        .HasColumnType("nvarchar(450)");
+
+                    b.Property<string>("ProviderDisplayName")
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("UserId")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(450)");
+
+                    b.HasKey("LoginProvider", "ProviderKey");
+
+                    b.HasIndex("UserId");
+
+                    b.ToTable("AspNetUserLogins", (string)null);
+                });
+
+            modelBuilder.Entity("Microsoft.AspNetCore.Identity.IdentityUserRole<string>", b =>
+                {
+                    b.Property<string>("UserId")
+                        .HasColumnType("nvarchar(450)");
+
+                    b.Property<string>("RoleId")
+                        .HasColumnType("nvarchar(450)");
+
+                    b.HasKey("UserId", "RoleId");
+
+                    b.HasIndex("RoleId");
+
+                    b.ToTable("AspNetUserRoles", (string)null);
+                });
+
+            modelBuilder.Entity("Microsoft.AspNetCore.Identity.IdentityUserToken<string>", b =>
+                {
+                    b.Property<string>("UserId")
+                        .HasColumnType("nvarchar(450)");
+
+                    b.Property<string>("LoginProvider")
+                        .HasColumnType("nvarchar(450)");
+
+                    b.Property<string>("Name")
+                        .HasColumnType("nvarchar(450)");
+
+                    b.Property<string>("Value")
+                        .HasColumnType("nvarchar(max)");
+
+                    b.HasKey("UserId", "LoginProvider", "Name");
+
+                    b.ToTable("AspNetUserTokens", (string)null);
+                });
+
+            modelBuilder.Entity("SoundBoard.Models.Favorite.FavoriteMusic", b =>
+                {
+                    b.Property<int>("MusicId")
+                        .HasColumnType("int");
+
+                    b.Property<string>("UserId")
+                        .HasColumnType("nvarchar(450)");
+
+                    b.Property<DateTime>("CreationDate")
+                        .HasColumnType("datetime2");
+
+                    b.Property<bool>("IsDeleted")
+                        .HasColumnType("bit");
+
+                    b.Property<DateTime>("UpdatedDate")
+                        .HasColumnType("datetime2");
+
+                    b.HasKey("MusicId", "UserId");
+
+                    b.HasIndex("UserId");
+
+                    b.ToTable("FavoriteMusic");
+                });
+
+            modelBuilder.Entity("SoundBoard.Models.Favorite.FavoriteSoundEffect", b =>
+                {
+                    b.Property<int>("SoundEffectId")
+                        .HasColumnType("int");
+
+                    b.Property<string>("UserId")
+                        .HasColumnType("nvarchar(450)");
+
+                    b.Property<DateTime>("CreationDate")
+                        .HasColumnType("datetime2");
+
+                    b.Property<bool>("IsDeleted")
+                        .HasColumnType("bit");
+
+                    b.Property<DateTime>("UpdatedDate")
+                        .HasColumnType("datetime2");
+
+                    b.HasKey("SoundEffectId", "UserId");
+
+                    b.HasIndex("UserId");
+
+                    b.ToTable("FavoriteSoundEffects");
+                });
+
+            modelBuilder.Entity("SoundBoard.Models.MidiBinding.MidiMapping", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<string>("MidiControlId")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<int?>("MidiNoteEnd")
+                        .HasColumnType("int");
+
+                    b.Property<int?>("MidiNoteStart")
+                        .HasColumnType("int");
+
+                    b.Property<int?>("MusicId")
+                        .HasColumnType("int");
+
+                    b.Property<string>("Parameters")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<Guid?>("SoundEffectId")
+                        .HasColumnType("uniqueidentifier");
+
+                    b.Property<int?>("SoundEffectId1")
+                        .HasColumnType("int");
+
+                    b.Property<string>("TargetType")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("TargetValue")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("UserId")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(450)");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("MusicId");
+
+                    b.HasIndex("SoundEffectId1");
+
+                    b.HasIndex("UserId");
+
+                    b.ToTable("MidiMappings");
+                });
+
+            modelBuilder.Entity("SoundBoard.Models.Music", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -32,55 +268,43 @@ namespace SoundBoard.Migrations
                     b.Property<DateTime>("CreationDate")
                         .HasColumnType("datetime2");
 
+                    b.Property<int>("Duration")
+                        .HasColumnType("int");
+
+                    b.Property<int?>("EndTime")
+                        .HasColumnType("int");
+
                     b.Property<string>("FilePath")
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
-                    b.Property<string>("Name")
+                    b.Property<bool>("IsDeleted")
+                        .HasColumnType("bit");
+
+                    b.Property<int>("MusicLibrairiesId")
+                        .HasColumnType("int");
+
+                    b.Property<int?>("StartTime")
+                        .HasColumnType("int");
+
+                    b.Property<string>("Title")
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
-                    b.Property<int>("PhaseId")
-                        .HasColumnType("int");
-
-                    b.Property<int>("SoundFiletypeId")
-                        .HasColumnType("int");
-
-                    b.Property<int?>("SoundLibraryId")
-                        .HasColumnType("int");
-
-                    b.Property<DateTime>("UpdateDate")
+                    b.Property<DateTime>("UpdatedDate")
                         .HasColumnType("datetime2");
 
-                    b.HasKey("Id");
-
-                    b.HasIndex("PhaseId");
-
-                    b.HasIndex("SoundFiletypeId");
-
-                    b.HasIndex("SoundLibraryId");
-
-                    b.ToTable("Musicfiles");
-                });
-
-            modelBuilder.Entity("Phase", b =>
-                {
-                    b.Property<int>("Id")
-                        .ValueGeneratedOnAdd()
-                        .HasColumnType("int");
-
-                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
-
-                    b.Property<string>("Name")
-                        .IsRequired()
-                        .HasColumnType("nvarchar(max)");
+                    b.Property<float>("Volumes")
+                        .HasColumnType("real");
 
                     b.HasKey("Id");
 
-                    b.ToTable("Phase");
+                    b.HasIndex("MusicLibrairiesId");
+
+                    b.ToTable("Musics");
                 });
 
-            modelBuilder.Entity("SoundFile", b =>
+            modelBuilder.Entity("SoundBoard.Models.MusicCycleItem", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -91,73 +315,308 @@ namespace SoundBoard.Migrations
                     b.Property<DateTime>("CreationDate")
                         .HasColumnType("datetime2");
 
-                    b.Property<string>("FilePath")
-                        .IsRequired()
-                        .HasColumnType("nvarchar(max)");
+                    b.Property<bool>("IsDeleted")
+                        .HasColumnType("bit");
 
-                    b.Property<string>("Name")
-                        .IsRequired()
-                        .HasColumnType("nvarchar(max)");
-
-                    b.Property<int>("SoundFiletypeId")
+                    b.Property<int>("MusicCycleId")
                         .HasColumnType("int");
 
-                    b.Property<int?>("SoundLibraryId")
+                    b.Property<int>("MusicId")
                         .HasColumnType("int");
 
-                    b.Property<DateTime>("UpdateDate")
+                    b.Property<int>("Position")
+                        .HasColumnType("int");
+
+                    b.Property<DateTime>("UpdatedDate")
                         .HasColumnType("datetime2");
 
                     b.HasKey("Id");
 
-                    b.HasIndex("SoundFiletypeId");
+                    b.HasIndex("MusicCycleId");
 
-                    b.HasIndex("SoundLibraryId");
+                    b.HasIndex("MusicId");
 
-                    b.ToTable("SoundFiles");
+                    b.ToTable("MusicCycleItems");
                 });
 
-            modelBuilder.Entity("SoundFiletype", b =>
+            modelBuilder.Entity("SoundBoard.Models.MusicCycleTransition", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
                         .HasColumnType("int");
 
                     SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<string>("ConditionExpression")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<DateTime>("CreationDate")
+                        .HasColumnType("datetime2");
+
+                    b.Property<bool>("IsDeleted")
+                        .HasColumnType("bit");
+
+                    b.Property<int>("NextCyclesId")
+                        .HasColumnType("int");
+
+                    b.Property<int>("PreviousCyclesId")
+                        .HasColumnType("int");
+
+                    b.Property<int>("Priority")
+                        .HasColumnType("int");
+
+                    b.Property<DateTime>("UpdatedDate")
+                        .HasColumnType("datetime2");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("NextCyclesId");
+
+                    b.HasIndex("PreviousCyclesId");
+
+                    b.ToTable("MusicCycleTransitions");
+                });
+
+            modelBuilder.Entity("SoundBoard.Models.MusicCycles", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<bool>("AutoPlay")
+                        .HasColumnType("bit");
+
+                    b.Property<DateTime>("CreationDate")
+                        .HasColumnType("datetime2");
+
+                    b.Property<bool>("IsDeleted")
+                        .HasColumnType("bit");
+
+                    b.Property<string>("Name")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<int?>("SessionGameId")
+                        .HasColumnType("int");
+
+                    b.Property<DateTime>("UpdatedDate")
+                        .HasColumnType("datetime2");
+
+                    b.Property<string>("UserId")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(450)");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("SessionGameId");
+
+                    b.HasIndex("UserId");
+
+                    b.ToTable("MusicCycles");
+                });
+
+            modelBuilder.Entity("SoundBoard.Models.MusicLibrairies", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<DateTime>("CreationDate")
+                        .HasColumnType("datetime2");
+
+                    b.Property<bool>("IsDeleted")
+                        .HasColumnType("bit");
+
+                    b.Property<string>("Name")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<DateTime>("UpdatedDate")
+                        .HasColumnType("datetime2");
+
+                    b.Property<string>("UserId")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(450)");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("UserId");
+
+                    b.ToTable("MusicLibrairies");
+                });
+
+            modelBuilder.Entity("SoundBoard.Models.MusicTag", b =>
+                {
+                    b.Property<int>("MusicId")
+                        .HasColumnType("int");
+
+                    b.Property<int>("TagId")
+                        .HasColumnType("int");
+
+                    b.Property<DateTime>("CreationDate")
+                        .HasColumnType("datetime2");
+
+                    b.Property<bool>("IsDeleted")
+                        .HasColumnType("bit");
+
+                    b.Property<DateTime>("UpdatedDate")
+                        .HasColumnType("datetime2");
+
+                    b.HasKey("MusicId", "TagId");
+
+                    b.HasIndex("TagId");
+
+                    b.ToTable("MusicTags");
+                });
+
+            modelBuilder.Entity("SoundBoard.Models.Playlist", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<DateTime>("CreationDate")
+                        .HasColumnType("datetime2");
+
+                    b.Property<bool>("IsDeleted")
+                        .HasColumnType("bit");
+
+                    b.Property<string>("Name")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<DateTime>("UpdatedDate")
+                        .HasColumnType("datetime2");
+
+                    b.Property<string>("UserId")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(450)");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("UserId");
+
+                    b.ToTable("Playlists");
+                });
+
+            modelBuilder.Entity("SoundBoard.Models.PlaylistItem", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<DateTime>("CreationDate")
+                        .HasColumnType("datetime2");
+
+                    b.Property<bool>("IsDeleted")
+                        .HasColumnType("bit");
+
+                    b.Property<int>("MusicId")
+                        .HasColumnType("int");
+
+                    b.Property<int>("PlaylistId")
+                        .HasColumnType("int");
+
+                    b.Property<int>("SoundEffectId")
+                        .HasColumnType("int");
+
+                    b.Property<DateTime>("UpdatedDate")
+                        .HasColumnType("datetime2");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("MusicId");
+
+                    b.HasIndex("PlaylistId");
+
+                    b.HasIndex("SoundEffectId");
+
+                    b.ToTable("PlaylistItems");
+                });
+
+            modelBuilder.Entity("SoundBoard.Models.SessionGame", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<DateTime>("CreationDate")
+                        .HasColumnType("datetime2");
+
+                    b.Property<bool>("IsDeleted")
+                        .HasColumnType("bit");
+
+                    b.Property<string>("Name")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<DateTime>("UpdatedDate")
+                        .HasColumnType("datetime2");
+
+                    b.Property<string>("UserId")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(450)");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("UserId");
+
+                    b.ToTable("SessionGames");
+                });
+
+            modelBuilder.Entity("SoundBoard.Models.SoundEffect", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<DateTime>("CreationDate")
+                        .HasColumnType("datetime2");
+
+                    b.Property<int?>("EndTime")
+                        .HasColumnType("int");
 
                     b.Property<string>("FileName")
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
-                    b.HasKey("Id");
-
-                    b.ToTable("SoundFiletypes");
-                });
-
-            modelBuilder.Entity("SoundLibrary", b =>
-                {
-                    b.Property<int>("Id")
-                        .HasColumnType("int");
-
-                    b.Property<DateTime>("CreationDate")
-                        .HasColumnType("datetime2");
+                    b.Property<bool>("IsDeleted")
+                        .HasColumnType("bit");
 
                     b.Property<string>("Name")
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
-                    b.Property<DateTime>("UpdateDate")
-                        .HasColumnType("datetime2");
-
-                    b.Property<int>("UserId")
+                    b.Property<int>("SoundEffectLibraryId")
                         .HasColumnType("int");
+
+                    b.Property<int>("StartTime")
+                        .HasColumnType("int");
+
+                    b.Property<DateTime>("UpdatedDate")
+                        .HasColumnType("datetime2");
 
                     b.HasKey("Id");
 
-                    b.ToTable("SoundLibrary");
+                    b.HasIndex("SoundEffectLibraryId");
+
+                    b.ToTable("SoundEffects");
                 });
 
-            modelBuilder.Entity("User", b =>
+            modelBuilder.Entity("SoundBoard.Models.SoundEffectLibrary", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -168,89 +627,643 @@ namespace SoundBoard.Migrations
                     b.Property<DateTime>("CreationDate")
                         .HasColumnType("datetime2");
 
-                    b.Property<string>("FirstName")
+                    b.Property<bool>("IsDeleted")
+                        .HasColumnType("bit");
+
+                    b.Property<string>("Name")
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
-                    b.Property<string>("LastName")
-                        .IsRequired()
-                        .HasColumnType("nvarchar(max)");
-
-                    b.Property<DateTime>("UpdateDate")
+                    b.Property<DateTime>("UpdatedDate")
                         .HasColumnType("datetime2");
 
-                    b.Property<string>("UserEmail")
+                    b.Property<string>("UserId")
                         .IsRequired()
-                        .HasColumnType("nvarchar(max)");
-
-                    b.Property<string>("UserName")
-                        .IsRequired()
-                        .HasColumnType("nvarchar(max)");
+                        .HasColumnType("nvarchar(450)");
 
                     b.HasKey("Id");
 
-                    b.ToTable("Users");
+                    b.HasIndex("UserId");
+
+                    b.ToTable("SoundEffectLibraries");
                 });
 
-            modelBuilder.Entity("Musicfile", b =>
+            modelBuilder.Entity("SoundBoard.Models.SoundEffectTag", b =>
                 {
-                    b.HasOne("Phase", "phase")
+                    b.Property<int>("SoundEffectId")
+                        .HasColumnType("int");
+
+                    b.Property<int>("TagId")
+                        .HasColumnType("int");
+
+                    b.Property<DateTime>("CreationDate")
+                        .HasColumnType("datetime2");
+
+                    b.Property<bool>("IsDeleted")
+                        .HasColumnType("bit");
+
+                    b.Property<DateTime>("UpdatedDate")
+                        .HasColumnType("datetime2");
+
+                    b.HasKey("SoundEffectId", "TagId");
+
+                    b.HasIndex("TagId");
+
+                    b.ToTable("SoundEffectTags");
+                });
+
+            modelBuilder.Entity("SoundBoard.Models.User", b =>
+                {
+                    b.Property<string>("Id")
+                        .HasColumnType("nvarchar(450)");
+
+                    b.Property<int>("AccessFailedCount")
+                        .HasColumnType("int");
+
+                    b.Property<string>("ConcurrencyStamp")
+                        .IsConcurrencyToken()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("Email")
+                        .HasMaxLength(256)
+                        .HasColumnType("nvarchar(256)");
+
+                    b.Property<bool>("EmailConfirmed")
+                        .HasColumnType("bit");
+
+                    b.Property<string>("FirstName")
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("LastName")
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<bool>("LockoutEnabled")
+                        .HasColumnType("bit");
+
+                    b.Property<DateTimeOffset?>("LockoutEnd")
+                        .HasColumnType("datetimeoffset");
+
+                    b.Property<string>("NormalizedEmail")
+                        .HasMaxLength(256)
+                        .HasColumnType("nvarchar(256)");
+
+                    b.Property<string>("NormalizedUserName")
+                        .HasMaxLength(256)
+                        .HasColumnType("nvarchar(256)");
+
+                    b.Property<string>("PasswordHash")
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("PhoneNumber")
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<bool>("PhoneNumberConfirmed")
+                        .HasColumnType("bit");
+
+                    b.Property<string>("SecurityStamp")
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<bool>("TwoFactorEnabled")
+                        .HasColumnType("bit");
+
+                    b.Property<string>("UserName")
+                        .HasMaxLength(256)
+                        .HasColumnType("nvarchar(256)");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("NormalizedEmail")
+                        .HasDatabaseName("EmailIndex");
+
+                    b.HasIndex("NormalizedUserName")
+                        .IsUnique()
+                        .HasDatabaseName("UserNameIndex")
+                        .HasFilter("[NormalizedUserName] IS NOT NULL");
+
+                    b.ToTable("AspNetUsers", (string)null);
+                });
+
+            modelBuilder.Entity("SoundBoard.Models.UserSettings", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<DateTime>("CreationDate")
+                        .HasColumnType("datetime2");
+
+                    b.Property<bool>("IsDeleted")
+                        .HasColumnType("bit");
+
+                    b.Property<string>("SettingKey")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("SettingValue")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<DateTime>("UpdatedDate")
+                        .HasColumnType("datetime2");
+
+                    b.Property<string>("UserId")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(450)");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("UserId")
+                        .IsUnique();
+
+                    b.ToTable("UserSettings");
+                });
+
+            modelBuilder.Entity("SoundBoard.Models.UserTag", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<string>("Color")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<DateTime>("CreationDate")
+                        .HasColumnType("datetime2");
+
+                    b.Property<bool>("IsDeleted")
+                        .HasColumnType("bit");
+
+                    b.Property<string>("Name")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<DateTime>("UpdatedDate")
+                        .HasColumnType("datetime2");
+
+                    b.Property<string>("UserId")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(450)");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("UserId");
+
+                    b.ToTable("UserTags");
+                });
+
+            modelBuilder.Entity("SoundBoard.Models.keyBinding.KeyBoardMapping", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<DateTime>("CreationDate")
+                        .HasColumnType("datetime2");
+
+                    b.Property<bool>("IsDeleted")
+                        .HasColumnType("bit");
+
+                    b.Property<string>("KeyCode")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<int?>("MusicId")
+                        .HasColumnType("int");
+
+                    b.Property<int?>("SoundEffectId")
+                        .HasColumnType("int");
+
+                    b.Property<DateTime>("UpdatedDate")
+                        .HasColumnType("datetime2");
+
+                    b.Property<string>("UserId")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(450)");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("MusicId");
+
+                    b.HasIndex("SoundEffectId");
+
+                    b.HasIndex("UserId");
+
+                    b.ToTable("KeyBoardMappings");
+                });
+
+            modelBuilder.Entity("Microsoft.AspNetCore.Identity.IdentityRoleClaim<string>", b =>
+                {
+                    b.HasOne("Microsoft.AspNetCore.Identity.IdentityRole", null)
                         .WithMany()
-                        .HasForeignKey("PhaseId")
+                        .HasForeignKey("RoleId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+                });
+
+            modelBuilder.Entity("Microsoft.AspNetCore.Identity.IdentityUserClaim<string>", b =>
+                {
+                    b.HasOne("SoundBoard.Models.User", null)
+                        .WithMany()
+                        .HasForeignKey("UserId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+                });
+
+            modelBuilder.Entity("Microsoft.AspNetCore.Identity.IdentityUserLogin<string>", b =>
+                {
+                    b.HasOne("SoundBoard.Models.User", null)
+                        .WithMany()
+                        .HasForeignKey("UserId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+                });
+
+            modelBuilder.Entity("Microsoft.AspNetCore.Identity.IdentityUserRole<string>", b =>
+                {
+                    b.HasOne("Microsoft.AspNetCore.Identity.IdentityRole", null)
+                        .WithMany()
+                        .HasForeignKey("RoleId")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
 
-                    b.HasOne("SoundFiletype", "soundFiletype")
+                    b.HasOne("SoundBoard.Models.User", null)
                         .WithMany()
-                        .HasForeignKey("SoundFiletypeId")
+                        .HasForeignKey("UserId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+                });
+
+            modelBuilder.Entity("Microsoft.AspNetCore.Identity.IdentityUserToken<string>", b =>
+                {
+                    b.HasOne("SoundBoard.Models.User", null)
+                        .WithMany()
+                        .HasForeignKey("UserId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+                });
+
+            modelBuilder.Entity("SoundBoard.Models.Favorite.FavoriteMusic", b =>
+                {
+                    b.HasOne("SoundBoard.Models.Music", "Music")
+                        .WithMany()
+                        .HasForeignKey("MusicId")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+
+                    b.HasOne("SoundBoard.Models.User", "User")
+                        .WithMany("FavoriteMusics")
+                        .HasForeignKey("UserId")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
 
-                    b.HasOne("SoundLibrary", null)
-                        .WithMany("musicfiles")
-                        .HasForeignKey("SoundLibraryId");
+                    b.Navigation("Music");
 
-                    b.Navigation("phase");
-
-                    b.Navigation("soundFiletype");
+                    b.Navigation("User");
                 });
 
-            modelBuilder.Entity("SoundFile", b =>
+            modelBuilder.Entity("SoundBoard.Models.Favorite.FavoriteSoundEffect", b =>
                 {
-                    b.HasOne("SoundFiletype", "soundFiletype")
+                    b.HasOne("SoundBoard.Models.SoundEffect", "SoundEffect")
                         .WithMany()
-                        .HasForeignKey("SoundFiletypeId")
+                        .HasForeignKey("SoundEffectId")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
 
-                    b.HasOne("SoundLibrary", null)
-                        .WithMany("soundFiles")
-                        .HasForeignKey("SoundLibraryId");
+                    b.HasOne("SoundBoard.Models.User", "User")
+                        .WithMany("FavoriteSoundEffects")
+                        .HasForeignKey("UserId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
 
-                    b.Navigation("soundFiletype");
+                    b.Navigation("SoundEffect");
+
+                    b.Navigation("User");
                 });
 
-            modelBuilder.Entity("SoundLibrary", b =>
+            modelBuilder.Entity("SoundBoard.Models.MidiBinding.MidiMapping", b =>
                 {
-                    b.HasOne("User", "User")
-                        .WithMany("SoundLibraries")
-                        .HasForeignKey("Id")
+                    b.HasOne("SoundBoard.Models.Music", "Music")
+                        .WithMany()
+                        .HasForeignKey("MusicId");
+
+                    b.HasOne("SoundBoard.Models.SoundEffect", "SoundEffect")
+                        .WithMany()
+                        .HasForeignKey("SoundEffectId1");
+
+                    b.HasOne("SoundBoard.Models.User", "User")
+                        .WithMany("MidiMappings")
+                        .HasForeignKey("UserId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("Music");
+
+                    b.Navigation("SoundEffect");
+
+                    b.Navigation("User");
+                });
+
+            modelBuilder.Entity("SoundBoard.Models.Music", b =>
+                {
+                    b.HasOne("SoundBoard.Models.MusicLibrairies", "MusicLibrairies")
+                        .WithMany("Musics")
+                        .HasForeignKey("MusicLibrairiesId")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+
+                    b.Navigation("MusicLibrairies");
+                });
+
+            modelBuilder.Entity("SoundBoard.Models.MusicCycleItem", b =>
+                {
+                    b.HasOne("SoundBoard.Models.MusicCycles", "MusicCycle")
+                        .WithMany("Items")
+                        .HasForeignKey("MusicCycleId")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+
+                    b.HasOne("SoundBoard.Models.Music", "Music")
+                        .WithMany()
+                        .HasForeignKey("MusicId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("Music");
+
+                    b.Navigation("MusicCycle");
+                });
+
+            modelBuilder.Entity("SoundBoard.Models.MusicCycleTransition", b =>
+                {
+                    b.HasOne("SoundBoard.Models.MusicCycles", "NextCycles")
+                        .WithMany("TransitionTo")
+                        .HasForeignKey("NextCyclesId")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+
+                    b.HasOne("SoundBoard.Models.MusicCycles", "PreviousCycles")
+                        .WithMany("TransitionFrom")
+                        .HasForeignKey("PreviousCyclesId")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+
+                    b.Navigation("NextCycles");
+
+                    b.Navigation("PreviousCycles");
+                });
+
+            modelBuilder.Entity("SoundBoard.Models.MusicCycles", b =>
+                {
+                    b.HasOne("SoundBoard.Models.SessionGame", null)
+                        .WithMany("Cycles")
+                        .HasForeignKey("SessionGameId");
+
+                    b.HasOne("SoundBoard.Models.User", "User")
+                        .WithMany()
+                        .HasForeignKey("UserId")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
 
                     b.Navigation("User");
                 });
 
-            modelBuilder.Entity("SoundLibrary", b =>
+            modelBuilder.Entity("SoundBoard.Models.MusicLibrairies", b =>
                 {
-                    b.Navigation("musicfiles");
+                    b.HasOne("SoundBoard.Models.User", "User")
+                        .WithMany("MusicLibrairies")
+                        .HasForeignKey("UserId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
 
-                    b.Navigation("soundFiles");
+                    b.Navigation("User");
                 });
 
-            modelBuilder.Entity("User", b =>
+            modelBuilder.Entity("SoundBoard.Models.MusicTag", b =>
                 {
-                    b.Navigation("SoundLibraries");
+                    b.HasOne("SoundBoard.Models.Music", "Music")
+                        .WithMany("MusicTags")
+                        .HasForeignKey("MusicId")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+
+                    b.HasOne("SoundBoard.Models.UserTag", "UserTag")
+                        .WithMany("MusicTags")
+                        .HasForeignKey("TagId")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+
+                    b.Navigation("Music");
+
+                    b.Navigation("UserTag");
+                });
+
+            modelBuilder.Entity("SoundBoard.Models.Playlist", b =>
+                {
+                    b.HasOne("SoundBoard.Models.User", "User")
+                        .WithMany("Playlists")
+                        .HasForeignKey("UserId")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+
+                    b.Navigation("User");
+                });
+
+            modelBuilder.Entity("SoundBoard.Models.PlaylistItem", b =>
+                {
+                    b.HasOne("SoundBoard.Models.Music", "Music")
+                        .WithMany()
+                        .HasForeignKey("MusicId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.HasOne("SoundBoard.Models.Playlist", "Playlist")
+                        .WithMany("Items")
+                        .HasForeignKey("PlaylistId")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+
+                    b.HasOne("SoundBoard.Models.SoundEffect", "SoundEffect")
+                        .WithMany()
+                        .HasForeignKey("SoundEffectId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("Music");
+
+                    b.Navigation("Playlist");
+
+                    b.Navigation("SoundEffect");
+                });
+
+            modelBuilder.Entity("SoundBoard.Models.SessionGame", b =>
+                {
+                    b.HasOne("SoundBoard.Models.User", "User")
+                        .WithMany("SessionGames")
+                        .HasForeignKey("UserId")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+
+                    b.Navigation("User");
+                });
+
+            modelBuilder.Entity("SoundBoard.Models.SoundEffect", b =>
+                {
+                    b.HasOne("SoundBoard.Models.SoundEffectLibrary", "SoundEffectLibrary")
+                        .WithMany("SoundEffects")
+                        .HasForeignKey("SoundEffectLibraryId")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+
+                    b.Navigation("SoundEffectLibrary");
+                });
+
+            modelBuilder.Entity("SoundBoard.Models.SoundEffectLibrary", b =>
+                {
+                    b.HasOne("SoundBoard.Models.User", "User")
+                        .WithMany("SoundEffectLibraries")
+                        .HasForeignKey("UserId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("User");
+                });
+
+            modelBuilder.Entity("SoundBoard.Models.SoundEffectTag", b =>
+                {
+                    b.HasOne("SoundBoard.Models.SoundEffect", "SoundEffect")
+                        .WithMany("SoundEffectTags")
+                        .HasForeignKey("SoundEffectId")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+
+                    b.HasOne("SoundBoard.Models.UserTag", "Tag")
+                        .WithMany()
+                        .HasForeignKey("TagId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("SoundEffect");
+
+                    b.Navigation("Tag");
+                });
+
+            modelBuilder.Entity("SoundBoard.Models.UserSettings", b =>
+                {
+                    b.HasOne("SoundBoard.Models.User", "User")
+                        .WithOne("UserSettings")
+                        .HasForeignKey("SoundBoard.Models.UserSettings", "UserId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("User");
+                });
+
+            modelBuilder.Entity("SoundBoard.Models.UserTag", b =>
+                {
+                    b.HasOne("SoundBoard.Models.User", "User")
+                        .WithMany("UserTags")
+                        .HasForeignKey("UserId")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+
+                    b.Navigation("User");
+                });
+
+            modelBuilder.Entity("SoundBoard.Models.keyBinding.KeyBoardMapping", b =>
+                {
+                    b.HasOne("SoundBoard.Models.Music", "Music")
+                        .WithMany()
+                        .HasForeignKey("MusicId");
+
+                    b.HasOne("SoundBoard.Models.SoundEffect", "SoundEffect")
+                        .WithMany()
+                        .HasForeignKey("SoundEffectId");
+
+                    b.HasOne("SoundBoard.Models.User", "User")
+                        .WithMany("KeyBoardMappings")
+                        .HasForeignKey("UserId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("Music");
+
+                    b.Navigation("SoundEffect");
+
+                    b.Navigation("User");
+                });
+
+            modelBuilder.Entity("SoundBoard.Models.Music", b =>
+                {
+                    b.Navigation("MusicTags");
+                });
+
+            modelBuilder.Entity("SoundBoard.Models.MusicCycles", b =>
+                {
+                    b.Navigation("Items");
+
+                    b.Navigation("TransitionFrom");
+
+                    b.Navigation("TransitionTo");
+                });
+
+            modelBuilder.Entity("SoundBoard.Models.MusicLibrairies", b =>
+                {
+                    b.Navigation("Musics");
+                });
+
+            modelBuilder.Entity("SoundBoard.Models.Playlist", b =>
+                {
+                    b.Navigation("Items");
+                });
+
+            modelBuilder.Entity("SoundBoard.Models.SessionGame", b =>
+                {
+                    b.Navigation("Cycles");
+                });
+
+            modelBuilder.Entity("SoundBoard.Models.SoundEffect", b =>
+                {
+                    b.Navigation("SoundEffectTags");
+                });
+
+            modelBuilder.Entity("SoundBoard.Models.SoundEffectLibrary", b =>
+                {
+                    b.Navigation("SoundEffects");
+                });
+
+            modelBuilder.Entity("SoundBoard.Models.User", b =>
+                {
+                    b.Navigation("FavoriteMusics");
+
+                    b.Navigation("FavoriteSoundEffects");
+
+                    b.Navigation("KeyBoardMappings");
+
+                    b.Navigation("MidiMappings");
+
+                    b.Navigation("MusicLibrairies");
+
+                    b.Navigation("Playlists");
+
+                    b.Navigation("SessionGames");
+
+                    b.Navigation("SoundEffectLibraries");
+
+                    b.Navigation("UserSettings");
+
+                    b.Navigation("UserTags");
+                });
+
+            modelBuilder.Entity("SoundBoard.Models.UserTag", b =>
+                {
+                    b.Navigation("MusicTags");
                 });
 #pragma warning restore 612, 618
         }

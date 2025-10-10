@@ -9,7 +9,7 @@ namespace SoundBoard.Models.Favorite
     {
         public int SoundEffectId { get; set; }
         public SoundEffect? SoundEffect { get; set; }
-        public int UserId { get; set; }
+        public string UserId { get; set; } = string.Empty;
         public User? User { get; set; }
     }
 }

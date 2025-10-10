@@ -2,6 +2,7 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
+using SoundBoard.BussinessObject.DataType;
 using SoundBoard.Dto.Auth;
 using SoundBoard.Models.Datatype;
 

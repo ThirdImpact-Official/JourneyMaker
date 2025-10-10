@@ -5,7 +5,7 @@ using System.Threading.Tasks;
 
 namespace SoundBoard.Models
 {
-    public class SoundEffectTag
+    public class SoundEffectTag: BaseEntity
     {
         public int SoundEffectId { get; set; }
         public SoundEffect? SoundEffect { get; set; }

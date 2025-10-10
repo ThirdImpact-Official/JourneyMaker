@@ -1,5 +1,7 @@
 ﻿using System.Linq.Expressions;
 using Microsoft.EntityFrameworkCore;
+using SoundBoard.BussinessObject.DataType;
+using SoundBoard.Data.Extensions;
 using SoundBoard.Repository.Interface;
 
 namespace SoundBoard.Repository
@@ -64,12 +66,13 @@ namespace SoundBoard.Repository
             return await query.ToListAsync();
         }
 
-        public async Task<IEnumerable<T>> GetAllByPagination(int page, int pageSize)
+        public async Task<PaginationResponse<T>> GetAllByPagination(int page, int pageSize)
         {
-            return await _context.Set<T>().Skip((page - 1) * pageSize).Take(pageSize).ToListAsync();
+            return await _context.Set<T>()
+                .ToPaginatedListAsync(page,pageSize);
         }
 
-        public async Task<IEnumerable<T>> GetAllByPagination(
+        public async Task<PaginationResponse<T>> GetAllByPagination(
             int page,
             int pageSize,
             Expression<Func<T, bool>> predicate
@@ -80,7 +83,7 @@ namespace SoundBoard.Repository
             {
                 query = query.Where(predicate);
             }
-            return await query.Skip((page - 1) * pageSize).Take(pageSize).ToListAsync();
+            return await query.ToPaginatedListAsync(page,pageSize);
         }
 
         public async Task<T> GetById(int id)

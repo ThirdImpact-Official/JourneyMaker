@@ -9,6 +9,8 @@ using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Storage;
 using SoundBoard.Repository.Cycle;
 using SoundBoard.Repository.Favorite;
+using SoundBoard.Repository.Session;
+using SoundBoard.Repository.Tag;
 
 namespace SoundBoard.Data
 {
@@ -16,63 +18,129 @@ namespace SoundBoard.Data
     {
         private readonly DataContext _dataContext;
         private IDbContextTransaction? transaction;
-        #region Favorite
+
+        #region FAVORITE
         private readonly IFavoriteMusicRepository? favoriteMusicRepository;
         private readonly IFavoriteSoundEffectRepository? favoriteSoundEffectRepository;
         #endregion
 
-        #region Music
+        #region MUSIC
         private readonly IMusicLibraryRepository? musicLibraryRepository;
         private readonly IMusicRepository? musicRepository;
         #endregion
 
-        #region SoundEffect
+        #region SOUNDEFFECT
         private readonly ISoundEffectLibraryRepository? soundEffectLibraryRepository;
         private readonly ISoundEffectRepository? soundEffectRepository;
         #endregion
 
-        #region Tag
+        #region TAG
 
         private readonly ITagRepository? tagRepository;
+        private readonly IMusicTagRepository? musicTagRepository;
+        private readonly ISoundTagRepository? soundTagRepository;
         #endregion
 
-        #region Cycle
+        #region CYCLE
         private readonly IMusicCycleRepository? musicCycleRepository;
         private readonly IMusicCycleTransitionRepository? musicCycleTransitionRepository;
         private readonly IMusicCycleItemRepository? musicCycleItemRepository;
         #endregion
 
+        #region PLAYLIST
+        private readonly IPlaylistItemRepository? playlistItemRepository;
+        private readonly IPlaylistRepository? playlistRepository;
+        #endregion
+
+        #region SESSIONGAME
+        private readonly ISessionRepository? sessionRepository;
+        #endregion
+        
+        #region USERSETTING
+        private readonly IUserSettingsRepository? userSettingsRepository;
+        #endregion
         public UnitOfWork(DataContext dataContext)
         {
             _dataContext = dataContext;
         }
-
+        /// <summary>
+        /// Allow to perform action Favorite music 
+        /// </summary>
         public IFavoriteMusicRepository FavoriteMusicRepository =>
             favoriteMusicRepository ?? new FavoriteMusicRepository(_dataContext);
+        /// <summary>
+        /// Allow to perform action Favorite Sound
+        /// </summary>
         public IFavoriteSoundEffectRepository FavoriteSoundEffectRepository =>
             favoriteSoundEffectRepository ?? new FavoriteSoundEffectRepository(_dataContext);
-
+        /// <summary>
+        /// Allow to perform action Musiclibrary 
+        /// </summary>
         public IMusicLibraryRepository MusicLibraryRepository =>
             musicLibraryRepository ?? new MusicLibraryRepository(_dataContext);
+        /// <summary>
+        /// Music Repository
+        /// </summary>
         public IMusicRepository MusicRepository =>
             musicRepository ?? new MusicRepository(_dataContext);
-
+        /// <summary>
+        /// Allow to perform action Soud Effect Library 
+        /// </summary>
         public ISoundEffectLibraryRepository SoundEffectLibraryRepository =>
             soundEffectLibraryRepository ?? new SoundEffectLibraryRepository(_dataContext);
+        /// <summary>
+        /// Allow to perform action Sound effect Repository
+        /// </summary>
         public ISoundEffectRepository SoundEffectRepository =>
             soundEffectRepository ?? new SoundEffectRepository(_dataContext);
-
+        /// <summary>
+        /// Allow to perform action userTag Repository 
+        /// </summary>
         public ITagRepository TagRepository => tagRepository ?? new TagRepository(_dataContext);
-
+       
+        /// <summary>
+        /// Allow to perform action Music Cycles 
+        /// </summary>
         public IMusicCycleRepository MusicCycleRepository =>
             musicCycleRepository ?? new MusicCycleRepository(_dataContext);
+       
+        /// <summary>
+        /// Allow to perform action Music Cycle repository 
+        /// </summary>
         public IMusicCycleTransitionRepository MusicCycleTransitionRepository =>
             musicCycleTransitionRepository ?? new MusicCycleTransitionRepository(_dataContext);
+        
+        /// <summary>
+        /// Allow to perform action Music Cycle repository
+        /// </summary>
         public IMusicCycleItemRepository MusicCycleItemRepository =>
             musicCycleItemRepository ?? new MusicCycleItemRepository(_dataContext);
+        
+        /// <summary>
+        /// Allow to perform action playlist repository
+        /// </summary>
+        public IPlaylistRepository PlaylistRepository => 
+            playlistRepository ?? new PlaylistRepository(_dataContext);
+        
+        /// <summary>
+        /// Allow to perform action playlist item repository
+        /// </summary>
+        public IPlaylistItemRepository PlaylistItemRepository => 
+            playlistItemRepository ?? new PlaylistItemRepository(_dataContext);
+        
+        /// <summary>
+        /// Allow to perform action SessionGame
+        /// </summary>
+        public ISessionRepository SessionRepository =>
+            SessionRepository ?? new SessionRepository(_dataContext);
 
         /// <summary>
-        /// Begin a transaction
+        /// Allow to perform action usersettings
+        /// </summary>
+        public IUserSettingsRepository UserSettingsRepository => 
+            userSettingsRepository ?? new UserSettingsRepository(_dataContext);
+        /// <summary>
+        /// Allow to Begin a transaction
         /// </summary>
         /// <returns></returns>
         /// <exception cref="NotImplementedException"></exception>
@@ -89,7 +157,7 @@ namespace SoundBoard.Data
         }
 
         /// <summary>
-        /// Commit a transaction
+        ///  Allow to Commit a transaction
         /// </summary>
         /// <returns></returns>
         /// <exception cref="NotImplementedException"></exception>
@@ -106,7 +174,7 @@ namespace SoundBoard.Data
         }
 
         /// <summary>
-        /// dispose of the unit of work
+        /// Allow to dispose of the unit of work
         /// </summary>
         /// <exception cref="NotImplementedException"></exception>
         public void Dispose()
@@ -116,7 +184,10 @@ namespace SoundBoard.Data
         }
 
         private bool _disposed = false;
-
+        /// <summary>
+        /// 
+        /// </summary>
+        /// <param name="disposing"></param>
         public virtual void Dispose(bool disposing)
         {
             if (!_disposed)

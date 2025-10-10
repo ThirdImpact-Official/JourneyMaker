@@ -8,7 +8,7 @@ namespace SoundBoard.Models.MidiBinding
     public class MidiMapping
     {
         public int Id { get; set; }
-        public int UserId { get; set; }
+        public string UserId { get; set; } = string.Empty;
         public User? User { get; set; }
         public string MidiControlId { get; set; } = string.Empty;
         public int? MidiNoteStart { get; set; }

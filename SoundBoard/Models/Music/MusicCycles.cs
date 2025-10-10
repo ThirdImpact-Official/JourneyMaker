@@ -10,7 +10,7 @@ namespace SoundBoard.Models
         public int Id { get; set; }
         public string Name { get; set; } = string.Empty;
         public bool AutoPlay { get; set; }
-        public int UserId { get; set; }
+        public string UserId { get; set; } = string.Empty;
         public User? User { get; set; }
         public ICollection<MusicCycleItem>? Items { get; set; }
         public ICollection<MusicCycleTransition>? TransitionFrom { get; set; }

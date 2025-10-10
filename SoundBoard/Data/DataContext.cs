@@ -32,7 +32,8 @@ public class DataContext : IdentityDbContext<User>
 
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {
-
+        base.OnModelCreating(modelBuilder);
+        
         // User tags 
         _ = modelBuilder.Entity<UserTag>().HasKey(x => x.Id);
 
@@ -60,9 +61,11 @@ public class DataContext : IdentityDbContext<User>
             .WithMany(sd => sd.MusicTags)
             .HasForeignKey(sd => sd.TagId)
             .OnDelete(DeleteBehavior.Restrict);
+        
         // Music
         _ = modelBuilder.Entity<Music>().HasKey(x => x.Id);
 
+        
         // Music Librairies
         _ = modelBuilder.Entity<MusicLibrairies>().HasKey(x => x.Id);
 
@@ -72,11 +75,13 @@ public class DataContext : IdentityDbContext<User>
             .WithMany(x => x.Musics)
             .HasForeignKey(x => x.MusicLibrairiesId)
             .OnDelete(DeleteBehavior.Restrict);
+        
         // Music Cycles
 
         _ = modelBuilder.Entity<MusicCycles>().HasKey(x => x.Id);
 
         _ = modelBuilder.Entity<MusicCycleItem>().HasKey(x => x.Id);
+        
         // Cyclesitem to cycles
         _ = modelBuilder
             .Entity<MusicCycleItem>()
@@ -86,6 +91,7 @@ public class DataContext : IdentityDbContext<User>
             .OnDelete(DeleteBehavior.Restrict);
 
         _ = modelBuilder.Entity<MusicCycleTransition>().HasKey(x => x.Id);
+        
         //transition to cycles
         _ = modelBuilder
             .Entity<MusicCycleTransition>()
@@ -101,8 +107,10 @@ public class DataContext : IdentityDbContext<User>
             .WithMany(x => x.TransitionFrom)
             .HasForeignKey(x => x.PreviousCyclesId)
             .OnDelete(DeleteBehavior.Restrict);
+       
         //playlist to user
         _ = modelBuilder.Entity<Playlist>().HasKey(x => x.Id);
+       
         _ = modelBuilder
             .Entity<Playlist>()
             .HasOne(x => x.User)
@@ -111,6 +119,13 @@ public class DataContext : IdentityDbContext<User>
             .OnDelete(DeleteBehavior.Restrict);
 
         _ = modelBuilder.Entity<PlaylistItem>().HasKey(x => x.Id);
+        
+        
+        _ = modelBuilder.Entity<PlaylistItem>()
+            .HasIndex(x => x.PlaylistId);
+        
+        _ = modelBuilder.Entity<PlaylistItem>()
+            .HasIndex(sd => sd.MusicId);
         //playlistitem to playlist
         _ = modelBuilder
             .Entity<PlaylistItem>()
@@ -118,8 +133,13 @@ public class DataContext : IdentityDbContext<User>
             .WithMany(x => x.Items)
             .HasForeignKey(x => x.PlaylistId)
             .OnDelete(DeleteBehavior.Restrict);
+        
         // Soundeffect--------------
-        _ = modelBuilder.Entity<SoundEffectLibrary>().HasKey(x => x.Id);
+        _ = modelBuilder.Entity<SoundEffectLibrary>()
+            .HasKey(x => x.Id);
+
+        _ = modelBuilder.Entity<SoundEffectLibrary>()
+            .HasIndex(x => x.UserId);
 
         _ = modelBuilder.Entity<SoundEffect>().HasKey(x => x.Id);
 
@@ -131,7 +151,8 @@ public class DataContext : IdentityDbContext<User>
             .OnDelete(DeleteBehavior.Restrict);
         
         // SoundEffect tag
-        _ = modelBuilder.Entity<SoundEffectTag>().HasKey(x => new { x.SoundEffectId, x.TagId });
+        _ = modelBuilder.Entity<SoundEffectTag>()
+            .HasKey(x => new { x.SoundEffectId, x.TagId });
 
         _ = modelBuilder
             .Entity<SoundEffectTag>()
@@ -139,8 +160,16 @@ public class DataContext : IdentityDbContext<User>
             .WithMany(x => x.SoundEffectTags)
             .HasForeignKey(x => x.SoundEffectId)
             .OnDelete(DeleteBehavior.Restrict);
+       
+        _ = modelBuilder 
+            .Entity<SoundEffect>()
+            .HasIndex(sd => sd.SoundEffectLibraryId);
+
+        _ = modelBuilder
+            .Entity<SoundEffect>()
+            .HasIndex(sd => sd.SoundEffectLibraryId);
         
-        // keyboard Binding
+            // keyboard Binding
         _ = modelBuilder.Entity<KeyBoardMapping>().HasKey(x => x.Id);
         
         _ = modelBuilder
@@ -168,7 +197,11 @@ public class DataContext : IdentityDbContext<User>
         _ = modelBuilder
             .Entity<FavoriteSoundEffect>()
             .HasKey(x => new { x.SoundEffectId, x.UserId });
-        
+
+        _ = modelBuilder
+            .Entity<FavoriteMusic>()
+            .HasIndex(sd => sd.UserId);
+
         // Favoris SoundEffect
         _ = modelBuilder
             .Entity<FavoriteMusic>()
@@ -177,16 +210,32 @@ public class DataContext : IdentityDbContext<User>
             .HasForeignKey(sd => sd.MusicId)
             .OnDelete(DeleteBehavior.Restrict);
 
-        _ = modelBuilder.Entity<SessionGame>().HasKey(x => x.Id);
+        _ = modelBuilder.Entity<FavoriteMusic>()
+            .HasIndex(sd => sd.UserId);
+
 
         // Session Game 
+        _ = modelBuilder.Entity<SessionGame>().HasKey(x => x.Id);
+       
         _ = modelBuilder
             .Entity<SessionGame>()
             .HasOne(sd => sd.User)
             .WithMany(sd => sd.SessionGames)
             .HasForeignKey(sd => sd.UserId)
             .OnDelete(DeleteBehavior.Restrict);
+        
+        //UserSettings 
+        _ = modelBuilder.Entity<UserSettings>()
+            .HasKey(sd => sd.Id);
 
-        base.OnModelCreating(modelBuilder);
+        _ = modelBuilder.Entity<UserSettings>()
+            .HasOne(edf => edf.User)
+            .WithOne(sd => sd.UserSettings)
+            .HasForeignKey<UserSettings>(ed => ed.UserId)
+            .OnDelete(DeleteBehavior.Cascade);
+
+        _ = modelBuilder.Entity<UserSettings>()
+            .HasIndex(ze => ze.UserId)
+            .IsUnique();
     }
 }

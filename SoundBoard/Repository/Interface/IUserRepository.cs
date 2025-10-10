@@ -2,7 +2,5 @@
 
 namespace SoundBoard.Repository.Interface
 {
-    public interface IUserRepository : IRepository<User>
-    { 
-    }
+  
 }

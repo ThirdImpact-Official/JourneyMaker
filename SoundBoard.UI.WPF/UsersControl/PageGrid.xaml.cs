@@ -158,8 +158,8 @@ namespace SoundBoard.UI.WPF.UsersControl
                                     soundRow["GridId"] = grid.Names;
                                     soundRow["Row"] = row;
                                     soundRow["Col"] = col;
-                                    soundRow["soundsUri"] = soundItem.SoundViewModel.SoundUri;
-                                    soundRow["Name"] = System.IO.Path.GetFileName(soundItem.SoundViewModel.SoundUri);
+                                    soundRow["soundsUri"] = soundItem.SoundViewModel.FileName;
+                                    soundRow["Name"] = System.IO.Path.GetFileName(soundItem.SoundViewModel.FileName);
 
                                     SoundsTable.Rows.Add(soundRow);
                                 }

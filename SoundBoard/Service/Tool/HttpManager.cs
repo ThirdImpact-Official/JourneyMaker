@@ -77,10 +77,10 @@ namespace SoundBoard.Service.Tool
         {
             return serviceResponse.Error switch
             {
-                Errortype.Good => new OkObjectResult(serviceResponse),
-                Errortype.Bad => new BadRequestObjectResult(serviceResponse),
-                Errortype.Null => new NotFoundObjectResult(serviceResponse),
-                Errortype.Other => new BadRequestObjectResult(serviceResponse),
+                ErrorType.Good => new OkObjectResult(serviceResponse),
+                ErrorType.Bad => new BadRequestObjectResult(serviceResponse),
+                ErrorType.Null => new NotFoundObjectResult(serviceResponse),
+                ErrorType.Other => new BadRequestObjectResult(serviceResponse),
                 _ => new BadRequestObjectResult(serviceResponse),
             };
         }
@@ -95,7 +95,7 @@ namespace SoundBoard.Service.Tool
             PaginationResponse<T> serviceResponse) 
             where T : class
         {
-            return serviceResponse.Errortype switch
+            return serviceResponse.ErrorType switch
             {
                 ErrorType.Good => new OkObjectResult(serviceResponse),
                 ErrorType.Bad => new BadRequestObjectResult(serviceResponse),

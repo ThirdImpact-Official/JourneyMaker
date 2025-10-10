@@ -1,4 +1,4 @@
-namespace SoundBoard.Models;
+namespace SoundBoard.BussinessObject.DataType;
 
 public enum ErrorType
 {

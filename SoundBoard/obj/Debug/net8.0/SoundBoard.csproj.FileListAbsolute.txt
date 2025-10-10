@@ -196,10 +196,10 @@ C:\Users\quentin\JourneyMaker\SoundBoard\obj\Debug\net8.0\staticwebassets.build.
 C:\Users\quentin\JourneyMaker\SoundBoard\obj\Debug\net8.0\staticwebassets.build.json.cache
 C:\Users\quentin\JourneyMaker\SoundBoard\obj\Debug\net8.0\staticwebassets.development.json
 C:\Users\quentin\JourneyMaker\SoundBoard\obj\Debug\net8.0\staticwebassets.build.endpoints.json
-C:\Users\quentin\JourneyMaker\SoundBoard\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
 C:\Users\quentin\JourneyMaker\SoundBoard\obj\Debug\net8.0\SoundBoard.csproj.Up2Date
 C:\Users\quentin\JourneyMaker\SoundBoard\obj\Debug\net8.0\SoundBoard.dll
 C:\Users\quentin\JourneyMaker\SoundBoard\obj\Debug\net8.0\refint\SoundBoard.dll
 C:\Users\quentin\JourneyMaker\SoundBoard\obj\Debug\net8.0\SoundBoard.pdb
 C:\Users\quentin\JourneyMaker\SoundBoard\obj\Debug\net8.0\SoundBoard.genruntimeconfig.cache
 C:\Users\quentin\JourneyMaker\SoundBoard\obj\Debug\net8.0\ref\SoundBoard.dll
+C:\Users\quentin\JourneyMaker\SoundBoard\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt

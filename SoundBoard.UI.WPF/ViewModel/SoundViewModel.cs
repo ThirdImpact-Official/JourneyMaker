@@ -116,7 +116,7 @@ namespace SoundBoard.UI.WPF.ViewModel
         /// <summary>
         /// Constructor
         /// </summary>
-        public SoundViewModel()
+        public SoundViewModel(string fileName)
         {
             Tags = new ObservableCollection<string>();
 
@@ -130,7 +130,10 @@ namespace SoundBoard.UI.WPF.ViewModel
                 canExecute: _ => Id > 0
             );
         }
-
+        public SoundViewModel()
+        {
+            
+        }
         /// <summary>
         /// Constructor avec initialisation
         /// </summary>

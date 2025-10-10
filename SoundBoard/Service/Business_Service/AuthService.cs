@@ -5,6 +5,7 @@ using System.Threading.Tasks;
 using Microsoft.AspNetCore.Http.HttpResults;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc;
+using SoundBoard.BussinessObject.DataType;
 using SoundBoard.Dto.Auth;
 using SoundBoard.Models.Datatype;
 
@@ -21,7 +22,10 @@ namespace SoundBoard.Service.Business_Service
         /// </summary>
         /// <param name="unitOfWork"></param>
         /// <param name="userManager"></param>
-        public AuthService(UnitOfWork unitOfWork, UserManager<User> userManager, SignInManager<User> signInManager, TokenService tokenService)
+        public AuthService(UnitOfWork unitOfWork, 
+            UserManager<User> userManager, 
+            SignInManager<User> signInManager, 
+            TokenService tokenService)
         {
             this.unitOfWork = unitOfWork;
             this._userManager = userManager;
@@ -43,7 +47,8 @@ namespace SoundBoard.Service.Business_Service
 
                 if (ExistUser != null)
                 {
-                    return BussinessManager.Failure<AuthResponse>(Errortype.Bad, "L'utilisateur existe deja");
+                    return (ServiceResponse<AuthResponse>)BussinessManager
+                        .Failure<AuthResponse>(ErrorType.Bad, "L'utilisateur existe deja");
                 }
                 User userEntity = new User()
                 {
@@ -59,11 +64,13 @@ namespace SoundBoard.Service.Business_Service
                 await _userManager.CreateAsync(userEntity, signInRequestDto.Password);
                 //enregistrement de l'utilisateur
 
-                return BussinessManager.Success(authResponse);
+                return (ServiceResponse<AuthResponse>)BussinessManager
+                       .Success(authResponse);
             }
-            catch (System.Exception ex)
+            catch (Exception ex)
             {
-                return BussinessManager.Failure<AuthResponse>(Errortype.Bad, ex.Message);
+                return (ServiceResponse<AuthResponse>)BussinessManager
+                        .Failure<AuthResponse>(ErrorType.Bad, ex.Message);
             }
         }
         /// <summary>
@@ -84,7 +91,8 @@ namespace SoundBoard.Service.Business_Service
 
                 if (!canSignUp)
                 {
-                    return BussinessManager.Failure<AuthResponse>(Errortype.Bad, "L'utilisateur ne peut pas se connecter");
+                    return (ServiceResponse<AuthResponse>)BussinessManager
+                        .Failure<AuthResponse>(ErrorType.Bad, "L'utilisateur ne peut pas se connecter");
                 }
 
                 //authentification
@@ -97,12 +105,13 @@ namespace SoundBoard.Service.Business_Service
                 authResponse.Success = true;
                 
 
-                return BussinessManager.Success(authResponse);
+                return (ServiceResponse<AuthResponse>)BussinessManager.Success(authResponse);
 
             }
             catch (System.Exception ex)
             {
-                return BussinessManager.Failure<AuthResponse>(Errortype.Bad, ex.Message);
+                return (ServiceResponse<AuthResponse>)BussinessManager
+                    .Failure<AuthResponse>(ErrorType.Bad, ex.Message);
             }
         }
         /// <summary>
@@ -111,13 +120,21 @@ namespace SoundBoard.Service.Business_Service
         /// <returns></returns>
         public async Task<ServiceResponse<AuthResponse>> Logout()
         {
+            AuthResponse response = new AuthResponse();
             try
             {
-                return BussinessManager.Success<AuthResponse>(new AuthResponse());
+                await _signInManager.SignOutAsync();
+                response.Message = "Deconnexion de votre ";
+                response.Success = true;
+                response.Errortype=ErrorType.Bad;
+                response.Token = "";
+                return (ServiceResponse<AuthResponse>)BussinessManager
+                    .Success<AuthResponse>(new AuthResponse());
             }
             catch (System.Exception ex)
             { 
-                return  BussinessManager.Failure<AuthResponse>(Errortype.Bad,ex.Message);
+                return  (ServiceResponse<AuthResponse>)BussinessManager
+                    .Failure<AuthResponse>(ErrorType.Bad, ex.Message);
             }
         }
 

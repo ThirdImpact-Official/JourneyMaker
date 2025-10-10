@@ -1,5 +1,6 @@
 ﻿using Microsoft.AspNetCore.Http.HttpResults;
 using Microsoft.AspNetCore.Mvc;
+using SoundBoard.BussinessObject.DataType;
 using SoundBoard.Dto.Auth;
 using SoundBoard.Dto.User;
 using SoundBoard.Models.Datatype;
@@ -11,12 +12,12 @@ namespace SoundBoard.Controllers
     [ApiController]
     public class UsersController : ControllerBase
     {
-        private readonly IUserRepository _userRepository;
+     
         private readonly IAuthService _authService;
-        public UsersController(IUserRepository repository,IAuthService authService)
+        public UsersController(IAuthService authService)
         {
             _authService = authService;
-            _userRepository = repository;
+           
         }
         /// <summary>
         /// Sign in method For Sign in a user
@@ -33,7 +34,7 @@ namespace SoundBoard.Controllers
             }
             catch (System.Exception ex)
             {
-                return BadRequest(new ServiceResponse<AuthResponse> { Success = false, Message = ex.Message,Error = Errortype.Bad});
+                return BadRequest(new ServiceResponse<AuthResponse> { Success = false, Message = ex.Message,Error = ErrorType.Bad});
             }
         }
         /// <summary>
@@ -51,7 +52,7 @@ namespace SoundBoard.Controllers
             }
             catch (Exception ex)
             {
-                return BadRequest(new ServiceResponse<AuthResponse> { Success = false, Message = ex.Message , Error = Errortype.Bad});
+                return BadRequest(new ServiceResponse<AuthResponse> { Success = false, Message = ex.Message , Error = ErrorType.Bad});
             }
         }
         /// <summary>

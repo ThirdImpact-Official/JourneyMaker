@@ -1,8 +1,153 @@
 [
   {
-    "ContainingType": "SoundBoard.Controllers.GenericController\u00604[[SoundBoard.Models.Music, SoundBoard, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.Dto.MusicFile.GetMusicFileDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.Dto.MusicFile.AddMusicFileDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.Dto.MusicFile.UpdateMusicFileDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "ContainingType": "SoundBoard.Controllers.MusicCycleItemController",
+    "Method": "AddMusicCycleItemByIdAsync",
+    "RelativePath": "api/MusicCycleItem",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "payload",
+        "Type": "SoundBoard.Dto.MusicItem.AddMusicCyclesItemDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SoundBoard.BussinessObject.DataType.ServiceResponse\u00601[[SoundBoard.Dto.MusicCycles.GetMusicCycleItemDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SoundBoard.Controllers.MusicCycleItemController",
+    "Method": "GetMusicCycleByIdAsync",
+    "RelativePath": "api/MusicCycleItem/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SoundBoard.BussinessObject.DataType.ServiceResponse\u00601[[SoundBoard.Dto.MusicCycles.GetMusicCycleItemDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SoundBoard.Controllers.MusicCycleItemController",
+    "Method": "UpdateMusicCycleItemByIdAsync",
+    "RelativePath": "api/MusicCycleItem/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "payload",
+        "Type": "SoundBoard.Dto.MusicItem.UpdateMusicCycleItemDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SoundBoard.BussinessObject.DataType.ServiceResponse\u00601[[SoundBoard.Dto.MusicCycles.GetMusicCycleItemDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SoundBoard.Controllers.MusicCycleItemController",
+    "Method": "DeleteMusicCycleItemByIdAsync",
+    "RelativePath": "api/MusicCycleItem/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SoundBoard.BussinessObject.DataType.ServiceResponse\u00601[[SoundBoard.Dto.MusicCycles.GetMusicCycleItemDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SoundBoard.Controllers.MusicCycleItemController",
+    "Method": "GetByCycle",
+    "RelativePath": "api/MusicCycleItem/cycle/{cycleId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "cycleId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "page",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "pageSize",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SoundBoard.BussinessObject.DataType.PaginationResponse\u00601[[SoundBoard.Dto.MusicCycles.GetMusicCycleItemDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SoundBoard.Controllers.GenericController\u00604[[SoundBoard.Models.MusicCycles, SoundBoard, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.Dto.MusicCycles.GetMusicCycleDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.Dto.MusicCycles.AddMusicCyclesDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.Dto.MusicCycles.UpdateMusicCyclesDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
     "Method": "GetById",
-    "RelativePath": "api/MusicFile/{id}",
+    "RelativePath": "api/MusicCycles/{Id}",
     "HttpMethod": "GET",
     "IsController": true,
     "Order": 0,
@@ -15,7 +160,400 @@
     ],
     "ReturnTypes": [
       {
-        "Type": "SoundBoard.Models.ServiceResponse\u00601[[SoundBoard.Dto.MusicFile.GetMusicFileDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "Type": "SoundBoard.BussinessObject.DataType.ServiceResponse\u00601[[SoundBoard.Dto.MusicCycles.GetMusicCycleDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SoundBoard.Controllers.GenericController\u00604[[SoundBoard.Models.MusicCycles, SoundBoard, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.Dto.MusicCycles.GetMusicCycleDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.Dto.MusicCycles.AddMusicCyclesDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.Dto.MusicCycles.UpdateMusicCyclesDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "GetPage",
+    "RelativePath": "api/MusicCycles/{pageNumber}/{pageSize}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "pageNumber",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "pageSize",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SoundBoard.BussinessObject.DataType.PaginationResponse\u00601[[SoundBoard.Dto.MusicCycles.GetMusicCycleDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SoundBoard.Controllers.GenericController\u00604[[SoundBoard.Models.MusicCycles, SoundBoard, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.Dto.MusicCycles.GetMusicCycleDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.Dto.MusicCycles.AddMusicCyclesDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.Dto.MusicCycles.UpdateMusicCyclesDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "AddEntity",
+    "RelativePath": "api/MusicCycles/create",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Entity",
+        "Type": "SoundBoard.Dto.MusicCycles.AddMusicCyclesDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SoundBoard.BussinessObject.DataType.ServiceResponse\u00601[[SoundBoard.Dto.MusicCycles.GetMusicCycleDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SoundBoard.Controllers.GenericController\u00604[[SoundBoard.Models.MusicCycles, SoundBoard, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.Dto.MusicCycles.GetMusicCycleDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.Dto.MusicCycles.AddMusicCyclesDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.Dto.MusicCycles.UpdateMusicCyclesDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "Delete",
+    "RelativePath": "api/MusicCycles/delete",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SoundBoard.BussinessObject.DataType.ServiceResponse\u00601[[SoundBoard.Dto.MusicCycles.GetMusicCycleDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SoundBoard.Controllers.GenericController\u00604[[SoundBoard.Models.MusicCycles, SoundBoard, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.Dto.MusicCycles.GetMusicCycleDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.Dto.MusicCycles.AddMusicCyclesDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.Dto.MusicCycles.UpdateMusicCyclesDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "UpdateEntity",
+    "RelativePath": "api/MusicCycles/update/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "Entity",
+        "Type": "SoundBoard.Dto.MusicCycles.UpdateMusicCyclesDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SoundBoard.BussinessObject.DataType.ServiceResponse\u00601[[SoundBoard.Dto.MusicCycles.GetMusicCycleDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SoundBoard.Controllers.MusicCyclesController",
+    "Method": "GetByUser",
+    "RelativePath": "api/MusicCycles/user/{userId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userId",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "page",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "pageSize",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SoundBoard.BussinessObject.DataType.PaginationResponse\u00601[[SoundBoard.Dto.MusicCycles.GetMusicCycleDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SoundBoard.Controllers.MusicCycleTransitionController",
+    "Method": "AddMusicCycleItemByIdAsync",
+    "RelativePath": "api/MusicCycleTransition",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "payload",
+        "Type": "SoundBoard.BussinessObject.Dto.MusicCycleTransition.AddMusicCycleTransitionDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SoundBoard.BussinessObject.DataType.ServiceResponse\u00601[[SoundBoard.BussinessObject.Dto.MusicCycleTransition.GetMusicCycleTransitionDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SoundBoard.Controllers.MusicCycleTransitionController",
+    "Method": "GetMusicCycleByIdAsync",
+    "RelativePath": "api/MusicCycleTransition/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SoundBoard.BussinessObject.DataType.ServiceResponse\u00601[[SoundBoard.Dto.MusicCycles.GetMusicCycleItemDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SoundBoard.Controllers.MusicCycleTransitionController",
+    "Method": "UpdateMusicCycleItemByIdAsync",
+    "RelativePath": "api/MusicCycleTransition/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "payload",
+        "Type": "SoundBoard.BussinessObject.Dto.MusicCycleTransition.UpdateMusicCycleTransitionDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SoundBoard.BussinessObject.DataType.ServiceResponse\u00601[[SoundBoard.BussinessObject.Dto.MusicCycleTransition.GetMusicCycleTransitionDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SoundBoard.Controllers.MusicCycleTransitionController",
+    "Method": "DeleteMusicCycleItemByIdAsync",
+    "RelativePath": "api/MusicCycleTransition/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SoundBoard.BussinessObject.DataType.ServiceResponse\u00601[[SoundBoard.BussinessObject.Dto.MusicCycleTransition.GetMusicCycleTransitionDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SoundBoard.Controllers.MusicCycleTransitionController",
+    "Method": "GetByCycle",
+    "RelativePath": "api/MusicCycleTransition/cycle/{cycleId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "cycleId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "page",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "pageSize",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SoundBoard.BussinessObject.DataType.PaginationResponse\u00601[[SoundBoard.Dto.MusicCycles.GetMusicCycleItemDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SoundBoard.Controllers.MusicCycleTransitionController",
+    "Method": "GetTransitionsFrom",
+    "RelativePath": "api/MusicCycleTransition/from/{cycleId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "cycleId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "page",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "pageSize",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SoundBoard.BussinessObject.DataType.PaginationResponse\u00601[[SoundBoard.BussinessObject.Dto.MusicCycleTransition.GetMusicCycleTransitionDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SoundBoard.Controllers.MusicCycleTransitionController",
+    "Method": "GetTransitionsTo",
+    "RelativePath": "api/MusicCycleTransition/to/{cycleId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "cycleId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "page",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "pageSize",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SoundBoard.BussinessObject.DataType.PaginationResponse\u00601[[SoundBoard.BussinessObject.Dto.MusicCycleTransition.GetMusicCycleTransitionDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SoundBoard.Controllers.GenericController\u00604[[SoundBoard.Models.Music, SoundBoard, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.Dto.MusicFile.GetMusicFileDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.Dto.MusicFile.AddMusicFileDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.Dto.MusicFile.UpdateMusicFileDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "GetById",
+    "RelativePath": "api/MusicFile/{Id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SoundBoard.BussinessObject.DataType.ServiceResponse\u00601[[SoundBoard.Dto.MusicFile.GetMusicFileDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -72,7 +610,7 @@
     ],
     "ReturnTypes": [
       {
-        "Type": "SoundBoard.Models.ServiceResponse\u00601[[SoundBoard.Dto.MusicFile.GetMusicFileDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "Type": "SoundBoard.BussinessObject.DataType.ServiceResponse\u00601[[SoundBoard.Dto.MusicFile.GetMusicFileDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -98,7 +636,7 @@
     ],
     "ReturnTypes": [
       {
-        "Type": "SoundBoard.Models.ServiceResponse\u00601[[SoundBoard.Dto.MusicFile.GetMusicFileDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "Type": "SoundBoard.BussinessObject.DataType.ServiceResponse\u00601[[SoundBoard.Dto.MusicFile.GetMusicFileDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -129,7 +667,7 @@
     ],
     "ReturnTypes": [
       {
-        "Type": "SoundBoard.Models.ServiceResponse\u00601[[SoundBoard.Dto.MusicFile.GetMusicFileDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "Type": "SoundBoard.BussinessObject.DataType.ServiceResponse\u00601[[SoundBoard.Dto.MusicFile.GetMusicFileDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -140,9 +678,9 @@
     ]
   },
   {
-    "ContainingType": "SoundBoard.Controllers.GenericController\u00604[[SoundBoard.Models.SoundEffect, SoundBoard, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.Dto.SoundFile.GetSoundEffectDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.Dto.SoundFile.AddSoundEffectDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.Dto.SoundFile.UpdateSoundEffectDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "ContainingType": "SoundBoard.Controllers.GenericController\u00604[[SoundBoard.Models.MusicLibrairies, SoundBoard, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.BussinessObject.Dto.MusicLibrary.GetMusicLibrariesDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.BussinessObject.Dto.MusicLibrary.AddMusicLibrariesDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.BussinessObject.Dto.MusicLibrary.UpdateMusicLibrariesDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
     "Method": "GetById",
-    "RelativePath": "api/SoundFile/{id}",
+    "RelativePath": "api/MusicLibrary/{Id}",
     "HttpMethod": "GET",
     "IsController": true,
     "Order": 0,
@@ -155,7 +693,613 @@
     ],
     "ReturnTypes": [
       {
-        "Type": "SoundBoard.Models.ServiceResponse\u00601[[SoundBoard.Dto.SoundFile.GetSoundEffectDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "Type": "SoundBoard.BussinessObject.DataType.ServiceResponse\u00601[[SoundBoard.BussinessObject.Dto.MusicLibrary.GetMusicLibrariesDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SoundBoard.Controllers.GenericController\u00604[[SoundBoard.Models.MusicLibrairies, SoundBoard, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.BussinessObject.Dto.MusicLibrary.GetMusicLibrariesDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.BussinessObject.Dto.MusicLibrary.AddMusicLibrariesDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.BussinessObject.Dto.MusicLibrary.UpdateMusicLibrariesDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "GetPage",
+    "RelativePath": "api/MusicLibrary/{pageNumber}/{pageSize}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "pageNumber",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "pageSize",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SoundBoard.BussinessObject.DataType.PaginationResponse\u00601[[SoundBoard.BussinessObject.Dto.MusicLibrary.GetMusicLibrariesDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SoundBoard.Controllers.GenericController\u00604[[SoundBoard.Models.MusicLibrairies, SoundBoard, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.BussinessObject.Dto.MusicLibrary.GetMusicLibrariesDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.BussinessObject.Dto.MusicLibrary.AddMusicLibrariesDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.BussinessObject.Dto.MusicLibrary.UpdateMusicLibrariesDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "AddEntity",
+    "RelativePath": "api/MusicLibrary/create",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Entity",
+        "Type": "SoundBoard.BussinessObject.Dto.MusicLibrary.AddMusicLibrariesDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SoundBoard.BussinessObject.DataType.ServiceResponse\u00601[[SoundBoard.BussinessObject.Dto.MusicLibrary.GetMusicLibrariesDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SoundBoard.Controllers.GenericController\u00604[[SoundBoard.Models.MusicLibrairies, SoundBoard, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.BussinessObject.Dto.MusicLibrary.GetMusicLibrariesDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.BussinessObject.Dto.MusicLibrary.AddMusicLibrariesDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.BussinessObject.Dto.MusicLibrary.UpdateMusicLibrariesDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "Delete",
+    "RelativePath": "api/MusicLibrary/delete",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SoundBoard.BussinessObject.DataType.ServiceResponse\u00601[[SoundBoard.BussinessObject.Dto.MusicLibrary.GetMusicLibrariesDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SoundBoard.Controllers.GenericController\u00604[[SoundBoard.Models.MusicLibrairies, SoundBoard, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.BussinessObject.Dto.MusicLibrary.GetMusicLibrariesDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.BussinessObject.Dto.MusicLibrary.AddMusicLibrariesDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.BussinessObject.Dto.MusicLibrary.UpdateMusicLibrariesDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "UpdateEntity",
+    "RelativePath": "api/MusicLibrary/update/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "Entity",
+        "Type": "SoundBoard.BussinessObject.Dto.MusicLibrary.UpdateMusicLibrariesDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SoundBoard.BussinessObject.DataType.ServiceResponse\u00601[[SoundBoard.BussinessObject.Dto.MusicLibrary.GetMusicLibrariesDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SoundBoard.Controllers.GenericController\u00604[[SoundBoard.Models.Playlist, SoundBoard, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.Dto.Palylist.GetPlaylistDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.Dto.Palylist.AddPlaylistDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.Dto.Palylist.UpdatePlaylistDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "GetById",
+    "RelativePath": "api/Playlist/{Id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SoundBoard.BussinessObject.DataType.ServiceResponse\u00601[[SoundBoard.Dto.Palylist.GetPlaylistDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SoundBoard.Controllers.GenericController\u00604[[SoundBoard.Models.Playlist, SoundBoard, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.Dto.Palylist.GetPlaylistDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.Dto.Palylist.AddPlaylistDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.Dto.Palylist.UpdatePlaylistDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "GetPage",
+    "RelativePath": "api/Playlist/{pageNumber}/{pageSize}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "pageNumber",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "pageSize",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SoundBoard.BussinessObject.DataType.PaginationResponse\u00601[[SoundBoard.Dto.Palylist.GetPlaylistDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SoundBoard.Controllers.GenericController\u00604[[SoundBoard.Models.Playlist, SoundBoard, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.Dto.Palylist.GetPlaylistDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.Dto.Palylist.AddPlaylistDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.Dto.Palylist.UpdatePlaylistDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "AddEntity",
+    "RelativePath": "api/Playlist/create",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Entity",
+        "Type": "SoundBoard.Dto.Palylist.AddPlaylistDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SoundBoard.BussinessObject.DataType.ServiceResponse\u00601[[SoundBoard.Dto.Palylist.GetPlaylistDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SoundBoard.Controllers.GenericController\u00604[[SoundBoard.Models.Playlist, SoundBoard, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.Dto.Palylist.GetPlaylistDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.Dto.Palylist.AddPlaylistDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.Dto.Palylist.UpdatePlaylistDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "Delete",
+    "RelativePath": "api/Playlist/delete",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SoundBoard.BussinessObject.DataType.ServiceResponse\u00601[[SoundBoard.Dto.Palylist.GetPlaylistDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SoundBoard.Controllers.PlaylistController",
+    "Method": "CreatePlayslitItem",
+    "RelativePath": "api/Playlist/item",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "payload",
+        "Type": "SoundBoard.BussinessObject.Dto.PlaylistItem.AddPlaylistItemDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SoundBoard.BussinessObject.DataType.ServiceResponse\u00601[[SoundBoard.BussinessObject.Dto.PlaylistItem.GetPlaylistItemDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SoundBoard.Controllers.PlaylistController",
+    "Method": "UpdatePlayslitItem",
+    "RelativePath": "api/Playlist/item/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "payload",
+        "Type": "SoundBoard.BussinessObject.Dto.PlaylistItem.UpdatePlaylistItemDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SoundBoard.BussinessObject.DataType.ServiceResponse\u00601[[SoundBoard.BussinessObject.Dto.PlaylistItem.GetPlaylistItemDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SoundBoard.Controllers.PlaylistController",
+    "Method": "GetByPlaylistById",
+    "RelativePath": "api/Playlist/item/{playlistId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "playlistId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SoundBoard.BussinessObject.DataType.ServiceResponse\u00601[[SoundBoard.BussinessObject.Dto.PlaylistItem.GetPlaylistItemDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SoundBoard.Controllers.PlaylistController",
+    "Method": "DeletePlayslitItem",
+    "RelativePath": "api/Playlist/item/{playlitId}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "playlistId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "playlitId",
+        "Type": "",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SoundBoard.BussinessObject.DataType.ServiceResponse\u00601[[SoundBoard.BussinessObject.Dto.PlaylistItem.GetPlaylistItemDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SoundBoard.Controllers.PlaylistController",
+    "Method": "GetByPlaylist",
+    "RelativePath": "api/Playlist/item/palyslit/{playlistId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "playlistId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "page",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "pageSize",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SoundBoard.BussinessObject.DataType.PaginationResponse\u00601[[SoundBoard.BussinessObject.Dto.PlaylistItem.GetPlaylistItemDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SoundBoard.Controllers.GenericController\u00604[[SoundBoard.Models.Playlist, SoundBoard, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.Dto.Palylist.GetPlaylistDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.Dto.Palylist.AddPlaylistDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.Dto.Palylist.UpdatePlaylistDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "UpdateEntity",
+    "RelativePath": "api/Playlist/update/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "Entity",
+        "Type": "SoundBoard.Dto.Palylist.UpdatePlaylistDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SoundBoard.BussinessObject.DataType.ServiceResponse\u00601[[SoundBoard.Dto.Palylist.GetPlaylistDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SoundBoard.Controllers.GenericController\u00604[[SoundBoard.Models.SessionGame, SoundBoard, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.BussinessObject.Dto.SessionGame.GetSessionGameDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.BussinessObject.Dto.SessionGame.AddSessionGameDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.BussinessObject.Dto.SessionGame.UpdateSessionGameDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "GetById",
+    "RelativePath": "api/SessionGame/{Id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SoundBoard.BussinessObject.DataType.ServiceResponse\u00601[[SoundBoard.BussinessObject.Dto.SessionGame.GetSessionGameDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SoundBoard.Controllers.GenericController\u00604[[SoundBoard.Models.SessionGame, SoundBoard, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.BussinessObject.Dto.SessionGame.GetSessionGameDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.BussinessObject.Dto.SessionGame.AddSessionGameDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.BussinessObject.Dto.SessionGame.UpdateSessionGameDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "GetPage",
+    "RelativePath": "api/SessionGame/{pageNumber}/{pageSize}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "pageNumber",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "pageSize",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SoundBoard.BussinessObject.DataType.PaginationResponse\u00601[[SoundBoard.BussinessObject.Dto.SessionGame.GetSessionGameDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SoundBoard.Controllers.GenericController\u00604[[SoundBoard.Models.SessionGame, SoundBoard, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.BussinessObject.Dto.SessionGame.GetSessionGameDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.BussinessObject.Dto.SessionGame.AddSessionGameDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.BussinessObject.Dto.SessionGame.UpdateSessionGameDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "AddEntity",
+    "RelativePath": "api/SessionGame/create",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Entity",
+        "Type": "SoundBoard.BussinessObject.Dto.SessionGame.AddSessionGameDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SoundBoard.BussinessObject.DataType.ServiceResponse\u00601[[SoundBoard.BussinessObject.Dto.SessionGame.GetSessionGameDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SoundBoard.Controllers.GenericController\u00604[[SoundBoard.Models.SessionGame, SoundBoard, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.BussinessObject.Dto.SessionGame.GetSessionGameDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.BussinessObject.Dto.SessionGame.AddSessionGameDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.BussinessObject.Dto.SessionGame.UpdateSessionGameDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "Delete",
+    "RelativePath": "api/SessionGame/delete",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SoundBoard.BussinessObject.DataType.ServiceResponse\u00601[[SoundBoard.BussinessObject.Dto.SessionGame.GetSessionGameDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SoundBoard.Controllers.GenericController\u00604[[SoundBoard.Models.SessionGame, SoundBoard, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.BussinessObject.Dto.SessionGame.GetSessionGameDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.BussinessObject.Dto.SessionGame.AddSessionGameDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.BussinessObject.Dto.SessionGame.UpdateSessionGameDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "UpdateEntity",
+    "RelativePath": "api/SessionGame/update/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "Entity",
+        "Type": "SoundBoard.BussinessObject.Dto.SessionGame.UpdateSessionGameDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SoundBoard.BussinessObject.DataType.ServiceResponse\u00601[[SoundBoard.BussinessObject.Dto.SessionGame.GetSessionGameDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SoundBoard.Controllers.SessionGameController",
+    "Method": "GetByUser",
+    "RelativePath": "api/SessionGame/user/{userId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userId",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "page",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "pageSize",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SoundBoard.BussinessObject.DataType.PaginationResponse\u00601[[SoundBoard.BussinessObject.Dto.SessionGame.GetSessionGameDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SoundBoard.Controllers.GenericController\u00604[[SoundBoard.Models.SoundEffect, SoundBoard, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.Dto.SoundFile.GetSoundEffectDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.Dto.SoundFile.AddSoundEffectDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.Dto.SoundFile.UpdateSoundEffectDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "GetById",
+    "RelativePath": "api/SoundFile/{Id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SoundBoard.BussinessObject.DataType.ServiceResponse\u00601[[SoundBoard.Dto.SoundFile.GetSoundEffectDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -212,7 +1356,7 @@
     ],
     "ReturnTypes": [
       {
-        "Type": "SoundBoard.Models.ServiceResponse\u00601[[SoundBoard.Dto.SoundFile.GetSoundEffectDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "Type": "SoundBoard.BussinessObject.DataType.ServiceResponse\u00601[[SoundBoard.Dto.SoundFile.GetSoundEffectDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -238,7 +1382,7 @@
     ],
     "ReturnTypes": [
       {
-        "Type": "SoundBoard.Models.ServiceResponse\u00601[[SoundBoard.Dto.SoundFile.GetSoundEffectDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "Type": "SoundBoard.BussinessObject.DataType.ServiceResponse\u00601[[SoundBoard.Dto.SoundFile.GetSoundEffectDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -269,7 +1413,7 @@
     ],
     "ReturnTypes": [
       {
-        "Type": "SoundBoard.Models.ServiceResponse\u00601[[SoundBoard.Dto.SoundFile.GetSoundEffectDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "Type": "SoundBoard.BussinessObject.DataType.ServiceResponse\u00601[[SoundBoard.Dto.SoundFile.GetSoundEffectDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -280,9 +1424,9 @@
     ]
   },
   {
-    "ContainingType": "SoundBoard.Controllers.GenericController\u00604[[SoundBoard.Models.SoundEffectLibrary, SoundBoard, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.Dto.SoundFile.GetSoundEffectDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.Dto.SoundFile.AddSoundEffectDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.Dto.SoundFile.UpdateSoundEffectDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "ContainingType": "SoundBoard.Controllers.GenericController\u00604[[SoundBoard.Models.SoundEffectLibrary, SoundBoard, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.BussinessObject.Dto.SoundEffectLibrary.GetSoundEffectLibraryDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.BussinessObject.Dto.SoundEffectLibrary.AddSoundEffectLibraryDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.BussinessObject.Dto.SoundEffectLibrary.UpdateSoundEffectLibraryDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
     "Method": "GetById",
-    "RelativePath": "api/SoundLibrary/{id}",
+    "RelativePath": "api/SoundLibrary/{Id}",
     "HttpMethod": "GET",
     "IsController": true,
     "Order": 0,
@@ -295,7 +1439,7 @@
     ],
     "ReturnTypes": [
       {
-        "Type": "SoundBoard.Models.ServiceResponse\u00601[[SoundBoard.Dto.SoundFile.GetSoundEffectDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "Type": "SoundBoard.BussinessObject.DataType.ServiceResponse\u00601[[SoundBoard.BussinessObject.Dto.SoundEffectLibrary.GetSoundEffectLibraryDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -306,7 +1450,7 @@
     ]
   },
   {
-    "ContainingType": "SoundBoard.Controllers.GenericController\u00604[[SoundBoard.Models.SoundEffectLibrary, SoundBoard, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.Dto.SoundFile.GetSoundEffectDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.Dto.SoundFile.AddSoundEffectDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.Dto.SoundFile.UpdateSoundEffectDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "ContainingType": "SoundBoard.Controllers.GenericController\u00604[[SoundBoard.Models.SoundEffectLibrary, SoundBoard, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.BussinessObject.Dto.SoundEffectLibrary.GetSoundEffectLibraryDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.BussinessObject.Dto.SoundEffectLibrary.AddSoundEffectLibraryDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.BussinessObject.Dto.SoundEffectLibrary.UpdateSoundEffectLibraryDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
     "Method": "GetPage",
     "RelativePath": "api/SoundLibrary/{pageNumber}/{pageSize}",
     "HttpMethod": "GET",
@@ -326,7 +1470,7 @@
     ],
     "ReturnTypes": [
       {
-        "Type": "SoundBoard.BussinessObject.DataType.PaginationResponse\u00601[[SoundBoard.Dto.SoundFile.GetSoundEffectDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "Type": "SoundBoard.BussinessObject.DataType.PaginationResponse\u00601[[SoundBoard.BussinessObject.Dto.SoundEffectLibrary.GetSoundEffectLibraryDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -337,7 +1481,7 @@
     ]
   },
   {
-    "ContainingType": "SoundBoard.Controllers.GenericController\u00604[[SoundBoard.Models.SoundEffectLibrary, SoundBoard, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.Dto.SoundFile.GetSoundEffectDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.Dto.SoundFile.AddSoundEffectDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.Dto.SoundFile.UpdateSoundEffectDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "ContainingType": "SoundBoard.Controllers.GenericController\u00604[[SoundBoard.Models.SoundEffectLibrary, SoundBoard, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.BussinessObject.Dto.SoundEffectLibrary.GetSoundEffectLibraryDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.BussinessObject.Dto.SoundEffectLibrary.AddSoundEffectLibraryDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.BussinessObject.Dto.SoundEffectLibrary.UpdateSoundEffectLibraryDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
     "Method": "AddEntity",
     "RelativePath": "api/SoundLibrary/create",
     "HttpMethod": "POST",
@@ -346,13 +1490,13 @@
     "Parameters": [
       {
         "Name": "Entity",
-        "Type": "SoundBoard.Dto.SoundFile.AddSoundEffectDto",
+        "Type": "SoundBoard.BussinessObject.Dto.SoundEffectLibrary.AddSoundEffectLibraryDto",
         "IsRequired": true
       }
     ],
     "ReturnTypes": [
       {
-        "Type": "SoundBoard.Models.ServiceResponse\u00601[[SoundBoard.Dto.SoundFile.GetSoundEffectDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "Type": "SoundBoard.BussinessObject.DataType.ServiceResponse\u00601[[SoundBoard.BussinessObject.Dto.SoundEffectLibrary.GetSoundEffectLibraryDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -363,7 +1507,7 @@
     ]
   },
   {
-    "ContainingType": "SoundBoard.Controllers.GenericController\u00604[[SoundBoard.Models.SoundEffectLibrary, SoundBoard, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.Dto.SoundFile.GetSoundEffectDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.Dto.SoundFile.AddSoundEffectDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.Dto.SoundFile.UpdateSoundEffectDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "ContainingType": "SoundBoard.Controllers.GenericController\u00604[[SoundBoard.Models.SoundEffectLibrary, SoundBoard, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.BussinessObject.Dto.SoundEffectLibrary.GetSoundEffectLibraryDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.BussinessObject.Dto.SoundEffectLibrary.AddSoundEffectLibraryDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.BussinessObject.Dto.SoundEffectLibrary.UpdateSoundEffectLibraryDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
     "Method": "Delete",
     "RelativePath": "api/SoundLibrary/delete",
     "HttpMethod": "DELETE",
@@ -378,7 +1522,7 @@
     ],
     "ReturnTypes": [
       {
-        "Type": "SoundBoard.Models.ServiceResponse\u00601[[SoundBoard.Dto.SoundFile.GetSoundEffectDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "Type": "SoundBoard.BussinessObject.DataType.ServiceResponse\u00601[[SoundBoard.BussinessObject.Dto.SoundEffectLibrary.GetSoundEffectLibraryDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -389,7 +1533,7 @@
     ]
   },
   {
-    "ContainingType": "SoundBoard.Controllers.GenericController\u00604[[SoundBoard.Models.SoundEffectLibrary, SoundBoard, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.Dto.SoundFile.GetSoundEffectDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.Dto.SoundFile.AddSoundEffectDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.Dto.SoundFile.UpdateSoundEffectDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "ContainingType": "SoundBoard.Controllers.GenericController\u00604[[SoundBoard.Models.SoundEffectLibrary, SoundBoard, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.BussinessObject.Dto.SoundEffectLibrary.GetSoundEffectLibraryDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.BussinessObject.Dto.SoundEffectLibrary.AddSoundEffectLibraryDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.BussinessObject.Dto.SoundEffectLibrary.UpdateSoundEffectLibraryDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
     "Method": "UpdateEntity",
     "RelativePath": "api/SoundLibrary/update/{id}",
     "HttpMethod": "PUT",
@@ -403,13 +1547,13 @@
       },
       {
         "Name": "Entity",
-        "Type": "SoundBoard.Dto.SoundFile.UpdateSoundEffectDto",
+        "Type": "SoundBoard.BussinessObject.Dto.SoundEffectLibrary.UpdateSoundEffectLibraryDto",
         "IsRequired": true
       }
     ],
     "ReturnTypes": [
       {
-        "Type": "SoundBoard.Models.ServiceResponse\u00601[[SoundBoard.Dto.SoundFile.GetSoundEffectDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "Type": "SoundBoard.BussinessObject.DataType.ServiceResponse\u00601[[SoundBoard.BussinessObject.Dto.SoundEffectLibrary.GetSoundEffectLibraryDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -435,7 +1579,7 @@
     ],
     "ReturnTypes": [
       {
-        "Type": "SoundBoard.Models.ServiceResponse\u00601[[SoundBoard.Models.Datatype.AuthResponse, SoundBoard, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "Type": "SoundBoard.BussinessObject.DataType.ServiceResponse\u00601[[SoundBoard.Models.Datatype.AuthResponse, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -455,7 +1599,7 @@
     "Parameters": [],
     "ReturnTypes": [
       {
-        "Type": "SoundBoard.Models.ServiceResponse\u00601[[SoundBoard.Models.Datatype.AuthResponse, SoundBoard, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "Type": "SoundBoard.BussinessObject.DataType.ServiceResponse\u00601[[SoundBoard.Models.Datatype.AuthResponse, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -481,7 +1625,183 @@
     ],
     "ReturnTypes": [
       {
-        "Type": "SoundBoard.Models.ServiceResponse\u00601[[SoundBoard.Models.Datatype.AuthResponse, SoundBoard, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "Type": "SoundBoard.BussinessObject.DataType.ServiceResponse\u00601[[SoundBoard.Models.Datatype.AuthResponse, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SoundBoard.Controllers.GenericController\u00604[[SoundBoard.Models.UserTag, SoundBoard, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.Dto.Tag.GetUserTagDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.Dto.Tag.AddUserTagDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.Dto.Tag.UpdateUserTagDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "GetById",
+    "RelativePath": "api/UserTag/{Id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SoundBoard.BussinessObject.DataType.ServiceResponse\u00601[[SoundBoard.Dto.Tag.GetUserTagDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SoundBoard.Controllers.GenericController\u00604[[SoundBoard.Models.UserTag, SoundBoard, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.Dto.Tag.GetUserTagDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.Dto.Tag.AddUserTagDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.Dto.Tag.UpdateUserTagDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "GetPage",
+    "RelativePath": "api/UserTag/{pageNumber}/{pageSize}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "pageNumber",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "pageSize",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SoundBoard.BussinessObject.DataType.PaginationResponse\u00601[[SoundBoard.Dto.Tag.GetUserTagDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SoundBoard.Controllers.GenericController\u00604[[SoundBoard.Models.UserTag, SoundBoard, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.Dto.Tag.GetUserTagDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.Dto.Tag.AddUserTagDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.Dto.Tag.UpdateUserTagDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "AddEntity",
+    "RelativePath": "api/UserTag/create",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Entity",
+        "Type": "SoundBoard.Dto.Tag.AddUserTagDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SoundBoard.BussinessObject.DataType.ServiceResponse\u00601[[SoundBoard.Dto.Tag.GetUserTagDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SoundBoard.Controllers.GenericController\u00604[[SoundBoard.Models.UserTag, SoundBoard, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.Dto.Tag.GetUserTagDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.Dto.Tag.AddUserTagDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.Dto.Tag.UpdateUserTagDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "Delete",
+    "RelativePath": "api/UserTag/delete",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SoundBoard.BussinessObject.DataType.ServiceResponse\u00601[[SoundBoard.Dto.Tag.GetUserTagDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SoundBoard.Controllers.GenericController\u00604[[SoundBoard.Models.UserTag, SoundBoard, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.Dto.Tag.GetUserTagDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.Dto.Tag.AddUserTagDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SoundBoard.Dto.Tag.UpdateUserTagDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "UpdateEntity",
+    "RelativePath": "api/UserTag/update/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "Entity",
+        "Type": "SoundBoard.Dto.Tag.UpdateUserTagDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SoundBoard.BussinessObject.DataType.ServiceResponse\u00601[[SoundBoard.Dto.Tag.GetUserTagDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SoundBoard.Controllers.UserTagController",
+    "Method": "GetByUser",
+    "RelativePath": "api/UserTag/user/{userId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userId",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "page",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "pageSize",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SoundBoard.BussinessObject.DataType.PaginationResponse\u00601[[SoundBoard.Dto.Tag.GetUserTagDto, SoundBoard.BussinessObject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
