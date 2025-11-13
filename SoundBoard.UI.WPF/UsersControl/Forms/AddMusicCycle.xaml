@@ -1,0 +1,181 @@
+﻿<UserControl x:Class="SoundBoard.UI.WPF.UsersControl.Forms.AddMusicCycle"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:SoundBoard.UI.WPF.UsersControl.Forms"
+             mc:Ignorable="d" 
+             d:DesignHeight="350" d:DesignWidth="450">
+
+    <UserControl.Resources>
+        <Style x:Key="LabelStyle" TargetType="TextBlock">
+            <Setter Property="Foreground" Value="#333333"/>
+            <Setter Property="FontSize" Value="13"/>
+            <Setter Property="FontWeight" Value="SemiBold"/>
+            <Setter Property="Margin" Value="0,0,0,5"/>
+            <Setter Property="VerticalAlignment" Value="Center"/>
+        </Style>
+
+        <Style x:Key="InputStyle" TargetType="TextBox">
+            <Setter Property="Padding" Value="10,8"/>
+            <Setter Property="Margin" Value="0,0,0,20"/>
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="BorderBrush" Value="#E0E0E0"/>
+            <Setter Property="Background" Value="#F8F9FA"/>
+            
+        </Style>
+
+        <Style x:Key="PrimaryButton" TargetType="Button">
+            <Setter Property="Background" Value="#007ACC"/>
+            <Setter Property="Foreground" Value="White"/>
+            <Setter Property="Padding" Value="15,8"/>
+            <Setter Property="Margin" Value="10,0,0,0"/>
+            <Setter Property="BorderThickness" Value="0"/>
+           
+            <Setter Property="FontSize" Value="13"/>
+            <Setter Property="Cursor" Value="Hand"/>
+        </Style>
+
+        <Style x:Key="SecondaryButton" TargetType="Button">
+            <Setter Property="Background" Value="Transparent"/>
+            <Setter Property="Foreground" Value="#666666"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="BorderBrush" Value="#E0E0E0"/>
+            <Setter Property="Padding" Value="15,8"/>
+           
+            <Setter Property="FontSize" Value="13"/>
+            <Setter Property="Cursor" Value="Hand"/>
+        </Style>
+
+        <Style x:Key="InfoTextStyle" TargetType="TextBlock">
+            <Setter Property="FontSize" Value="12"/>
+            <Setter Property="Foreground" Value="#666666"/>
+            <Setter Property="TextWrapping" Value="Wrap"/>
+            <Setter Property="Margin" Value="0,5,0,0"/>
+        </Style>
+
+        <Style x:Key="ToggleSwitchStyle" TargetType="CheckBox">
+            <Setter Property="FontSize" Value="13"/>
+            <Setter Property="Foreground" Value="#666666"/>
+            <Setter Property="VerticalAlignment" Value="Center"/>
+        </Style>
+    </UserControl.Resources>
+
+    <ContentControl Style="{StaticResource ModernModalWrapper}" Tag="Create Music Cycle" Margin="0,0,-85,-195">
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <!-- Cycle Name -->
+            <TextBlock Text="Cycle Name:" Style="{StaticResource LabelStyle}" Grid.Row="0" Grid.Column="0"/>
+            <TextBox x:Name="CycleNameTextBox" 
+                     Style="{StaticResource InputStyle}" 
+                     Grid.Row="0" Grid.Column="1"
+                     Text="{Binding CycleDto.Name, RelativeSource={RelativeSource AncestorType=UserControl}, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                     MaxLength="100"/>
+            <TextBlock Text="Enter a name for your music cycle" 
+                      Style="{StaticResource InfoTextStyle}" 
+                      Grid.Row="1" Grid.Column="1"/>
+
+            <!-- Auto-Play Option -->
+            <TextBlock Text="Auto-Play:" Style="{StaticResource LabelStyle}" Grid.Row="2" Grid.Column="0"/>
+            <StackPanel Grid.Row="2" Grid.Column="1" Orientation="Vertical" Margin="0,0,0,20">
+                <CheckBox x:Name="AutoPlayCheckBox"
+                         Content="Start playing automatically when activated"
+                         Style="{StaticResource ToggleSwitchStyle}"
+                         IsChecked="{Binding CycleDto.AutoPlay, RelativeSource={RelativeSource AncestorType=UserControl}, Mode=TwoWay}"/>
+                <TextBlock Text="The cycle will automatically start playing when selected" 
+                          Style="{StaticResource InfoTextStyle}" 
+                          Margin="0,5,0,0"/>
+            </StackPanel>
+
+            <!-- Cycle Settings -->
+            <Border Grid.Row="3" 
+                   Grid.Column="0" 
+                   Grid.ColumnSpan="2"
+                   Background="#F8F9FA"
+                   CornerRadius="6"
+                   Padding="15"
+                   Margin="0,0,0,20">
+                <StackPanel>
+                    <TextBlock Text="Cycle Settings" 
+                              FontWeight="SemiBold" 
+                              FontSize="13"
+                              Foreground="#333333"
+                              Margin="0,0,0,10"/>
+
+                    <StackPanel Orientation="Horizontal" >
+                        <StackPanel>
+                            <TextBlock Text="Loop Count" Style="{StaticResource LabelStyle}"/>
+                            <ComboBox x:Name="LoopCountComboBox"
+                                     SelectedIndex="0"
+                                     Padding="10,8"
+                                     FontSize="13"
+                                     Width="120">
+                                <ComboBoxItem Content="Infinite" Tag="0"/>
+                                <ComboBoxItem Content="1 Time" Tag="1"/>
+                                <ComboBoxItem Content="2 Times" Tag="2"/>
+                                <ComboBoxItem Content="3 Times" Tag="3"/>
+                                <ComboBoxItem Content="5 Times" Tag="5"/>
+                                <ComboBoxItem Content="10 Times" Tag="10"/>
+                            </ComboBox>
+                        </StackPanel>
+
+                        <StackPanel>
+                            <TextBlock Text="Fade Duration" Style="{StaticResource LabelStyle}"/>
+                            <ComboBox x:Name="FadeDurationComboBox"
+                                     SelectedIndex="0"
+                                     Padding="10,8"
+                                     FontSize="13"
+                                     Width="120">
+                                <ComboBoxItem Content="No Fade" Tag="0"/>
+                                <ComboBoxItem Content="1 Second" Tag="1000"/>
+                                <ComboBoxItem Content="2 Seconds" Tag="2000"/>
+                                <ComboBoxItem Content="3 Seconds" Tag="3000"/>
+                                <ComboBoxItem Content="5 Seconds" Tag="5000"/>
+                            </ComboBox>
+                        </StackPanel>
+                    </StackPanel>
+                </StackPanel>
+            </Border>
+
+            <!-- Description -->
+            <TextBlock Text="Description:" Style="{StaticResource LabelStyle}" Grid.Row="4" Grid.Column="0"/>
+            <TextBox x:Name="DescriptionTextBox"
+                     Grid.Row="4" Grid.Column="1"
+                     Style="{StaticResource InputStyle}"
+                     Height="60"
+                     TextWrapping="Wrap"
+                     AcceptsReturn="True"
+                     ToolTip="Optional description for your music cycle"
+                     Text="{Binding Description, RelativeSource={RelativeSource AncestorType=UserControl}, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"/>
+
+            <!-- Buttons -->
+            <StackPanel Grid.Row="5" 
+                       Grid.Column="0" 
+                       Grid.ColumnSpan="2"
+                       Orientation="Horizontal" 
+                       HorizontalAlignment="Right" 
+                       Margin="0,10,0,0">
+                <Button Content="Cancel" 
+                       Style="{StaticResource SecondaryButton}" 
+                       Click="CancelButton_Click"/>
+                <Button Content="Create Cycle" 
+                       Style="{StaticResource PrimaryButton}" 
+                       Click="CreateButton_Click"/>
+            </StackPanel>
+        </Grid>
+    </ContentControl>
+</UserControl>

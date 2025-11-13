@@ -12,7 +12,6 @@
   <ItemGroup>
     <Folder Include="ApplicationPage\" />
     <Folder Include="Asset\Json\" />
-    <Folder Include="Layout\" />
   </ItemGroup>
 
   <ItemGroup>
@@ -36,6 +35,12 @@
     <None Update="Asset\file.xml">
       <Generator>MSBuild:Compile</Generator>
     </None>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Page Update="Theme\ModaleLayout.xaml">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Page>
   </ItemGroup>
 
 </Project>

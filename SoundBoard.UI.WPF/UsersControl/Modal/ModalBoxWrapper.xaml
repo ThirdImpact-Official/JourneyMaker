@@ -1,0 +1,96 @@
+﻿<Window x:Class="SoundBoard.UI.WPF.UsersControl.Modal.ModalBoxWrapper"
+        xmlns:ui="http://schemas.lepo.co/wpfui/2022/xaml" 
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+        xmlns:local="clr-namespace:SoundBoard.UI.WPF.UsersControl.Modal"
+        mc:Ignorable="d"
+        Height="300"
+        Width="400"
+        SizeToContent="Manual"
+        ResizeMode="NoResize"
+        WindowStartupLocation="CenterOwner"
+        WindowStyle="None"
+        Background="Transparent"
+        AllowsTransparency="True">
+
+    <!-- Shadow Effect -->
+    <Border Margin="10" Background="Transparent">
+        <Border.Effect>
+            <DropShadowEffect BlurRadius="20" ShadowDepth="0" Color="#40000000"/>
+        </Border.Effect>
+
+        <!-- Main Modal Container -->
+        <Border Background="White" 
+                CornerRadius="12" 
+                BorderThickness="1" 
+                BorderBrush="#E0E0E0">
+
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <!-- Header Area -->
+                    <RowDefinition Height="*"/>
+                    <!-- Content Area -->
+                    <RowDefinition Height="Auto"/>
+                    <!-- Button Area -->
+                </Grid.RowDefinitions>
+
+                <!-- Header Section -->
+                <Border Grid.Row="0" 
+                        Background="#F8F9FA" 
+                        CornerRadius="12,12,0,0"
+                        BorderThickness="0,0,0,1"
+                        BorderBrush="#E0E0E0"
+                        Padding="20,15">
+                    <TextBlock x:Name="ModalTitle"
+                              Text="Modal Title"
+                              FontSize="16"
+                              FontWeight="SemiBold"
+                              Foreground="#333333"
+                              VerticalAlignment="Center"/>
+                </Border>
+
+                <!-- Content Section -->
+                <Border Grid.Row="1" 
+                        Background="White"
+                        Padding="20">
+                    <ContentControl x:Name="ModalContent"
+                                  Content="{Binding Content}"
+                                  HorizontalAlignment="Stretch"
+                                  VerticalAlignment="Stretch"/>
+                </Border>
+
+                <!-- Button Section -->
+                <Border Grid.Row="2" 
+                        Background="#F8F9FA" 
+                        CornerRadius="0,0,12,12"
+                        Padding="20,15"
+                        BorderThickness="0,1,0,0"
+                        BorderBrush="#E0E0E0">
+                    <StackPanel Orientation="Horizontal" 
+                               HorizontalAlignment="Right"
+                               >
+                        <ui:Button x:Name="CancelButton"
+                                  Content="Cancel"
+                                  Background="Transparent"
+                                  BorderThickness="1"
+                                  BorderBrush="#E0E0E0"
+                                  Foreground="#666666"
+                                  Padding="15,8"
+                                  CornerRadius="6"
+                                  Click="CancelButton_Click"/>
+                        <ui:Button x:Name="OkButton"
+                                  Content="OK"
+                                  Background="#007ACC"
+                                  Foreground="White"
+                                  Padding="15,8"
+                                  CornerRadius="6"
+                                  Click="OkButton_Click"/>
+                    </StackPanel>
+                </Border>
+            </Grid>
+        </Border>
+    </Border>
+</Window>

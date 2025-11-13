@@ -1,0 +1,90 @@
+﻿<UserControl x:Class="SoundBoard.UI.WPF.UsersControl.Component.VolumesSoundItem"
+             xmlns:ui="http://schemas.lepo.co/wpfui/2022/xaml"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:SoundBoard.UI.WPF.UsersControl.Component"
+             mc:Ignorable="d" 
+             d:DesignHeight="300" d:DesignWidth="400"
+             Name="VolumeControl">
+
+    <ContentControl Style="{StaticResource ModernModalWrapper}" Margin="0,-45,0,-95">
+        <Border>
+            <Grid Margin="24" Width="350">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+
+            <!-- Header -->
+            <TextBlock Grid.Row="0"
+                      Text="Volume Settings"
+                      FontSize="18"
+                      FontWeight="SemiBold"
+                      Margin="0,0,0,20"/>
+
+            <!-- Volume Content -->
+            <StackPanel Grid.Row="1" Orientation="Vertical" VerticalAlignment="Center">
+                <!-- Volume Slider with Labels -->
+                <Grid Margin="0,0,0,16">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+
+                    <Slider Grid.Row="0"
+                            Value="{Binding VolumeLevel, ElementName=VolumeControl}"
+                            Minimum="0" 
+                            Maximum="1"
+                            SmallChange="0.05"
+                            LargeChange="0.1"
+                            Height="24"/>
+
+                    <!-- Volume Percentage Labels -->
+                    <Grid Grid.Row="1" Margin="0,8,0,0">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*"/>
+                            <ColumnDefinition Width="Auto"/>
+                            <ColumnDefinition Width="*"/>
+                        </Grid.ColumnDefinitions>
+
+                        <TextBlock Grid.Column="0" Text="0%" HorizontalAlignment="Left"/>
+                        <TextBlock Grid.Column="1" 
+                                  Text="{Binding VolumeLevel, ElementName=VolumeControl, StringFormat={}{0:P0}}"
+                                  FontWeight="SemiBold"
+                                  />
+                        <TextBlock Grid.Column="2" Text="100%" HorizontalAlignment="Right"/>
+                    </Grid>
+                </Grid>
+
+                <!-- Optional: Mute Toggle -->
+                <ui:ToggleSwitch Grid.Row="2"
+                               
+                                IsChecked="{Binding IsMuted, ElementName=VolumeControl}"
+                                Margin="0,8,0,0"/>
+            </StackPanel>
+
+            <!-- Modal Action Buttons -->
+            <Border Grid.Row="2" 
+                 
+                    BorderThickness="0,1,0,0"
+                 
+                    Margin="-24,20,-24,-24"
+                    Padding="24,16">
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" >
+                    <ui:Button Content="OK" 
+                             
+                              Command="{Binding OkCommand, ElementName=VolumeControl}"
+                              MinWidth="80" Height="43"/>
+                    <ui:Button Content="Cancel" 
+                             
+                              Command="{Binding CancelCommand, ElementName=VolumeControl}"
+                              MinWidth="80"/>
+                </StackPanel>
+            </Border>
+        </Grid>
+        </Border>
+    </ContentControl>
+</UserControl>

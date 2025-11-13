@@ -7,6 +7,7 @@ namespace SoundBoard.Dto.SoundFile
 {
     public class UpdateSoundEffectDto : TUpdateDto
     {
+        public int Id { get; set; }
         public string Name { get; set; } = string.Empty;
         public string FileName { get; set; } = string.Empty;
         public int StartTime { get; set; } = 0;

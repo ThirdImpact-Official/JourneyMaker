@@ -13,7 +13,7 @@ namespace SoundBoard.UI.WPF.Service
     public class SoundManager: IDisposable
     {
         private readonly WaveOutEvent outputDevice = new WaveOutEvent();
-        private  AudioFileReader audioFileReader = new AudioFileReader("");
+        private  AudioFileReader audioFileReader ;
 
         private List<SoundViewModel> SoundPlaylist = new List<SoundViewModel>();
         private SoundViewModel CurrentSoundView { get; set; }

@@ -7,6 +7,7 @@ namespace SoundBoard.Dto.MusicFile
 {
     public class UpdateMusicFileDto : TUpdateDto
     {
+        public int Id { get; set; }
         public string Title { get; set; } = string.Empty;
         public string FilePath { get; set; } = string.Empty;
         public float Volumes { get; set; }

@@ -9,6 +9,23 @@
       mc:Ignorable="d" 
       d:DesignHeight="450" d:DesignWidth="800"
       Title="Userboard" WindowHeight="600" WindowWidth="800" WindowTitle="user soundboard">
+    <Page.Resources>
+        <!-- Modern ui -->
+        <Style x:Key="Primary" TargetType="Button">
+            <Setter Property="Background" Value="DarkSlateBlue" />
+            <Setter Property="Foreground" Value="Wheat"/>
+            <Setter Property="Padding" Value="16,10"/>
+            <Setter Property="FontSize" Value="13"/>
+            <Setter Property="FontWeight" Value="SemiBold"/>
+            <Setter Property="Cursor" Value="Hand"/>
+            <Setter Property="Margin" Value="0,0,10,0"/>
+            <Style.Triggers>
+                <Trigger Property="IsMouseOver" Value="True">
+                    <Setter Property="Background" Value="Blue"/>
+                </Trigger>
+            </Style.Triggers>
+        </Style>
+    </Page.Resources>
     <Grid RenderTransformOrigin="0.497,0.594">
         <Grid.RowDefinitions >
             <RowDefinition Height="*" MinHeight="24"  />
@@ -29,6 +46,7 @@
                                Foreground="White"
                                VerticalAlignment="Center"
                                Margin="10,0,0,0"/>
+            
             <TextBlock Text="🎵 Sound Board" 
                                FontSize="24" 
                                FontWeight="Bold"
@@ -37,25 +55,13 @@
         </StackPanel>
         <StackPanel Grid.Column="2" Grid.Row="0" 
                            Orientation="Horizontal">
-            <Button Content="➕ Add Sounds" 
+            <ui:Button Content="➕ Add Sounds" 
                             Command="{Binding AddSoundCommand}"
-                            Background="#27AE60"
-                            Foreground="White"
-                            Padding="15,8"
-                            Margin="5,0"
-                            BorderThickness="0"
-                            Cursor="Hand"
-                            FontWeight="Bold"/>
+                             Style="{StaticResource Primary}"/>
 
-            <Button Content="🗑️ Clear All" 
+            <ui:Button Content="🗑️ Clear All" 
                             Command="{Binding ClearAllCommand}"
-                            Background="#E74C3C"
-                            Foreground="White"
-                            Padding="15,8"
-                            Margin="5,0"
-                            BorderThickness="0"
-                            Cursor="Hand"
-                            FontWeight="Bold"/>
+                             Style="{StaticResource Primary}"/>
         </StackPanel>
         <!-- Title -->
 

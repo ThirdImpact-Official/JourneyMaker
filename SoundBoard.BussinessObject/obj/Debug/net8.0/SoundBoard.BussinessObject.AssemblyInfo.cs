@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SoundBoard.BussinessObject")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+976cf641b67c85ae8e1d8820a72289a30b44d249")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+cd8c59f3b40cf3717d916f5695f4f1436c43717d")]
 [assembly: System.Reflection.AssemblyProductAttribute("SoundBoard.BussinessObject")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SoundBoard.BussinessObject")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

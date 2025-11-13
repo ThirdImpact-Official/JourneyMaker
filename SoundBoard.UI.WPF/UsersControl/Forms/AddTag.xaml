@@ -1,0 +1,156 @@
+﻿<UserControl x:Class="SoundBoard.UI.WPF.UsersControl.Forms.AddTag"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:SoundBoard.UI.WPF.UsersControl.Forms"
+             mc:Ignorable="d" Height="355" Width="425">
+
+    <UserControl.Resources>
+        <Style x:Key="LabelStyle" TargetType="TextBlock">
+            <Setter Property="Foreground" Value="#333333"/>
+            <Setter Property="FontSize" Value="13"/>
+            <Setter Property="FontWeight" Value="SemiBold"/>
+            <Setter Property="Margin" Value="0,0,0,5"/>
+            <Setter Property="VerticalAlignment" Value="Center"/>
+        </Style>
+
+        <Style x:Key="InputStyle" TargetType="TextBox">
+            <Setter Property="Padding" Value="10,8"/>
+            <Setter Property="Margin" Value="0,0,0,15"/>
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="BorderBrush" Value="#E0E0E0"/>
+            <Setter Property="Background" Value="#F8F9FA"/>
+        
+        </Style>
+
+        <Style x:Key="PrimaryButton" TargetType="Button">
+            <Setter Property="Background" Value="#007ACC"/>
+            <Setter Property="Foreground" Value="White"/>
+            <Setter Property="Padding" Value="15,8"/>
+            <Setter Property="Margin" Value="10,0,0,0"/>
+            <Setter Property="BorderThickness" Value="0"/>
+           
+            <Setter Property="FontSize" Value="13"/>
+            <Setter Property="Cursor" Value="Hand"/>
+        </Style>
+
+        <Style x:Key="SecondaryButton" TargetType="Button">
+            <Setter Property="Background" Value="Transparent"/>
+            <Setter Property="Foreground" Value="#666666"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="BorderBrush" Value="#E0E0E0"/>
+            <Setter Property="Padding" Value="15,8"/>
+            <Setter Property="FontSize" Value="13"/>
+            <Setter Property="Cursor" Value="Hand"/>
+        </Style>
+
+        <Style x:Key="ColorButton" TargetType="Button">
+            <Setter Property="Width" Value="30"/>
+            <Setter Property="Height" Value="30"/>
+            <Setter Property="Margin" Value="5"/>
+            <Setter Property="BorderThickness" Value="2"/>
+            <Setter Property="BorderBrush" Value="Transparent"/>
+            <Setter Property="Cursor" Value="Hand"/>
+        </Style>
+
+        <Style x:Key="SelectedColorButton" TargetType="Button" BasedOn="{StaticResource ColorButton}">
+            <Setter Property="BorderBrush" Value="#007ACC"/>
+            <Setter Property="BorderThickness" Value="3"/>
+        </Style>
+    </UserControl.Resources>
+
+    <ContentControl Style="{StaticResource ModernModalWrapper}" Tag="Add New Tag">
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <!-- Tag Name -->
+            <TextBlock Text="Tag Name:" Style="{StaticResource LabelStyle}" Grid.Row="0" Grid.Column="0"/>
+            <TextBox x:Name="TagNameTextBox" 
+                     Style="{StaticResource InputStyle}" 
+                     Grid.Row="0" Grid.Column="1"
+                     Text="{Binding TagDto.Name, RelativeSource={RelativeSource AncestorType=UserControl}, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                     MaxLength="50"/>
+
+            <!-- Color Selection -->
+            <TextBlock Text="Color:" Style="{StaticResource LabelStyle}" Grid.Row="1" Grid.Column="0"/>
+            <StackPanel Grid.Row="1" Grid.Column="1" Orientation="Horizontal" Margin="0,0,0,15">
+                <!-- Default Color Options -->
+                <Button x:Name="RedColorButton" Background="#FF4444" Click="ColorButton_Click" Tag="#FF4444"/>
+                <Button x:Name="BlueColorButton" Background="#4444FF" Click="ColorButton_Click" Tag="#4444FF"/>
+                <Button x:Name="GreenColorButton" Background="#44FF44" Click="ColorButton_Click" Tag="#44FF44"/>
+                <Button x:Name="YellowColorButton" Background="#FFFF44" Click="ColorButton_Click" Tag="#FFFF44"/>
+                <Button x:Name="PurpleColorButton" Background="#FF44FF" Click="ColorButton_Click" Tag="#FF44FF"/>
+                <Button x:Name="OrangeColorButton" Background="#FF8844" Click="ColorButton_Click" Tag="#FF8844"/>
+                <Button x:Name="TealColorButton" Background="#44FFFF" Click="ColorButton_Click" Tag="#44FFFF"/>
+                <Button x:Name="PinkColorButton" Background="#FF88CC" Click="ColorButton_Click" Tag="#FF88CC"/>
+
+                <!-- Custom Color Picker -->
+                <Button Content="🎨" 
+                       Background="White" 
+                       BorderBrush="#E0E0E0"
+                       BorderThickness="1"
+                       Margin="10,0,0,0"
+                       Padding="8"
+                       Click="CustomColorButton_Click"
+                       ToolTip="Choose custom color"/>
+            </StackPanel>
+
+            <!-- Selected Color Preview -->
+            <TextBlock Text="Preview:" Style="{StaticResource LabelStyle}" Grid.Row="2" Grid.Column="0"/>
+            <Border Grid.Row="2" Grid.Column="1"
+                    Background="{Binding TagDto.Color, RelativeSource={RelativeSource AncestorType=UserControl}}"
+                    BorderBrush="#E0E0E0"
+                    BorderThickness="1"
+                    CornerRadius="4"
+                    Height="30"
+                    Width="100"
+                    Margin="0,0,0,15">
+                <TextBlock Text="{Binding TagDto.Name, RelativeSource={RelativeSource AncestorType=UserControl}}"
+                          HorizontalAlignment="Center"
+                          VerticalAlignment="Center"
+                          FontSize="11"
+                          FontWeight="SemiBold"
+                          Foreground="White"
+                          TextTrimming="CharacterEllipsis"
+                          Margin="5,0"/>
+            </Border>
+
+            <!-- Usage Info -->
+            <TextBlock Grid.Row="3" Grid.Column="0" Grid.ColumnSpan="2"
+                      Text="Tags help you organize and quickly find your sounds."
+                      FontSize="11"
+                      Foreground="#666666"
+                      TextWrapping="Wrap"
+                      Margin="0,0,0,20"/>
+
+            <!-- Buttons -->
+            <StackPanel Grid.Row="5" 
+                       Grid.Column="0" 
+                       Grid.ColumnSpan="2"
+                       Orientation="Horizontal" 
+                       HorizontalAlignment="Right" 
+                       Margin="0,10,0,0">
+                <Button Content="Cancel" 
+                       Style="{StaticResource SecondaryButton}" 
+                       Click="CancelButton_Click"/>
+                <Button Content="Create Tag" 
+                       Style="{StaticResource PrimaryButton}" 
+                       Click="CreateButton_Click"/>
+            </StackPanel>
+        </Grid>
+    </ContentControl>
+</UserControl>

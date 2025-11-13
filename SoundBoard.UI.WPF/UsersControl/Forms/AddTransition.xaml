@@ -1,0 +1,195 @@
+﻿<UserControl x:Class="SoundBoard.UI.WPF.UsersControl.Forms.AddTransition"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:SoundBoard.UI.WPF.UsersControl.Forms"
+             mc:Ignorable="d" 
+             d:DesignHeight="450" d:DesignWidth="500">
+
+    <UserControl.Resources>
+        <Style x:Key="LabelStyle" TargetType="TextBlock">
+            <Setter Property="Foreground" Value="#333333"/>
+            <Setter Property="FontSize" Value="13"/>
+            <Setter Property="FontWeight" Value="SemiBold"/>
+            <Setter Property="Margin" Value="0,0,0,5"/>
+            <Setter Property="VerticalAlignment" Value="Center"/>
+        </Style>
+
+        <Style x:Key="InputStyle" TargetType="TextBox">
+            <Setter Property="Padding" Value="10,8"/>
+            <Setter Property="Margin" Value="0,0,0,15"/>
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="BorderBrush" Value="#E0E0E0"/>
+            <Setter Property="Background" Value="#F8F9FA"/>
+        </Style>
+
+        <Style x:Key="ComboBoxStyle" TargetType="ComboBox">
+            <Setter Property="Padding" Value="10,8"/>
+            <Setter Property="Margin" Value="0,0,0,15"/>
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="BorderBrush" Value="#E0E0E0"/>
+            <Setter Property="Background" Value="#F8F9FA"/>
+        </Style>
+
+        <Style x:Key="PrimaryButton" TargetType="Button">
+            <Setter Property="Background" Value="#007ACC"/>
+            <Setter Property="Foreground" Value="White"/>
+            <Setter Property="Padding" Value="15,8"/>
+            <Setter Property="Margin" Value="10,0,0,0"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="FontSize" Value="13"/>
+            <Setter Property="Cursor" Value="Hand"/>
+        </Style>
+
+        <Style x:Key="SecondaryButton" TargetType="Button">
+            <Setter Property="Background" Value="Transparent"/>
+            <Setter Property="Foreground" Value="#666666"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="BorderBrush" Value="#E0E0E0"/>
+            <Setter Property="Padding" Value="15,8"/>
+            <Setter Property="FontSize" Value="13"/>
+            <Setter Property="Cursor" Value="Hand"/>
+        </Style>
+
+        <Style x:Key="InfoTextStyle" TargetType="TextBlock">
+            <Setter Property="FontSize" Value="12"/>
+            <Setter Property="Foreground" Value="#666666"/>
+            <Setter Property="TextWrapping" Value="Wrap"/>
+            <Setter Property="Margin" Value="0,5,0,0"/>
+        </Style>
+
+        <Style x:Key="NumberInputStyle" TargetType="TextBox" BasedOn="{StaticResource InputStyle}">
+            <Setter Property="Width" Value="80"/>
+        </Style>
+    </UserControl.Resources>
+
+    <ContentControl Style="{StaticResource ModernModalWrapper}" Tag="Add Cycle Transition" Margin="0,0,-75,-210">
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <!-- From Cycle -->
+            <TextBlock Text="From Cycle:" Style="{StaticResource LabelStyle}" Grid.Row="0" Grid.Column="0"/>
+            <ComboBox x:Name="PreviousCycleComboBox"
+                     Style="{StaticResource ComboBoxStyle}"
+                     Grid.Row="0" Grid.Column="1"
+                     DisplayMemberPath="Name"
+                     SelectedValuePath="Id"
+                     SelectedValue="{Binding TransitionDto.PreviousCyclesId, RelativeSource={RelativeSource AncestorType=UserControl}, Mode=TwoWay}"/>
+            <TextBlock Text="Select the cycle that will trigger this transition" 
+                      Style="{StaticResource InfoTextStyle}" 
+                      Grid.Row="1" Grid.Column="1"/>
+
+            <!-- To Cycle -->
+            <TextBlock Text="To Cycle:" Style="{StaticResource LabelStyle}" Grid.Row="2" Grid.Column="0"/>
+            <ComboBox x:Name="NextCycleComboBox"
+                     Style="{StaticResource ComboBoxStyle}"
+                     Grid.Row="2" Grid.Column="1"
+                     DisplayMemberPath="Name"
+                     SelectedValuePath="Id"
+                     SelectedValue="{Binding TransitionDto.NextCyclesId, RelativeSource={RelativeSource AncestorType=UserControl}, Mode=TwoWay}"/>
+            <TextBlock Text="Select the cycle to transition to" 
+                      Style="{StaticResource InfoTextStyle}" 
+                      Grid.Row="3" Grid.Column="1"/>
+
+            <!-- Priority -->
+            <TextBlock Text="Priority:" Style="{StaticResource LabelStyle}" Grid.Row="4" Grid.Column="0"/>
+            <StackPanel Grid.Row="4" Grid.Column="1" Orientation="Horizontal" Margin="0,0,0,15">
+                <TextBox x:Name="PriorityTextBox" 
+                        Style="{StaticResource NumberInputStyle}"
+                        Text="{Binding TransitionDto.Priority, RelativeSource={RelativeSource AncestorType=UserControl}, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                        ToolTip="Higher number = higher priority"/>
+                <TextBlock Text="(1-10, higher = more important)" 
+                          Style="{StaticResource InfoTextStyle}" 
+                          VerticalAlignment="Center"
+                          Margin="10,0,0,0"/>
+            </StackPanel>
+
+            <!-- Condition Expression -->
+            <TextBlock Text="Condition:" Style="{StaticResource LabelStyle}" Grid.Row="5" Grid.Column="0"/>
+            <StackPanel Grid.Row="5" Grid.Column="1" Orientation="Vertical" Margin="0,0,0,15">
+                <TextBox x:Name="ConditionTextBox" 
+                        Style="{StaticResource InputStyle}"
+                        Height="60"
+                        TextWrapping="Wrap"
+                        AcceptsReturn="True"
+                        Text="{Binding TransitionDto.ConditionExpression, RelativeSource={RelativeSource AncestorType=UserControl}, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                        ToolTip="Optional condition expression for this transition"/>
+
+                <StackPanel Orientation="Horizontal" Margin="0,5,0,0">
+                    <Button Content="Time Condition" 
+                           Style="{StaticResource SecondaryButton}"
+                           Padding="10,5"
+                           Click="TimeConditionButton_Click"/>
+                    <Button Content="Random Chance" 
+                           Style="{StaticResource SecondaryButton}"
+                           Padding="10,5"
+                           Click="RandomConditionButton_Click"/>
+                    <Button Content="Clear Condition" 
+                           Style="{StaticResource SecondaryButton}"
+                           Padding="10,5"
+                           Click="ClearConditionButton_Click"/>
+                </StackPanel>
+            </StackPanel>
+
+            <!-- Condition Examples -->
+            <Border Grid.Row="6" 
+                   Grid.Column="0" 
+                   Grid.ColumnSpan="2"
+                   Background="#F8F9FA"
+                   CornerRadius="6"
+                   Padding="15"
+                   Margin="0,0,0,20">
+                <StackPanel>
+                    <TextBlock Text="Condition Examples" 
+                              FontWeight="SemiBold" 
+                              FontSize="13"
+                              Foreground="#333333"
+                              Margin="0,0,0,10"/>
+
+                    <StackPanel Orientation="Vertical">
+                        <TextBlock Text="• Time &gt; 10:00 &amp;&amp; Day == &quot;Monday&quot;" 
+                                  FontSize="11" Foreground="#666666"/>
+                        <TextBlock Text="• Random() &lt; 0.3" 
+                                  FontSize="11" Foreground="#666666"/>
+                        <TextBlock Text="• PlayerHealth &lt; 0.5" 
+                                  FontSize="11" Foreground="#666666"/>
+                        <TextBlock Text="• EventTriggered(&quot;boss_fight&quot;)" 
+                                  FontSize="11" Foreground="#666666"/>
+                    </StackPanel>
+                </StackPanel>
+            </Border>
+
+            <!-- Buttons -->
+            <StackPanel Grid.Row="7" 
+                       Grid.Column="0" 
+                       Grid.ColumnSpan="2"
+                       Orientation="Horizontal" 
+                       HorizontalAlignment="Right" 
+                       Margin="0,10,0,0">
+                <Button Content="Cancel" 
+                       Style="{StaticResource SecondaryButton}" 
+                       Click="CancelButton_Click"/>
+                <Button Content="Create Transition" 
+                       Style="{StaticResource PrimaryButton}" 
+                       Click="CreateButton_Click"/>
+            </StackPanel>
+        </Grid>
+    </ContentControl>
+</UserControl>

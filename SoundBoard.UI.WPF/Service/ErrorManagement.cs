@@ -16,7 +16,7 @@ namespace SoundBoard.UI.WPF.Service
         {
             switch (ex)
             {
-                case ArgumentNullException :
+                case ArgumentNullException:
                     MessageBox.Show(ex.Message);
                     break;
                 case ArgumentException:
@@ -39,8 +39,10 @@ namespace SoundBoard.UI.WPF.Service
             }
         }
 
-        public static void ErrorBox(string message, EError error){
-            switch (error) { 
+        public static void ErrorBox(string message, EError error)
+        {
+            switch (error)
+            {
                 case EError.Unknown:
                     MessageBox.Show(message);
                     break;
@@ -51,6 +53,10 @@ namespace SoundBoard.UI.WPF.Service
                     MessageBox.Show(message);
                     break;
             }
+        }
+        public static void ErrorBox(string message)
+        {
+            MessageBox.Show(message);
         }
     }
 }

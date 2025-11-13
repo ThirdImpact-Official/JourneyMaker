@@ -8,7 +8,7 @@
              mc:Ignorable="d" 
              d:DesignHeight="450" d:DesignWidth="800">
     <Grid >
-        <Border Background="#2C3E50" 
+        <Border 
           
             BorderThickness="2"
             CornerRadius="5"

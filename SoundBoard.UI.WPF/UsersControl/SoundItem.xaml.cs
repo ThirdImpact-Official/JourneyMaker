@@ -1,141 +1,275 @@
 ﻿using SoundBoard.UI.WPF.Service;
+using SoundBoard.UI.WPF.UsersControl.Component;
 using SoundBoard.UI.WPF.ViewModel;
 using System;
-using System.Collections.Generic;
 using System.ComponentModel;
-using System.Linq;
 using System.Runtime.CompilerServices;
-using System.Text;
-using System.Threading.Tasks;
 using System.Windows;
 using System.Windows.Controls;
-using System.Windows.Data;
-using System.Windows.Documents;
-using System.Windows.Input;
 using System.Windows.Media;
-using System.Windows.Media.Imaging;
-using System.Windows.Navigation;
-using System.Windows.Shapes;
-using UserControl = System.Windows.Controls.UserControl;
 
 namespace SoundBoard.UI.WPF.UsersControl
 {
     /// <summary>
-    /// Logique d'interaction pour SoundItem.xaml
+    /// Interaction logic for SoundItem.xaml
     /// </summary>
-    public partial class SoundItem : UserControl, INotifyPropertyChanged
+    public partial class SoundItem : System.Windows.Controls.UserControl, INotifyPropertyChanged
     {
-        public static readonly DependencyProperty SoundViewModelProperty =
-        DependencyProperty.Register(
-        nameof(SoundViewModel),
-        typeof(SoundViewModel),
-        typeof(SoundItem),
-        new PropertyMetadata(null));
+        #region Dependency Properties
 
-        public string _cardname;
-        public SoundManager SoundManager { get; set; }
-        public event PropertyChangedEventHandler? PropertyChanged;
+        public static readonly DependencyProperty SoundViewModelProperty =
+            DependencyProperty.Register(
+                nameof(SoundViewModel),
+                typeof(SoundViewModel),
+                typeof(SoundItem),
+                new PropertyMetadata(null, OnSoundViewModelChanged));
+
+        public static readonly DependencyProperty CardnameProperty =
+            DependencyProperty.Register(
+                nameof(Cardname),
+                typeof(string),
+                typeof(SoundItem),
+                new PropertyMetadata("Empty", OnCardnameChanged));
+
+        #endregion
+
+        #region Private Fields
+
+        private static SoundManager _soundManager = new SoundManager();
+        private bool _isPlaying;
+
+        #endregion
+
+        #region Public Properties
+
         /// <summary>
-        /// 
-        /// </summary>
-        public string Cardname {
-            get => this._cardname; 
-            
-            set { 
-                this._cardname = value;
-                this.cardTitle.Content = value;
-                OnPropertyChanged(nameof(Cardname));
-            }
-        }
-        /// <summary>
-        /// View Model
+        /// Gets or sets the sound view model
         /// </summary>
         public SoundViewModel SoundViewModel
         {
             get => (SoundViewModel)GetValue(SoundViewModelProperty);
-            set{ SetValue(SoundViewModelProperty, value);
-              
-                    Cardname = System.IO.Path.GetFileName(value.FileName);
-                
+            set => SetValue(SoundViewModelProperty, value);
+        }
 
+        /// <summary>
+        /// Gets or sets the card display name
+        /// </summary>
+        public string Cardname
+        {
+            get => (string)GetValue(CardnameProperty);
+            set => SetValue(CardnameProperty, value);
+        }
+
+        /// <summary>
+        /// Gets the sound manager instance
+        /// </summary>
+        public static SoundManager SoundManager
+        {
+            get {
+
+                if (_soundManager == null)
+                {
+                    _soundManager = new SoundManager();
+
+                
+                }
+                return _soundManager;
             }
         }
 
-        public SoundItem(SoundViewModel itemviewModel)
+        /// <summary>
+        /// Gets or sets whether the sound is currently playing
+        /// </summary>
+        public bool IsPlaying
         {
-            InitializeComponent();
-            SoundViewModel = itemviewModel; // utiliser l'objet passé
-            Cardname = System.IO.Path.GetFileName(SoundViewModel.FileName);
-            SoundManager = new SoundManager();
-            this.DataContext = this;
+            get => _isPlaying;
+            set
+            {
+                if (_isPlaying != value)
+                {
+                    _isPlaying = value;
+                    UpdatePlayButtonState();
+                    OnPropertyChanged();
+                }
+            }
         }
 
+        #endregion
+
+        #region Events
+
+        public event PropertyChangedEventHandler? PropertyChanged;
+
+        #endregion
+
+        #region Constructors
+
+        /// <summary>
+        /// Initializes a new instance of SoundItem with a view model
+        /// </summary>
+        public SoundItem(SoundViewModel itemViewModel)
+        {
+            InitializeComponent();
+            InitializeSoundItem(itemViewModel);
+        }
+
+        /// <summary>
+        /// Default constructor
+        /// </summary>
         public SoundItem()
         {
             InitializeComponent();
-            this.DataContext = this;
-            Cardname = "Empty";
-            this.cardTitle.Content = Cardname;
+            InitializeSoundItem(null);
         }
-        public SoundItem(SoundViewModel soundViewModel, Wpf.Ui.Controls.Button soundButton, bool contentLoaded) : this(soundViewModel)
-        {
-          
-            _contentLoaded = contentLoaded;
-            this.cardTitle.Content = SoundViewModel.Name; 
-            this.DataContext = this;
-        }
-        /// <summary>
-        /// implement the event link to the play button
-        /// </summary>
-        /// <param name="sender"></param>
-        /// <param name="e"></param>
-        private void CardAction_Click(object sender, RoutedEventArgs e)
-        {
-            try
-            {
-                if (SoundViewModel.FileName != null)
-                {
-                    this.cardTitle.Content =  SoundViewModel.Name;
-                    SoundManager.PlaySound(SoundViewModel);
 
+        #endregion
+
+        #region Private Methods
+
+        private void InitializeSoundItem(SoundViewModel viewModel)
+        {
+            DataContext = this;
+          
+            if (viewModel != null)
+            {
+                SoundViewModel = viewModel;
+                Cardname = System.IO.Path.GetFileNameWithoutExtension(viewModel.FileName);
+            }
+            else
+            {
+                Cardname = "Empty";
+            }
+        }
+
+        private static void OnSoundViewModelChanged(DependencyObject d, DependencyPropertyChangedEventArgs e)
+        {
+            var soundItem = (SoundItem)d;
+
+            if (e.NewValue is SoundViewModel newViewModel)
+            {
+                soundItem.Cardname = System.IO.Path.GetFileNameWithoutExtension(newViewModel.FileName);
+            }
+        }
+
+        private static void OnCardnameChanged(DependencyObject d, DependencyPropertyChangedEventArgs e)
+        {
+            var soundItem = (SoundItem)d;
+            soundItem.UpdateDisplay();
+        }
+
+        private void UpdateDisplay()
+        {
+            // Update any visual elements if needed
+        }
+
+        private void UpdatePlayButtonState()
+        {
+            if (PlayPauseIcon != null && PlayPauseText != null)
+            {
+                if (IsPlaying)
+                {
+               
+                    PlayPauseText.Text = "Pause";
+                    PlayButton.Background = new SolidColorBrush(System.Windows.Media.Color.FromRgb(220, 20, 60)); // Crimson for pause
                 }
                 else
                 {
-                    SoundManager.PauseSound();
-             
+                  
+                    PlayPauseText.Text = "Play";
+                    PlayButton.Background = new SolidColorBrush(System.Windows.Media.Color.FromRgb(65, 105, 225)); // Royal blue for play
                 }
-              
-                
-            }
-            catch (Exception ex) {
-              ErrorManagement.ErrorBox(ex);
             }
         }
+
+        #endregion
+
+        #region Event Handlers
+
         /// <summary>
-        /// implement the event link to the stop event
+        /// Handles the play/pause button click event
         /// </summary>
-        /// <param name="sender"></param>
-        /// <param name="e"></param>
+        private void PlayButton_Click(object sender, RoutedEventArgs e)
+        {
+            try
+            {
+                if (SoundViewModel?.FileName == null)
+                {
+                    System.Windows.MessageBox.Show("No sound file selected.", "Playback Error",
+                        MessageBoxButton.OK, MessageBoxImage.Warning);
+                    return;
+                }
+
+                if (IsPlaying)
+                {
+                    SoundManager.PauseSound();
+                    IsPlaying = false;
+                }
+                else
+                {
+                    SoundManager.PlaySound(SoundViewModel);
+                    IsPlaying = true;
+                }
+            }
+            catch (Exception ex)
+            {
+                ErrorManagement.ErrorBox(ex);
+                IsPlaying = false;
+            }
+        }
+
+        /// <summary>
+        /// Handles the stop button click event
+        /// </summary>
         private void StopButton_Click(object sender, RoutedEventArgs e)
         {
             try
             {
-
-          
-                this.cardTitle.Content = SoundViewModel.Name;
                 SoundManager.StopSound();
+                IsPlaying = false;
             }
-            catch (Exception ex) {
+            catch (Exception ex)
+            {
                 ErrorManagement.ErrorBox(ex);
             }
         }
+
         /// <summary>
-        /// allow th property management
+        /// Handles the volume button click event
         /// </summary>
-        /// <param name="propertyName"></param>
-        protected virtual void OnPropertyChanged(string propertyName)
+        private void VolumeButton_Click(object sender, RoutedEventArgs e)
+        {
+            // Implement volume control logic here
+            System.Windows.MessageBox.Show("Volume control dialog would open here.", "Volume Control",
+                MessageBoxButton.OK, MessageBoxImage.Information);
+            var volumeModal = new VolumesSoundItem()
+            {
+                
+                VolumeLevel = SoundViewModel.Volume,
+                OkCommand = new RelayCommand(() =>
+                {
+                    // Apply volume changes
+                    this.DialogResult = false;
+                }),
+                CancelCommand = new RelayCommand(() =>
+                {
+                    this.DialogResult = false;
+                })
+            };
+
+        }
+
+        #endregion
+
+        #region INotifyPropertyChanged Implementation
+
+        /// <summary>
+        /// Raises the PropertyChanged event
+        /// </summary>
+        protected virtual void OnPropertyChanged([CallerMemberName] string propertyName = null)
         {
             PropertyChanged?.Invoke(this, new PropertyChangedEventArgs(propertyName));
         }
+
+        #endregion
     }
 }
