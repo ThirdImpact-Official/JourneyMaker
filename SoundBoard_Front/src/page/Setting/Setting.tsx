@@ -1,7 +1,7 @@
 const Setting=()=>{
     return(
         <div>
-            <H2>Setting</H2>
+            <h2>Setting</h2>
         </div>
     )
 }
