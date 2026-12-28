@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "88Z9e4YWnVk=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Quentin\\Documents\\github\\JourneyMaker\\SoundBoard.BussinessObject\\SoundBoard.BussinessObject.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Quentin\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.34\\microsoft.netcore.app.ref.8.0.34.nupkg.sha512",
+    "C:\\Users\\Quentin\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.34\\microsoft.windowsdesktop.app.ref.8.0.34.nupkg.sha512",
+    "C:\\Users\\Quentin\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.34\\microsoft.aspnetcore.app.ref.8.0.34.nupkg.sha512"
+  ],
+  "logs": []
+}
