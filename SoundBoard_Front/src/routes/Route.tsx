@@ -1,35 +1,52 @@
-import type { ReactNode } from "react";
-
-import SettingPage from "../page/Setting/Setting";
-import HomePage from "../page/Home/Home";
-import UserPage from "../page/User/User";
+import { lazy, type ReactNode } from "react";
 
 import {
-  Home ,
-  Setting,
-  Person ,
+  Home,
+  Settings,
+  Person,
+  MusicNote,
 } from "@mui/icons-material";
 
+import Soundboard from "../page/Soundboard/Soundboard";
+
+// Lazy-loaded pages
+const HomePage = lazy(() => import("../page/Home/Home"));
+const SettingPage = lazy(() => import("../page/Setting/Setting"));
+const UserPage = lazy(() => import("../page/User/User"));
+
 export interface IRoute {
+  name: string;
   path: string;
   component: ReactNode;
   Icon?: ReactNode;
 }
 
-export const Route: IRoute[] = [
+export const AppRoute: IRoute[] = [
   {
+    name: "Home",
     path: "/",
     component: <HomePage />,
     Icon: <Home />,
   },
+];
+
+export const SideBarAppRoute: IRoute[] = [
   {
+    name: "Settings",
     path: "/setting",
     component: <SettingPage />,
-    Icon: <Setting/>,
+    Icon: <Settings />,
   },
   {
+    name: "User",
     path: "/user",
     component: <UserPage />,
     Icon: <Person />,
+  },
+  {
+    name: "Soundboard",
+    path: "/soundboard",
+    component: <Soundboard />,
+    Icon: <MusicNote />,
   },
 ];

@@ -1,3 +1,5 @@
+@import url("https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,100..900&family=Barlow+Condensed:wght@500;700&family=Courier+Prime:wght@400;700&family=Geist:wght@100..900&family=Geist+Mono:wght@100..900&family=League+Gothic&family=Newsreader:wght@600;700&family=Share+Tech+Mono&family=Shippori+Mincho+B1:wght@800&display=swap");
+
 @import "tailwindcss";
 @import "tw-animate-css";
 @import "shadcn/tailwind.css";
@@ -81,6 +83,16 @@
     --sidebar-accent-foreground: oklch(0.205 0 0);
     --sidebar-border: oklch(0.922 0 0);
     --sidebar-ring: oklch(0.708 0 0);
+}:root {
+  --eva-mincho: "Shippori Mincho B1", serif;
+  --eva-telop: "Barlow Condensed", sans-serif;
+  --eva-display: "League Gothic", sans-serif;
+  --eva-serif: "Newsreader", Georgia, serif;
+  --eva-mono: "Share Tech Mono", monospace;
+  --eva-wide: "Archivo", sans-serif;
+  --eva-type: "Courier Prime", monospace;
+  --eva-geist: "Geist", ui-sans-serif, system-ui, sans-serif;
+  --eva-geist-mono: "Geist Mono", ui-monospace, monospace;
 }
 
 .dark {
